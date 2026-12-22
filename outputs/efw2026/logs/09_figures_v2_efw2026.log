@@ -1,0 +1,28 @@
+2026-10-25 01:11:55,798 INFO wrote F2.2_contributions_2014_2024_efw2026_v2.png/.svg
+2026-10-25 01:11:56,259 INFO wrote F2.2_contributions_2023_2024_efw2026_v2.png/.svg
+2026-10-25 01:11:59,357 INFO SUMMARY: Burundi rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:11:59,358 INFO SUMMARY: Eswatini rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:11:59,358 INFO SUMMARY: Comoros rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:11:59,358 INFO SUMMARY: Lesotho rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:11:59,358 INFO SUMMARY: Somalia rating rests on incomplete components (unrated: 1C, 3A, 5A)
+2026-10-25 01:11:59,358 INFO SUMMARY: Rwanda rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:11:59,367 INFO SUMMARY: Seychelles rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:11:59,367 INFO SUMMARY: Mauritius rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:00,164 INFO wrote F2.3_ranked_bar_summary_2024_efw2026_v2.png/.svg
+2026-10-25 01:12:00,167 INFO AREA1: Somalia rating rests on incomplete components (unrated: 1C)
+2026-10-25 01:12:00,910 INFO wrote F2.3_ranked_bar_area1_2024_efw2026_v2.png/.svg
+2026-10-25 01:12:00,914 INFO AREA2: Eswatini rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:00,914 INFO AREA2: Comoros rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:00,915 INFO AREA2: Burundi rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:00,915 INFO AREA2: Lesotho rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:00,915 INFO AREA2: Rwanda rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:00,915 INFO AREA2: Seychelles rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:00,915 INFO AREA2: Mauritius rating rests on incomplete components (unrated: 2D)
+2026-10-25 01:12:01,694 INFO wrote F2.3_ranked_bar_area2_2024_efw2026_v2.png/.svg
+2026-10-25 01:12:01,696 INFO AREA3: Somalia rating rests on incomplete components (unrated: 3A)
+2026-10-25 01:12:02,403 INFO wrote F2.3_ranked_bar_area3_2024_efw2026_v2.png/.svg
+2026-10-25 01:12:03,089 INFO wrote F2.3_ranked_bar_area4_2024_efw2026_v2.png/.svg
+2026-10-25 01:12:03,092 INFO AREA5: Somalia rating rests on incomplete components (unrated: 5A)
+2026-10-25 01:12:03,820 INFO wrote F2.3_ranked_bar_area5_2024_efw2026_v2.png/.svg
+2026-10-25 01:12:04,454 INFO wrote F2.5_trends_summary_efw2026_v2.png/.svg
+2026-10-25 01:12:04,454 INFO FIGURES v2 complete (v1 files untouched)

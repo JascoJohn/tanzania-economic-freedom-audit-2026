@@ -1,0 +1,87 @@
+cff-version: 1.2.0
+# Licences. "license: MIT" below is the licence of the code; the other parts of the repository are licensed as follows.
+# - Reports, and figures and tables copied from them (here: reports/, outputs/efw2026/figures/ and app/data/report_extracts/): © 2026 Liberty Sparks, CC BY-NC-ND 4.0. Permission for other uses should be sought from Liberty Sparks.
+# - Code, including app/, tools/ and config/: © 2026 Rosemary Mnongya, Jasco John, Samwel Sanga Alananga and Mboni Kibelloh, MIT licence.
+# - The authors' own derived data: © 2026 Rosemary Mnongya, Jasco John, Samwel Sanga Alananga and Mboni Kibelloh, CC BY 4.0.
+# - Fraser Institute ratings: credited to the Fraser Institute and not covered by these licences. Obtain them from https://www.fraserinstitute.org/economic-freedom/dataset.
+# - Other third-party data: under the terms of its source.
+message: "If you use this software, please cite it as below, and cite the report as the preferred citation."
+type: software
+title: "Tanzania Economic Freedom Audit 2026: Analysis Code and Dashboard"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+doi: 10.5281/zenodo.24442024
+repository-code: "https://github.com/JascoJohn/tanzania-economic-freedom-audit-2026"
+url: "https://tanzania-economic-freedom-audit-2026.streamlit.app/"
+authors:
+  - family-names: Mnongya
+    given-names: Rosemary
+    orcid: "https://orcid.org/0000-0001-6097-6249"
+    affiliation: Ardhi University
+  - family-names: John
+    given-names: Jasco
+    orcid: "https://orcid.org/0009-0007-3630-7943"
+    affiliation: Ardhi University
+  - family-names: Alananga
+    given-names: Samwel Sanga
+    orcid: "https://orcid.org/0000-0002-3995-6486"
+    affiliation: Ardhi University
+  - family-names: Kibelloh
+    given-names: Mboni
+    orcid: "https://orcid.org/0000-0001-8896-3466"
+    affiliation: Ardhi University
+keywords:
+  - economic freedom
+  - Tanzania
+  - Economic Freedom of the World
+  - reproducibility
+preferred-citation:
+  type: report
+  title: "Tanzania Economic Freedom Audit 2026 Report (2025 Reporting Year)"
+  authors:
+    - family-names: Mnongya
+      given-names: Rosemary
+      orcid: "https://orcid.org/0000-0001-6097-6249"
+      affiliation: Ardhi University
+    - family-names: John
+      given-names: Jasco
+      orcid: "https://orcid.org/0009-0007-3630-7943"
+      affiliation: Ardhi University
+    - family-names: Alananga
+      given-names: Samwel Sanga
+      orcid: "https://orcid.org/0000-0002-3995-6486"
+      affiliation: Ardhi University
+    - family-names: Kibelloh
+      given-names: Mboni
+      orcid: "https://orcid.org/0000-0001-8896-3466"
+      affiliation: Ardhi University
+  year: 2026
+  publisher:
+    name: Liberty Sparks
+  doi: 10.5281/zenodo.24439592
+  license: CC-BY-NC-ND-4.0
+references:
+  - type: data          # CFF 1.2.0 has no "dataset"; "data" is its dataset type
+    title: "Tanzania Economic Freedom Audit 2026: Aggregate Data and Results"
+    authors:
+      - family-names: Mnongya
+        given-names: Rosemary
+        orcid: "https://orcid.org/0000-0001-6097-6249"
+        affiliation: Ardhi University
+      - family-names: John
+        given-names: Jasco
+        orcid: "https://orcid.org/0009-0007-3630-7943"
+        affiliation: Ardhi University
+      - family-names: Alananga
+        given-names: Samwel Sanga
+        orcid: "https://orcid.org/0000-0002-3995-6486"
+        affiliation: Ardhi University
+      - family-names: Kibelloh
+        given-names: Mboni
+        orcid: "https://orcid.org/0000-0001-8896-3466"
+        affiliation: Ardhi University
+    year: 2026
+    version: 1.0.0
+    doi: 10.5281/zenodo.24442148
+    license: CC-BY-4.0

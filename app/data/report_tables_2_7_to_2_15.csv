@@ -1,0 +1,523 @@
+# Source: Final report, Tables 2.7, 2.9, 2.11, 2.13 and 2.15, as printed. Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheets T2.7, T2.9, T2.11, T2.13 and T2.15
+table,country,column,value
+Table 2.7,Somalia,"Area 1 rating (rank), 2024",9.45 (1)
+Table 2.7,Somalia,"Change in Area 1 rating, 2014–2024",..
+Table 2.7,Somalia,"1C Government investment, 2024",..
+Table 2.7,Madagascar,"Area 1 rating (rank), 2024",8.09 (16)
+Table 2.7,Madagascar,"Change in Area 1 rating, 2014–2024",+0.17
+Table 2.7,Madagascar,"1C Government investment, 2024",8.70
+Table 2.7,Mauritius,"Area 1 rating (rank), 2024",7.68 (27)
+Table 2.7,Mauritius,"Change in Area 1 rating, 2014–2024",+0.01
+Table 2.7,Mauritius,"1C Government investment, 2024",9.17
+Table 2.7,Comoros,"Area 1 rating (rank), 2024",7.24 (52)
+Table 2.7,Comoros,"Change in Area 1 rating, 2014–2024",+3.75
+Table 2.7,Comoros,"1C Government investment, 2024",3.05
+Table 2.7,Namibia,"Area 1 rating (rank), 2024",7.13 (58)
+Table 2.7,Namibia,"Change in Area 1 rating, 2014–2024",+0.39
+Table 2.7,Namibia,"1C Government investment, 2024",10.00
+Table 2.7,Mozambique,"Area 1 rating (rank), 2024",7.01 (63)
+Table 2.7,Mozambique,"Change in Area 1 rating, 2014–2024",+1.33
+Table 2.7,Mozambique,"1C Government investment, 2024",8.44
+Table 2.7,Burundi,"Area 1 rating (rank), 2024",6.74 (76)
+Table 2.7,Burundi,"Change in Area 1 rating, 2014–2024",+0.36
+Table 2.7,Burundi,"1C Government investment, 2024",8.55
+Table 2.7,Seychelles,"Area 1 rating (rank), 2024",6.74 (77)
+Table 2.7,Seychelles,"Change in Area 1 rating, 2014–2024",+0.91
+Table 2.7,Seychelles,"1C Government investment, 2024",9.41
+Table 2.7,Angola,"Area 1 rating (rank), 2024",6.64 (85)
+Table 2.7,Angola,"Change in Area 1 rating, 2014–2024",+1.18
+Table 2.7,Angola,"1C Government investment, 2024",5.07
+Table 2.7,Uganda,"Area 1 rating (rank), 2024",6.57 (91)
+Table 2.7,Uganda,"Change in Area 1 rating, 2014–2024",−1.37
+Table 2.7,Uganda,"1C Government investment, 2024",4.64
+Table 2.7,Kenya,"Area 1 rating (rank), 2024",6.56 (92)
+Table 2.7,Kenya,"Change in Area 1 rating, 2014–2024",−1.46
+Table 2.7,Kenya,"1C Government investment, 2024",2.27
+Table 2.7,Botswana,"Area 1 rating (rank), 2024",6.49 (96)
+Table 2.7,Botswana,"Change in Area 1 rating, 2014–2024",+0.86
+Table 2.7,Botswana,"1C Government investment, 2024",7.82
+Table 2.7,Zambia,"Area 1 rating (rank), 2024",6.46 (97)
+Table 2.7,Zambia,"Change in Area 1 rating, 2014–2024",−0.77
+Table 2.7,Zambia,"1C Government investment, 2024",7.30
+Table 2.7,South Africa,"Area 1 rating (rank), 2024",6.20 (105)
+Table 2.7,South Africa,"Change in Area 1 rating, 2014–2024",+0.09
+Table 2.7,South Africa,"1C Government investment, 2024",6.00
+Table 2.7,Tanzania,"Area 1 rating (rank), 2024",5.79 (125)
+Table 2.7,Tanzania,"Change in Area 1 rating, 2014–2024",−1.51
+Table 2.7,Tanzania,"1C Government investment, 2024",2.33
+Table 2.7,Malawi,"Area 1 rating (rank), 2024",5.74 (129)
+Table 2.7,Malawi,"Change in Area 1 rating, 2014–2024",−0.77
+Table 2.7,Malawi,"1C Government investment, 2024",1.31
+Table 2.7,Zimbabwe,"Area 1 rating (rank), 2024",5.44 (136)
+Table 2.7,Zimbabwe,"Change in Area 1 rating, 2014–2024",−1.33
+Table 2.7,Zimbabwe,"1C Government investment, 2024",2.05
+Table 2.7,Lesotho,"Area 1 rating (rank), 2024",5.42 (138)
+Table 2.7,Lesotho,"Change in Area 1 rating, 2014–2024",−0.01
+Table 2.7,Lesotho,"1C Government investment, 2024",0.02
+Table 2.7,Rwanda,"Area 1 rating (rank), 2024",4.98 (148)
+Table 2.7,Rwanda,"Change in Area 1 rating, 2014–2024",−0.33
+Table 2.7,Rwanda,"1C Government investment, 2024",0.57
+Table 2.7,Eswatini,"Area 1 rating (rank), 2024",4.97 (149)
+Table 2.7,Eswatini,"Change in Area 1 rating, 2014–2024",−0.20
+Table 2.7,Eswatini,"1C Government investment, 2024",0.00
+Table 2.7,"Congo, Dem. Rep.","Area 1 rating (rank), 2024",4.79 (156)
+Table 2.7,"Congo, Dem. Rep.","Change in Area 1 rating, 2014–2024",−2.11
+Table 2.7,"Congo, Dem. Rep.","1C Government investment, 2024",0.00
+Table 2.7,SADC average (excl. Tanzania),"Area 1 rating (rank), 2024",6.40
+Table 2.7,SADC average (excl. Tanzania),"Change in Area 1 rating, 2014–2024",+0.23
+Table 2.7,SADC average (excl. Tanzania),"1C Government investment, 2024",..
+Table 2.7,EAC average (excl. Tanzania),"Area 1 rating (rank), 2024",6.52
+Table 2.7,EAC average (excl. Tanzania),"Change in Area 1 rating, 2014–2024",−0.39
+Table 2.7,EAC average (excl. Tanzania),"1C Government investment, 2024",..
+Table 2.7,SADC ∪ EAC average (excl. Tanzania),"Area 1 rating (rank), 2024",6.52
+Table 2.7,SADC ∪ EAC average (excl. Tanzania),"Change in Area 1 rating, 2014–2024",+0.19
+Table 2.7,SADC ∪ EAC average (excl. Tanzania),"1C Government investment, 2024",..
+Table 2.7,Sub-Saharan Africa average,"Area 1 rating (rank), 2024",6.88
+Table 2.7,Sub-Saharan Africa average,"Change in Area 1 rating, 2014–2024",+0.34
+Table 2.7,Sub-Saharan Africa average,"1C Government investment, 2024",..
+Table 2.7,World average,"Area 1 rating (rank), 2024",6.62
+Table 2.7,World average,"Change in Area 1 rating, 2014–2024",+0.03
+Table 2.7,World average,"1C Government investment, 2024",..
+Table 2.9,Mauritius,"Area 2 rating (rank), 2024",6.86 (33)
+Table 2.9,Mauritius,"Area 2 rating, unadjusted",6.86
+Table 2.9,Mauritius,2C Property rights,7.35
+Table 2.9,Mauritius,2B Impartial courts,6.51
+Table 2.9,Seychelles,"Area 2 rating (rank), 2024",6.43 (43)
+Table 2.9,Seychelles,"Area 2 rating, unadjusted",6.43
+Table 2.9,Seychelles,2C Property rights,5.60
+Table 2.9,Seychelles,2B Impartial courts,6.41
+Table 2.9,Botswana,"Area 2 rating (rank), 2024",6.23 (45)
+Table 2.9,Botswana,"Area 2 rating, unadjusted",6.41
+Table 2.9,Botswana,2C Property rights,5.76
+Table 2.9,Botswana,2B Impartial courts,5.26
+Table 2.9,Rwanda,"Area 2 rating (rank), 2024",6.06 (52)
+Table 2.9,Rwanda,"Area 2 rating, unadjusted",6.06
+Table 2.9,Rwanda,2C Property rights,5.53
+Table 2.9,Rwanda,2B Impartial courts,5.22
+Table 2.9,Namibia,"Area 2 rating (rank), 2024",5.92 (55)
+Table 2.9,Namibia,"Area 2 rating, unadjusted",5.92
+Table 2.9,Namibia,2C Property rights,4.62
+Table 2.9,Namibia,2B Impartial courts,5.85
+Table 2.9,South Africa,"Area 2 rating (rank), 2024",5.71 (61)
+Table 2.9,South Africa,"Area 2 rating, unadjusted",5.71
+Table 2.9,South Africa,2C Property rights,5.08
+Table 2.9,South Africa,2B Impartial courts,4.88
+Table 2.9,Tanzania,"Area 2 rating (rank), 2024",5.10 (85)
+Table 2.9,Tanzania,"Area 2 rating, unadjusted",5.42
+Table 2.9,Tanzania,2C Property rights,4.05
+Table 2.9,Tanzania,2B Impartial courts,4.03
+Table 2.9,Zambia,"Area 2 rating (rank), 2024",4.95 (90)
+Table 2.9,Zambia,"Area 2 rating, unadjusted",5.10
+Table 2.9,Zambia,2C Property rights,4.02
+Table 2.9,Zambia,2B Impartial courts,4.15
+Table 2.9,Lesotho,"Area 2 rating (rank), 2024",4.75 (98)
+Table 2.9,Lesotho,"Area 2 rating, unadjusted",4.75
+Table 2.9,Lesotho,2C Property rights,3.58
+Table 2.9,Lesotho,2B Impartial courts,4.16
+Table 2.9,Kenya,"Area 2 rating (rank), 2024",4.72 (100)
+Table 2.9,Kenya,"Area 2 rating, unadjusted",5.01
+Table 2.9,Kenya,2C Property rights,5.19
+Table 2.9,Kenya,2B Impartial courts,3.89
+Table 2.9,Malawi,"Area 2 rating (rank), 2024",4.71 (104)
+Table 2.9,Malawi,"Area 2 rating, unadjusted",5.00
+Table 2.9,Malawi,2C Property rights,3.45
+Table 2.9,Malawi,2B Impartial courts,3.24
+Table 2.9,Mozambique,"Area 2 rating (rank), 2024",4.69 (105)
+Table 2.9,Mozambique,"Area 2 rating, unadjusted",4.83
+Table 2.9,Mozambique,2C Property rights,3.37
+Table 2.9,Mozambique,2B Impartial courts,3.20
+Table 2.9,Uganda,"Area 2 rating (rank), 2024",4.65 (106)
+Table 2.9,Uganda,"Area 2 rating, unadjusted",4.65
+Table 2.9,Uganda,2C Property rights,5.03
+Table 2.9,Uganda,2B Impartial courts,3.25
+Table 2.9,Zimbabwe,"Area 2 rating (rank), 2024",3.62 (134)
+Table 2.9,Zimbabwe,"Area 2 rating, unadjusted",3.62
+Table 2.9,Zimbabwe,2C Property rights,2.25
+Table 2.9,Zimbabwe,2B Impartial courts,2.52
+Table 2.9,Burundi,"Area 2 rating (rank), 2024",3.34 (145)
+Table 2.9,Burundi,"Area 2 rating, unadjusted",3.66
+Table 2.9,Burundi,2C Property rights,3.71
+Table 2.9,Burundi,2B Impartial courts,2.27
+Table 2.9,Angola,"Area 2 rating (rank), 2024",3.32 (146)
+Table 2.9,Angola,"Area 2 rating, unadjusted",3.53
+Table 2.9,Angola,2C Property rights,3.10
+Table 2.9,Angola,2B Impartial courts,2.61
+Table 2.9,Comoros,"Area 2 rating (rank), 2024",3.16 (148)
+Table 2.9,Comoros,"Area 2 rating, unadjusted",3.70
+Table 2.9,Comoros,2C Property rights,3.09
+Table 2.9,Comoros,2B Impartial courts,2.52
+Table 2.9,Eswatini,"Area 2 rating (rank), 2024",3.10 (149)
+Table 2.9,Eswatini,"Area 2 rating, unadjusted",4.06
+Table 2.9,Eswatini,2C Property rights,3.23
+Table 2.9,Eswatini,2B Impartial courts,4.42
+Table 2.9,Madagascar,"Area 2 rating (rank), 2024",3.07 (151)
+Table 2.9,Madagascar,"Area 2 rating, unadjusted",3.48
+Table 2.9,Madagascar,2C Property rights,3.29
+Table 2.9,Madagascar,2B Impartial courts,2.98
+Table 2.9,"Congo, Dem. Rep.","Area 2 rating (rank), 2024",2.67 (155)
+Table 2.9,"Congo, Dem. Rep.","Area 2 rating, unadjusted",3.03
+Table 2.9,"Congo, Dem. Rep.",2C Property rights,3.00
+Table 2.9,"Congo, Dem. Rep.",2B Impartial courts,1.98
+Table 2.9,Somalia,"Area 2 rating (rank), 2024",2.18 (163)
+Table 2.9,Somalia,"Area 2 rating, unadjusted",2.47
+Table 2.9,Somalia,2C Property rights,0.88
+Table 2.9,Somalia,2B Impartial courts,0.86
+Table 2.9,SADC average (excl. Tanzania),"Area 2 rating (rank), 2024",4.61
+Table 2.9,SADC average (excl. Tanzania),"Area 2 rating, unadjusted",4.83
+Table 2.9,SADC average (excl. Tanzania),2C Property rights,4.05
+Table 2.9,SADC average (excl. Tanzania),2B Impartial courts,4.05
+Table 2.9,EAC average (excl. Tanzania),"Area 2 rating (rank), 2024",3.94
+Table 2.9,EAC average (excl. Tanzania),"Area 2 rating, unadjusted",4.15
+Table 2.9,EAC average (excl. Tanzania),2C Property rights,3.89
+Table 2.9,EAC average (excl. Tanzania),2B Impartial courts,2.91
+Table 2.9,SADC ∪ EAC average (excl. Tanzania),"Area 2 rating (rank), 2024",4.51
+Table 2.9,SADC ∪ EAC average (excl. Tanzania),"Area 2 rating, unadjusted",4.71
+Table 2.9,SADC ∪ EAC average (excl. Tanzania),2C Property rights,4.06
+Table 2.9,SADC ∪ EAC average (excl. Tanzania),2B Impartial courts,3.81
+Table 2.9,Sub-Saharan Africa average,"Area 2 rating (rank), 2024",4.17
+Table 2.9,Sub-Saharan Africa average,"Area 2 rating, unadjusted",4.50
+Table 2.9,Sub-Saharan Africa average,2C Property rights,3.99
+Table 2.9,Sub-Saharan Africa average,2B Impartial courts,3.48
+Table 2.9,World average,"Area 2 rating (rank), 2024",5.32
+Table 2.9,World average,"Area 2 rating, unadjusted",5.61
+Table 2.9,World average,2C Property rights,5.43
+Table 2.9,World average,2B Impartial courts,4.58
+Table 2.11,Seychelles,"Area 3 rating (rank), 2024",9.56 (5)
+Table 2.11,Seychelles,"Change in Area 3 rating, 2014–2024",+0.44
+Table 2.11,Seychelles,"3C Inflation, most recent year",9.88
+Table 2.11,Seychelles,3D Foreign currency bank accounts,10.00
+Table 2.11,Somalia,"Area 3 rating (rank), 2024",9.33 (25)
+Table 2.11,Somalia,"Change in Area 3 rating, 2014–2024",..
+Table 2.11,Somalia,"3C Inflation, most recent year",8.60
+Table 2.11,Somalia,3D Foreign currency bank accounts,10.00
+Table 2.11,Uganda,"Area 3 rating (rank), 2024",9.29 (32)
+Table 2.11,Uganda,"Change in Area 3 rating, 2014–2024",+1.21
+Table 2.11,Uganda,"3C Inflation, most recent year",8.67
+Table 2.11,Uganda,3D Foreign currency bank accounts,10.00
+Table 2.11,Kenya,"Area 3 rating (rank), 2024",9.19 (42)
+Table 2.11,Kenya,"Change in Area 3 rating, 2014–2024",+1.00
+Table 2.11,Kenya,"3C Inflation, most recent year",8.20
+Table 2.11,Kenya,3D Foreign currency bank accounts,10.00
+Table 2.11,Mauritius,"Area 3 rating (rank), 2024",9.06 (51)
+Table 2.11,Mauritius,"Change in Area 3 rating, 2014–2024",−0.35
+Table 2.11,Mauritius,"3C Inflation, most recent year",8.56
+Table 2.11,Mauritius,3D Foreign currency bank accounts,10.00
+Table 2.11,Botswana,"Area 3 rating (rank), 2024",8.97 (55)
+Table 2.11,Botswana,"Change in Area 3 rating, 2014–2024",+0.29
+Table 2.11,Botswana,"3C Inflation, most recent year",8.87
+Table 2.11,Botswana,3D Foreign currency bank accounts,10.00
+Table 2.11,Rwanda,"Area 3 rating (rank), 2024",8.56 (73)
+Table 2.11,Rwanda,"Change in Area 3 rating, 2014–2024",−0.54
+Table 2.11,Rwanda,"3C Inflation, most recent year",9.29
+Table 2.11,Rwanda,3D Foreign currency bank accounts,10.00
+Table 2.11,Tanzania,"Area 3 rating (rank), 2024",8.01 (87)
+Table 2.11,Tanzania,"Change in Area 3 rating, 2014–2024",+0.59
+Table 2.11,Tanzania,"3C Inflation, most recent year",8.78
+Table 2.11,Tanzania,3D Foreign currency bank accounts,5.00
+Table 2.11,Eswatini,"Area 3 rating (rank), 2024",7.85 (92)
+Table 2.11,Eswatini,"Change in Area 3 rating, 2014–2024",−0.01
+Table 2.11,Eswatini,"3C Inflation, most recent year",8.40
+Table 2.11,Eswatini,3D Foreign currency bank accounts,5.00
+Table 2.11,South Africa,"Area 3 rating (rank), 2024",7.84 (93)
+Table 2.11,South Africa,"Change in Area 3 rating, 2014–2024",+0.05
+Table 2.11,South Africa,"3C Inflation, most recent year",8.26
+Table 2.11,South Africa,3D Foreign currency bank accounts,5.00
+Table 2.11,Mozambique,"Area 3 rating (rank), 2024",7.75 (97)
+Table 2.11,Mozambique,"Change in Area 3 rating, 2014–2024",+1.59
+Table 2.11,Mozambique,"3C Inflation, most recent year",8.37
+Table 2.11,Mozambique,3D Foreign currency bank accounts,5.00
+Table 2.11,Lesotho,"Area 3 rating (rank), 2024",7.54 (102)
+Table 2.11,Lesotho,"Change in Area 3 rating, 2014–2024",+0.08
+Table 2.11,Lesotho,"3C Inflation, most recent year",7.56
+Table 2.11,Lesotho,3D Foreign currency bank accounts,5.00
+Table 2.11,Madagascar,"Area 3 rating (rank), 2024",7.40 (104)
+Table 2.11,Madagascar,"Change in Area 3 rating, 2014–2024",−0.28
+Table 2.11,Madagascar,"3C Inflation, most recent year",7.12
+Table 2.11,Madagascar,3D Foreign currency bank accounts,5.00
+Table 2.11,Zambia,"Area 3 rating (rank), 2024",6.69 (119)
+Table 2.11,Zambia,"Change in Area 3 rating, 2014–2024",−1.50
+Table 2.11,Zambia,"3C Inflation, most recent year",4.00
+Table 2.11,Zambia,3D Foreign currency bank accounts,10.00
+Table 2.11,Namibia,"Area 3 rating (rank), 2024",6.57 (124)
+Table 2.11,Namibia,"Change in Area 3 rating, 2014–2024",+0.05
+Table 2.11,Namibia,"3C Inflation, most recent year",8.30
+Table 2.11,Namibia,3D Foreign currency bank accounts,0.00
+Table 2.11,Comoros,"Area 3 rating (rank), 2024",6.38 (132)
+Table 2.11,Comoros,"Change in Area 3 rating, 2014–2024",−2.74
+Table 2.11,Comoros,"3C Inflation, most recent year",7.98
+Table 2.11,Comoros,3D Foreign currency bank accounts,0.00
+Table 2.11,Burundi,"Area 3 rating (rank), 2024",6.34 (134)
+Table 2.11,Burundi,"Change in Area 3 rating, 2014–2024",−1.18
+Table 2.11,Burundi,"3C Inflation, most recent year",1.92
+Table 2.11,Burundi,3D Foreign currency bank accounts,10.00
+Table 2.11,"Congo, Dem. Rep.","Area 3 rating (rank), 2024",5.94 (139)
+Table 2.11,"Congo, Dem. Rep.","Change in Area 3 rating, 2014–2024",−1.00
+Table 2.11,"Congo, Dem. Rep.","3C Inflation, most recent year",7.16
+Table 2.11,"Congo, Dem. Rep.",3D Foreign currency bank accounts,5.00
+Table 2.11,Malawi,"Area 3 rating (rank), 2024",3.77 (158)
+Table 2.11,Malawi,"Change in Area 3 rating, 2014–2024",−0.38
+Table 2.11,Malawi,"3C Inflation, most recent year",0.00
+Table 2.11,Malawi,3D Foreign currency bank accounts,5.00
+Table 2.11,Angola,"Area 3 rating (rank), 2024",3.52 (159)
+Table 2.11,Angola,"Change in Area 3 rating, 2014–2024",−3.03
+Table 2.11,Angola,"3C Inflation, most recent year",0.00
+Table 2.11,Angola,3D Foreign currency bank accounts,0.00
+Table 2.11,Zimbabwe,"Area 3 rating (rank), 2024",1.93 (162)
+Table 2.11,Zimbabwe,"Change in Area 3 rating, 2014–2024",−5.17
+Table 2.11,Zimbabwe,"3C Inflation, most recent year",2.72
+Table 2.11,Zimbabwe,3D Foreign currency bank accounts,5.00
+Table 2.11,SADC average (excl. Tanzania),"Area 3 rating (rank), 2024",6.72
+Table 2.11,SADC average (excl. Tanzania),"Change in Area 3 rating, 2014–2024",−0.79
+Table 2.11,SADC average (excl. Tanzania),"3C Inflation, most recent year",..
+Table 2.11,SADC average (excl. Tanzania),3D Foreign currency bank accounts,..
+Table 2.11,EAC average (excl. Tanzania),"Area 3 rating (rank), 2024",8.11
+Table 2.11,EAC average (excl. Tanzania),"Change in Area 3 rating, 2014–2024",+0.15
+Table 2.11,EAC average (excl. Tanzania),"3C Inflation, most recent year",..
+Table 2.11,EAC average (excl. Tanzania),3D Foreign currency bank accounts,..
+Table 2.11,SADC ∪ EAC average (excl. Tanzania),"Area 3 rating (rank), 2024",7.17
+Table 2.11,SADC ∪ EAC average (excl. Tanzania),"Change in Area 3 rating, 2014–2024",−0.49
+Table 2.11,SADC ∪ EAC average (excl. Tanzania),"3C Inflation, most recent year",..
+Table 2.11,SADC ∪ EAC average (excl. Tanzania),3D Foreign currency bank accounts,..
+Table 2.11,Sub-Saharan Africa average,"Area 3 rating (rank), 2024",6.68
+Table 2.11,Sub-Saharan Africa average,"Change in Area 3 rating, 2014–2024",−0.32
+Table 2.11,Sub-Saharan Africa average,"3C Inflation, most recent year",..
+Table 2.11,Sub-Saharan Africa average,3D Foreign currency bank accounts,..
+Table 2.11,World average,"Area 3 rating (rank), 2024",7.60
+Table 2.11,World average,"Change in Area 3 rating, 2014–2024",−0.34
+Table 2.11,World average,"3C Inflation, most recent year",..
+Table 2.11,World average,3D Foreign currency bank accounts,..
+Table 2.13,Mauritius,"Area 4 rating (rank), 2024",8.76 (25)
+Table 2.13,Mauritius,"Change in Area 4 rating, 2014–2024",+0.05
+Table 2.13,Mauritius,4B Regulatory trade barriers,8.40
+Table 2.13,Mauritius,4Dii Capital controls,4.62
+Table 2.13,Seychelles,"Area 4 rating (rank), 2024",8.03 (60)
+Table 2.13,Seychelles,"Change in Area 4 rating, 2014–2024",−0.52
+Table 2.13,Seychelles,4B Regulatory trade barriers,6.63
+Table 2.13,Seychelles,4Dii Capital controls,8.46
+Table 2.13,Rwanda,"Area 4 rating (rank), 2024",7.51 (72)
+Table 2.13,Rwanda,"Change in Area 4 rating, 2014–2024",+0.91
+Table 2.13,Rwanda,4B Regulatory trade barriers,5.60
+Table 2.13,Rwanda,4Dii Capital controls,8.46
+Table 2.13,South Africa,"Area 4 rating (rank), 2024",7.01 (95)
+Table 2.13,South Africa,"Change in Area 4 rating, 2014–2024",+0.16
+Table 2.13,South Africa,4B Regulatory trade barriers,5.57
+Table 2.13,South Africa,4Dii Capital controls,0.77
+Table 2.13,Botswana,"Area 4 rating (rank), 2024",6.99 (96)
+Table 2.13,Botswana,"Change in Area 4 rating, 2014–2024",−0.18
+Table 2.13,Botswana,4B Regulatory trade barriers,6.03
+Table 2.13,Botswana,4Dii Capital controls,6.15
+Table 2.13,Madagascar,"Area 4 rating (rank), 2024",6.94 (98)
+Table 2.13,Madagascar,"Change in Area 4 rating, 2014–2024",−0.04
+Table 2.13,Madagascar,4B Regulatory trade barriers,5.00
+Table 2.13,Madagascar,4Dii Capital controls,0.77
+Table 2.13,Uganda,"Area 4 rating (rank), 2024",6.87 (100)
+Table 2.13,Uganda,"Change in Area 4 rating, 2014–2024",−0.19
+Table 2.13,Uganda,4B Regulatory trade barriers,4.33
+Table 2.13,Uganda,4Dii Capital controls,8.46
+Table 2.13,Zambia,"Area 4 rating (rank), 2024",6.66 (109)
+Table 2.13,Zambia,"Change in Area 4 rating, 2014–2024",−0.03
+Table 2.13,Zambia,4B Regulatory trade barriers,2.53
+Table 2.13,Zambia,4Dii Capital controls,8.46
+Table 2.13,Mozambique,"Area 4 rating (rank), 2024",6.52 (113)
+Table 2.13,Mozambique,"Change in Area 4 rating, 2014–2024",+0.10
+Table 2.13,Mozambique,4B Regulatory trade barriers,5.97
+Table 2.13,Mozambique,4Dii Capital controls,0.00
+Table 2.13,Kenya,"Area 4 rating (rank), 2024",6.45 (115)
+Table 2.13,Kenya,"Change in Area 4 rating, 2014–2024",−0.04
+Table 2.13,Kenya,4B Regulatory trade barriers,4.66
+Table 2.13,Kenya,4Dii Capital controls,3.85
+Table 2.13,Lesotho,"Area 4 rating (rank), 2024",6.44 (116)
+Table 2.13,Lesotho,"Change in Area 4 rating, 2014–2024",−0.16
+Table 2.13,Lesotho,4B Regulatory trade barriers,6.37
+Table 2.13,Lesotho,4Dii Capital controls,1.54
+Table 2.13,Somalia,"Area 4 rating (rank), 2024",6.38 (119)
+Table 2.13,Somalia,"Change in Area 4 rating, 2014–2024",..
+Table 2.13,Somalia,4B Regulatory trade barriers,2.53
+Table 2.13,Somalia,4Dii Capital controls,10.00
+Table 2.13,Namibia,"Area 4 rating (rank), 2024",6.36 (120)
+Table 2.13,Namibia,"Change in Area 4 rating, 2014–2024",+0.41
+Table 2.13,Namibia,4B Regulatory trade barriers,5.24
+Table 2.13,Namibia,4Dii Capital controls,0.77
+Table 2.13,Comoros,"Area 4 rating (rank), 2024",6.25 (125)
+Table 2.13,Comoros,"Change in Area 4 rating, 2014–2024",..
+Table 2.13,Comoros,4B Regulatory trade barriers,3.81
+Table 2.13,Comoros,4Dii Capital controls,4.17
+Table 2.13,Angola,"Area 4 rating (rank), 2024",5.96 (137)
+Table 2.13,Angola,"Change in Area 4 rating, 2014–2024",+0.89
+Table 2.13,Angola,4B Regulatory trade barriers,3.06
+Table 2.13,Angola,4Dii Capital controls,1.54
+Table 2.13,Tanzania,"Area 4 rating (rank), 2024",5.77 (141)
+Table 2.13,Tanzania,"Change in Area 4 rating, 2014–2024",−0.27
+Table 2.13,Tanzania,4B Regulatory trade barriers,2.28
+Table 2.13,Tanzania,4Dii Capital controls,1.54
+Table 2.13,Eswatini,"Area 4 rating (rank), 2024",5.65 (143)
+Table 2.13,Eswatini,"Change in Area 4 rating, 2014–2024",−0.48
+Table 2.13,Eswatini,4B Regulatory trade barriers,3.09
+Table 2.13,Eswatini,4Dii Capital controls,1.54
+Table 2.13,"Congo, Dem. Rep.","Area 4 rating (rank), 2024",5.32 (150)
+Table 2.13,"Congo, Dem. Rep.","Change in Area 4 rating, 2014–2024",−0.08
+Table 2.13,"Congo, Dem. Rep.",4B Regulatory trade barriers,1.90
+Table 2.13,"Congo, Dem. Rep.",4Dii Capital controls,0.77
+Table 2.13,Malawi,"Area 4 rating (rank), 2024",3.74 (160)
+Table 2.13,Malawi,"Change in Area 4 rating, 2014–2024",−1.78
+Table 2.13,Malawi,4B Regulatory trade barriers,4.59
+Table 2.13,Malawi,4Dii Capital controls,0.77
+Table 2.13,Burundi,"Area 4 rating (rank), 2024",3.16 (161)
+Table 2.13,Burundi,"Change in Area 4 rating, 2014–2024",−2.74
+Table 2.13,Burundi,4B Regulatory trade barriers,2.96
+Table 2.13,Burundi,4Dii Capital controls,1.54
+Table 2.13,Zimbabwe,"Area 4 rating (rank), 2024",2.95 (162)
+Table 2.13,Zimbabwe,"Change in Area 4 rating, 2014–2024",−2.61
+Table 2.13,Zimbabwe,4B Regulatory trade barriers,2.59
+Table 2.13,Zimbabwe,4Dii Capital controls,0.00
+Table 2.13,SADC average (excl. Tanzania),"Area 4 rating (rank), 2024",6.24
+Table 2.13,SADC average (excl. Tanzania),"Change in Area 4 rating, 2014–2024",−0.30
+Table 2.13,SADC average (excl. Tanzania),4B Regulatory trade barriers,..
+Table 2.13,SADC average (excl. Tanzania),4Dii Capital controls,..
+Table 2.13,EAC average (excl. Tanzania),"Area 4 rating (rank), 2024",5.95
+Table 2.13,EAC average (excl. Tanzania),"Change in Area 4 rating, 2014–2024",−0.34
+Table 2.13,EAC average (excl. Tanzania),4B Regulatory trade barriers,..
+Table 2.13,EAC average (excl. Tanzania),4Dii Capital controls,..
+Table 2.13,SADC ∪ EAC average (excl. Tanzania),"Area 4 rating (rank), 2024",6.20
+Table 2.13,SADC ∪ EAC average (excl. Tanzania),"Change in Area 4 rating, 2014–2024",−0.34
+Table 2.13,SADC ∪ EAC average (excl. Tanzania),4B Regulatory trade barriers,..
+Table 2.13,SADC ∪ EAC average (excl. Tanzania),4Dii Capital controls,..
+Table 2.13,Sub-Saharan Africa average,"Area 4 rating (rank), 2024",6.12
+Table 2.13,Sub-Saharan Africa average,"Change in Area 4 rating, 2014–2024",−0.09
+Table 2.13,Sub-Saharan Africa average,4B Regulatory trade barriers,..
+Table 2.13,Sub-Saharan Africa average,4Dii Capital controls,..
+Table 2.13,World average,"Area 4 rating (rank), 2024",7.18
+Table 2.13,World average,"Change in Area 4 rating, 2014–2024",+0.03
+Table 2.13,World average,4B Regulatory trade barriers,..
+Table 2.13,World average,4Dii Capital controls,..
+Table 2.15,Mauritius,Area 5 rating (rank),7.51 (20)
+Table 2.15,Mauritius,5A Credit market regulation,8.70
+Table 2.15,Mauritius,5B Labour market regulation,7.33
+Table 2.15,Mauritius,5Cii Bureaucracy costs,9.11
+Table 2.15,Mauritius,5Civ Tax compliance,6.72
+Table 2.15,Rwanda,Area 5 rating (rank),7.11 (37)
+Table 2.15,Rwanda,5A Credit market regulation,9.16
+Table 2.15,Rwanda,5B Labour market regulation,5.90
+Table 2.15,Rwanda,5Cii Bureaucracy costs,7.33
+Table 2.15,Rwanda,5Civ Tax compliance,6.99
+Table 2.15,Seychelles,Area 5 rating (rank),7.07 (38)
+Table 2.15,Seychelles,5A Credit market regulation,6.13
+Table 2.15,Seychelles,5B Labour market regulation,6.94
+Table 2.15,Seychelles,5Cii Bureaucracy costs,6.22
+Table 2.15,Seychelles,5Civ Tax compliance,8.27
+Table 2.15,Uganda,Area 5 rating (rank),6.64 (69)
+Table 2.15,Uganda,5A Credit market regulation,8.90
+Table 2.15,Uganda,5B Labour market regulation,6.43
+Table 2.15,Uganda,5Cii Bureaucracy costs,4.44
+Table 2.15,Uganda,5Civ Tax compliance,5.16
+Table 2.15,Tanzania,Area 5 rating (rank),6.60 (72)
+Table 2.15,Tanzania,5A Credit market regulation,8.82
+Table 2.15,Tanzania,5B Labour market regulation,5.39
+Table 2.15,Tanzania,5Cii Bureaucracy costs,4.00
+Table 2.15,Tanzania,5Civ Tax compliance,5.09
+Table 2.15,Burundi,Area 5 rating (rank),6.41 (87)
+Table 2.15,Burundi,5A Credit market regulation,8.41
+Table 2.15,Burundi,5B Labour market regulation,7.31
+Table 2.15,Burundi,5Cii Bureaucracy costs,3.78
+Table 2.15,Burundi,5Civ Tax compliance,4.95
+Table 2.15,South Africa,Area 5 rating (rank),6.37 (91)
+Table 2.15,South Africa,5A Credit market regulation,8.77
+Table 2.15,South Africa,5B Labour market regulation,5.46
+Table 2.15,South Africa,5Cii Bureaucracy costs,3.78
+Table 2.15,South Africa,5Civ Tax compliance,7.57
+Table 2.15,Kenya,Area 5 rating (rank),6.30 (97)
+Table 2.15,Kenya,5A Credit market regulation,7.58
+Table 2.15,Kenya,5B Labour market regulation,6.71
+Table 2.15,Kenya,5Cii Bureaucracy costs,4.89
+Table 2.15,Kenya,5Civ Tax compliance,6.49
+Table 2.15,Botswana,Area 5 rating (rank),6.17 (108)
+Table 2.15,Botswana,5A Credit market regulation,9.77
+Table 2.15,Botswana,5B Labour market regulation,5.64
+Table 2.15,Botswana,5Cii Bureaucracy costs,5.78
+Table 2.15,Botswana,5Civ Tax compliance,4.33
+Table 2.15,Zambia,Area 5 rating (rank),5.87 (119)
+Table 2.15,Zambia,5A Credit market regulation,9.00
+Table 2.15,Zambia,5B Labour market regulation,6.30
+Table 2.15,Zambia,5Cii Bureaucracy costs,4.89
+Table 2.15,Zambia,5Civ Tax compliance,4.11
+Table 2.15,Comoros,Area 5 rating (rank),5.83 (123)
+Table 2.15,Comoros,5A Credit market regulation,7.95
+Table 2.15,Comoros,5B Labour market regulation,4.88
+Table 2.15,Comoros,5Cii Bureaucracy costs,3.33
+Table 2.15,Comoros,5Civ Tax compliance,5.69
+Table 2.15,Malawi,Area 5 rating (rank),5.77 (125)
+Table 2.15,Malawi,5A Credit market regulation,6.67
+Table 2.15,Malawi,5B Labour market regulation,5.92
+Table 2.15,Malawi,5Cii Bureaucracy costs,4.22
+Table 2.15,Malawi,5Civ Tax compliance,6.55
+Table 2.15,Namibia,Area 5 rating (rank),5.73 (127)
+Table 2.15,Namibia,5A Credit market regulation,8.62
+Table 2.15,Namibia,5B Labour market regulation,4.96
+Table 2.15,Namibia,5Cii Bureaucracy costs,5.33
+Table 2.15,Namibia,5Civ Tax compliance,3.31
+Table 2.15,Eswatini,Area 5 rating (rank),5.48 (134)
+Table 2.15,Eswatini,5A Credit market regulation,8.57
+Table 2.15,Eswatini,5B Labour market regulation,5.70
+Table 2.15,Eswatini,5Cii Bureaucracy costs,4.00
+Table 2.15,Eswatini,5Civ Tax compliance,4.32
+Table 2.15,Lesotho,Area 5 rating (rank),5.45 (135)
+Table 2.15,Lesotho,5A Credit market regulation,7.97
+Table 2.15,Lesotho,5B Labour market regulation,5.95
+Table 2.15,Lesotho,5Cii Bureaucracy costs,4.44
+Table 2.15,Lesotho,5Civ Tax compliance,3.17
+Table 2.15,Madagascar,Area 5 rating (rank),5.27 (140)
+Table 2.15,Madagascar,5A Credit market regulation,7.10
+Table 2.15,Madagascar,5B Labour market regulation,4.38
+Table 2.15,Madagascar,5Cii Bureaucracy costs,3.33
+Table 2.15,Madagascar,5Civ Tax compliance,6.47
+Table 2.15,"Congo, Dem. Rep.",Area 5 rating (rank),5.26 (142)
+Table 2.15,"Congo, Dem. Rep.",5A Credit market regulation,9.06
+Table 2.15,"Congo, Dem. Rep.",5B Labour market regulation,3.86
+Table 2.15,"Congo, Dem. Rep.",5Cii Bureaucracy costs,0.00
+Table 2.15,"Congo, Dem. Rep.",5Civ Tax compliance,3.06
+Table 2.15,Mozambique,Area 5 rating (rank),5.21 (145)
+Table 2.15,Mozambique,5A Credit market regulation,6.33
+Table 2.15,Mozambique,5B Labour market regulation,4.29
+Table 2.15,Mozambique,5Cii Bureaucracy costs,3.33
+Table 2.15,Mozambique,5Civ Tax compliance,6.38
+Table 2.15,Angola,Area 5 rating (rank),4.93 (151)
+Table 2.15,Angola,5A Credit market regulation,7.67
+Table 2.15,Angola,5B Labour market regulation,3.33
+Table 2.15,Angola,5Cii Bureaucracy costs,6.00
+Table 2.15,Angola,5Civ Tax compliance,4.64
+Table 2.15,Somalia,Area 5 rating (rank),4.33 (160)
+Table 2.15,Somalia,5A Credit market regulation,..
+Table 2.15,Somalia,5B Labour market regulation,5.62
+Table 2.15,Somalia,5Cii Bureaucracy costs,0.00
+Table 2.15,Somalia,5Civ Tax compliance,0.00
+Table 2.15,Zimbabwe,Area 5 rating (rank),4.18 (161)
+Table 2.15,Zimbabwe,5A Credit market regulation,3.63
+Table 2.15,Zimbabwe,5B Labour market regulation,6.63
+Table 2.15,Zimbabwe,5Cii Bureaucracy costs,2.22
+Table 2.15,Zimbabwe,5Civ Tax compliance,4.89
+Table 2.15,SADC average (excl. Tanzania),Area 5 rating (rank),5.74
+Table 2.15,SADC average (excl. Tanzania),5A Credit market regulation,7.73
+Table 2.15,SADC average (excl. Tanzania),5B Labour market regulation,5.44
+Table 2.15,SADC average (excl. Tanzania),5Cii Bureaucracy costs,4.40
+Table 2.15,SADC average (excl. Tanzania),5Civ Tax compliance,5.30
+Table 2.15,EAC average (excl. Tanzania),Area 5 rating (rank),6.01
+Table 2.15,EAC average (excl. Tanzania),5A Credit market regulation,8.62
+Table 2.15,EAC average (excl. Tanzania),5B Labour market regulation,5.97
+Table 2.15,EAC average (excl. Tanzania),5Cii Bureaucracy costs,3.41
+Table 2.15,EAC average (excl. Tanzania),5Civ Tax compliance,4.44
+Table 2.15,SADC ∪ EAC average (excl. Tanzania),Area 5 rating (rank),5.84
+Table 2.15,SADC ∪ EAC average (excl. Tanzania),5A Credit market regulation,7.89
+Table 2.15,SADC ∪ EAC average (excl. Tanzania),5B Labour market regulation,5.68
+Table 2.15,SADC ∪ EAC average (excl. Tanzania),5Cii Bureaucracy costs,4.32
+Table 2.15,SADC ∪ EAC average (excl. Tanzania),5Civ Tax compliance,5.15
+Table 2.15,Sub-Saharan Africa average,Area 5 rating (rank),5.90
+Table 2.15,Sub-Saharan Africa average,5A Credit market regulation,8.24
+Table 2.15,Sub-Saharan Africa average,5B Labour market regulation,5.42
+Table 2.15,Sub-Saharan Africa average,5Cii Bureaucracy costs,4.00
+Table 2.15,Sub-Saharan Africa average,5Civ Tax compliance,4.94
+Table 2.15,World average,Area 5 rating (rank),6.36
+Table 2.15,World average,5A Credit market regulation,8.33
+Table 2.15,World average,5B Labour market regulation,5.48
+Table 2.15,World average,5Cii Bureaucracy costs,5.16
+Table 2.15,World average,5Civ Tax compliance,5.87

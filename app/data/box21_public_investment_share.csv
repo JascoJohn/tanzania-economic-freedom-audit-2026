@@ -1,0 +1,15 @@
+# Source: Final report, Box 2.1: National Bureau of Statistics, national accounts 2017-23 and rebased 2019-25, Table 23; IMF Investment and Capital Stock Dataset; World Development Indicators; EFW component 1C for Tanzania. Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: data/processed/1C/1C_reconciliation_efw2026.csv
+year,efw_1C_raw_share_pct,efw_1C_rating,nbs2017_23_c_all_public_pct,nbs2019_25_rebased_c_all_public_pct,wdi_implied_public_share_pct,imf_icsd_gg_share_pct
+2014,22.6,7.83,,,28.37,27.99
+2015,22.58,7.83,,,28.78,28.67
+2016,25.0,7.14,,,28.75,29.7
+2017,25.0,7.14,30.9,,28.75,30.9
+2018,30.44,5.59,30.34,,30.44,30.34
+2019,37.59,3.55,29.7,29.7,37.59,29.7
+2020,39.31,3.05,30.9,30.9,39.31,
+2021,42.55,2.13,30.25,30.25,42.55,
+2022,43.25,1.93,29.64,29.64,43.25,
+2023,44.07,1.69,30.9,29.3,44.07,
+2024,41.86,2.33,,30.0,,
+2025,,,,30.36,,

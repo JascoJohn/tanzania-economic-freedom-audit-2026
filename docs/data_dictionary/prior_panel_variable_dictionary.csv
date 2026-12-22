@@ -1,0 +1,44 @@
+variable,description,source,notes
+iso3,ISO3 country code,EFW workbook,merge key
+country,Country name,EFW workbook,
+year,Calendar year,,2000-2023
+gdppc_growth,"Real GDP per capita growth, annual %",WDI NY.GDP.PCAP.KD.ZG,OUTCOME
+inv_gdp,"Gross capital formation, % of GDP",WDI NE.GDI.TOTL.ZS,OUTCOME
+fdi_gdp,"FDI, net inflows, % of GDP",WDI BX.KLT.DINV.WD.GD.ZS,OUTCOME
+exports_gdp,"Exports of goods and services, % of GDP",WDI NE.EXP.GNFS.ZS,OUTCOME
+emp_growth,"Employment growth, annual % (constructed)",100*(employment_t/employment_t-1 - 1),OUTCOME; based on MODELLED ILO estimate; missing unless t-1 observed
+SUMMARY,EFW summary rating (0-10),EFW Panel Dataset sheet (chain-linked),
+AREA1,EFW Area 1 rating (0-10),EFW Panel Dataset sheet (chain-linked),
+AREA2,EFW Area 2 rating (0-10),EFW Panel Dataset sheet (chain-linked),Area 2 = gender-adjusted
+AREA3,EFW Area 3 rating (0-10),EFW Panel Dataset sheet (chain-linked),
+AREA4,EFW Area 4 rating (0-10),EFW Panel Dataset sheet (chain-linked),
+AREA5,EFW Area 5 rating (0-10),EFW Panel Dataset sheet (chain-linked),
+AREA1_L1,"AREA1, lagged one year",derived,missing unless t-1 observed
+AREA2_L1,"AREA2, lagged one year",derived,missing unless t-1 observed
+AREA3_L1,"AREA3, lagged one year",derived,missing unless t-1 observed
+AREA4_L1,"AREA4, lagged one year",derived,missing unless t-1 observed
+AREA5_L1,"AREA5, lagged one year",derived,missing unless t-1 observed
+SUMMARY_idx,EFW summary rating,EFW Index 1970-2023 sheet,robustness
+AREA1_idx,EFW Area 1 rating,EFW Index 1970-2023 sheet,robustness (Spec D)
+AREA2_idx,EFW Area 2 rating,EFW Index 1970-2023 sheet,robustness (Spec D); Area 2 = with gender adjustment
+AREA2_nogender_idx,EFW Area 2 without gender adjustment,EFW Index 1970-2023 sheet,"reference only, not used"
+AREA3_idx,EFW Area 3 rating,EFW Index 1970-2023 sheet,robustness (Spec D)
+AREA4_idx,EFW Area 4 rating,EFW Index 1970-2023 sheet,robustness (Spec D)
+AREA5_idx,EFW Area 5 rating,EFW Index 1970-2023 sheet,robustness (Spec D)
+AREA1_idx_L1,"AREA1_idx, lagged one year",derived,
+AREA2_idx_L1,"AREA2_idx, lagged one year",derived,
+AREA3_idx_L1,"AREA3_idx, lagged one year",derived,
+AREA4_idx_L1,"AREA4_idx, lagged one year",derived,
+AREA5_idx_L1,"AREA5_idx, lagged one year",derived,
+ln_gdppc_L1,"log real GDP per capita (const 2015 US$), lagged one year",WDI NY.GDP.PCAP.KD,CONTROL (convergence)
+pop_growth,"Population growth, annual %",WDI SP.POP.GROW,CONTROL
+nat_res_rents,"Total natural resource rents, % of GDP",WDI NY.GDP.TOTL.RT.ZS,CONTROL
+tot_change,"Net barter terms of trade, annual % change",WDI TT.PRI.MRCH.XD.WD,CONTROL (if coverage allows)
+gdppc_const,"GDP per capita, constant 2015 US$",WDI NY.GDP.PCAP.KD,level
+ln_gdppc,log GDP per capita,derived,
+tot_index,Net barter terms of trade index (2015=100),WDI TT.PRI.MRCH.XD.WD,level
+emp_pop_ratio,"Employment to population ratio, 15+, % (modelled ILO estimate)",WDI SL.EMP.TOTL.SP.ZS,MODELLED ILO series
+pop_total,"Population, total",WDI SP.POP.TOTL,
+pop_0014,"Population ages 0-14, total",WDI SP.POP.0014.TO,
+pop_15plus,Population 15+ = pop_total - pop_0014,derived,
+employment,Employment level = emp_pop_ratio/100 * pop_15plus,derived,modelled ILO basis

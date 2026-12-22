@@ -1,0 +1,208 @@
+# EFW 2026 extension - run configuration. All parameters used by scripts/*.py live here.
+# public_mode: true runs only what a public user can reproduce (run_all.py --public sets it for one run):
+# every check that needs an input that is not distributed (the 2025-edition reference file, the frozen 2025-edition panel) and the
+# impact-model gates G1-G3 are skipped; WDI/WGI are downloaded from the World Bank API when no cache is present.
+public_mode: false
+paths:
+  # Every path is relative to the repository root.
+  run_dir: "build/efw2026"                            # reruns write here; archived outputs are in outputs/efw2026
+  report_docx: "data/raw/report/reference_tables_efw2025.docx"   # reference tables for the 2025-edition checks (not distributed)
+  efw_2026: "data/raw/fraser_efw/efotw-2026-master-index-data-for-researchers-iso.xlsx"
+  efw_2025: "data/raw/fraser_efw/efotw-2025-master-index-data-for-researchers-iso.xlsx"
+  recon_1c_2026: "data/processed/1C/1C_reconciliation_efw2026.csv"
+  recon_1c_box21: "data/processed/1C/1C_reconciliation.csv"
+  prior_lib: "code/03_efw_analysis/lib_extract_efw_trends_efw2026.py"          # verbatim copy of extract_efw_trends.py
+  prior_impact_dir: "data/intermediate/prior_run_efw2025"
+  prior_regression_results: "data/intermediate/prior_run_efw2025/results/all_results.csv"   # + vcov_areas.csv, regression_meta.csv (same folder)
+  prior_scenario_xlsx: "data/intermediate/prior_run_efw2025/scenario_effects.xlsx"        # not read by any step (not copied)
+  prior_area1_decomp: "data/intermediate/prior_run_efw2025/04_area1_score_decomposition.csv"  # step 04 gate (was hard-coded)
+  wdi_cache: "data/raw/wdi/wdi_raw_efw2026.csv"       # cached WDI download of 24 Oct 2026; run_all.py seeds run_dir with it
+  wdi_cache_meta: "data/raw/wdi/wdi_download_meta_efw2026.json"
+  # ---- side pipelines
+  efw_annual_dir: "data/raw/fraser_efw/annual_csv_2025_edition"
+  nbs_1c_dir: "data/raw/nbs_1c"                       # inputs of code/05_data_reconciliation/build_1C_table.py
+  nbs_1c_out: "build/1C"
+  report_out: "build/report"
+  report_tables_xlsx: "outputs/efw2026/tables/report_tables_efw2026.xlsx"   # published tables of the run
+  literature_out: "build/literature"
+  # Literature corpus: not distributed (EXCLUDED.md). Set these paths to your own copy.
+  corpus_pillar_01: "data/raw/literature/pillar_01"
+  corpus_pillar_02: "data/raw/literature/pillar_02"
+  corpus_pillar_05: "data/raw/literature/pillar_05"
+
+file_suffix: "_efw2026"
+tables_xlsx: "tables/report_tables_efw2026.xlsx"     # one sheet per report table
+
+editions:
+  "2025": {sheet: "EFW Index 1970-2023", panel_sheet: "EFW Panel Dataset", header_row: 4, last_year: 2023}
+  "2026": {sheet: "EFW Ratings",          panel_sheet: "EFW Panel Dataset", header_row: 4, last_year: 2024}
+
+window:
+  "2025": {start: 2014, end: 2023}
+  "2026": {start: 2014, end: 2024}
+
+# 2025-edition reference Table 2.1 lists every year; component tables use these years
+component_table_years:
+  "2025":                                   # years as printed in 2025-edition reference (validation gate)
+    T2.6:  [2014, 2015, 2017, 2019, 2021, 2023]
+    T2.8:  [2014, 2016, 2017, 2018, 2020, 2023]
+    T2.10: [2014, 2016, 2018, 2020, 2022, 2023]
+    T2.12: [2014, 2017, 2020, 2021, 2022, 2023]
+    T2.14: [2014, 2016, 2018, 2020, 2022, 2023]
+  "2026": [2014, 2016, 2018, 2020, 2022, 2023, 2024]
+
+validation:
+  tolerance: 0.01
+  tza_published:
+    "2026": {year: 2024, summary: 6.26, rank: 104}
+    "2025": {year: 2023, summary: 6.27, rank: 102}
+  n_rated_label: "of 165"                   # 2025-edition reference rank denominators (2025 edition)
+
+regions:
+  ssa_label: "Sub-Saharan Africa"           # World Bank Region column in the EFW sheet
+
+comparators:
+  focus: "TZA"
+  SADC: [AGO, BWA, COM, COD, SWZ, LSO, MDG, MWI, MUS, MOZ, NAM, SYC, ZAF, TZA, ZMB, ZWE]
+  EAC:  [BDI, COD, KEN, RWA, SSD, SOM, TZA, UGA]
+  old_six:
+    EAC peers: [KEN, UGA, RWA]
+    Continental benchmarks: [MUS, BWA, NAM]
+  top_quartile_share: 0.25                   # SADC∪EAC top-quartile benchmark (Step 7)
+
+# Index aggregation rules (Gwartney, Lawson & Murphy): equal-weight means of available items
+aggregation:
+  components_from_subcomponents:
+    1A: [1Ai, 1Aii]
+    1D: [1Di, 1Dii]
+    4A: [4Ai, 4Aii, 4Aiii]
+    4B: [4Bi, 4Bii]
+    4D: [4Di, 4Dii, 4Diii, 4Div]
+    5A: [5Ai, 5Aii, 5Aiii]
+    5B: [5Bi, 5Bii, 5Biii, 5Biv, 5Bv, 5Bvi, 5Bvii]
+    5C: [5Ci, 5Cii, 5Ciii, 5Civ]
+    5D: [5Di, 5Dii, 5Diii]
+  areas:
+    AREA1: [1A, 1B, 1C, 1D, 1E]
+    AREA2_UNADJ: [2A, 2B, 2C, 2D, 2E, 2F, 2G, 2H]
+    AREA3: [3A, 3B, 3C, 3D]
+    AREA4: [4A, 4B, 4C, 4D]
+    AREA5: [5A, 5B, 5C, 5D]
+  gender_adjustment: "AREA2 = AREA2_UNADJ * (1 + GDI) / 2"   # exact for all country-years in both editions (Step 1 log)
+  summary: [AREA1, AREA2, AREA3, AREA4, AREA5]
+
+decomposition:
+  periods: [[2014, 2024], [2023, 2024]]
+  periods_2025_gate: [[2014, 2023]]
+  sum_tolerance: 1.0e-9                      # contributions must sum exactly (unrounded)
+
+vintage:
+  diff_threshold: 0.01
+  years: [2014, 2023]
+
+sensitivity_1c:
+  vmax: 50
+  vmin: 15
+  clip: [0, 10]
+  # Sensitivity series: NBS definition (c)
+  splice:
+    - {years: [2014, 2016], column: imf_icsd_gg_share_pct,               label: "IMF ICSD general government"}
+    - {years: [2017, 2018], column: nbs2017_23_c_all_public_pct,          label: "NBS 2017-23 edition, (c)"}
+    - {years: [2019, 2024], column: nbs2019_25_rebased_c_all_public_pct,  label: "NBS 2019-25 rebased edition, (c)"}
+  # Box 2.1 original series (2025-edition reference), reported alongside for traceability
+  box21:
+    - {years: [2014, 2016], column: imf_icsd_gg_share_pct,      label: "IMF ICSD general government"}
+    - {years: [2017, 2023], column: nbs2017_23_c_all_public_pct, label: "NBS 2017-23 edition, (c)"}
+  box21_reference_values: {1C_2023: 5.5, area1_2014: 7.0, area1_2023: 6.6, summary_2014: 6.43, summary_2023: 6.42}
+
+gap_test:
+  component_rule_group: SADC_EAC             # 24-10-2026: leader = best-rated member on the substituted component (06b)
+  # Step 6(b): per area, set the single component driving Tanzania's gap to the leading peer level
+  peer_groups: [EAC, SADC_EAC]               # leading peer = best-rated member of the group on the area
+  leader_rules: [literal, complete_coverage]  # literal = best-rated member; complete_coverage = best-rated member with every
+                                             # component of the area rated (both reported; exclusions logged)
+
+scenarios:
+  baseline_year: 2024
+  baseline_year_2025_gate: 2023
+  benchmarks:
+    EAC3: [KEN, UGA, RWA]
+    SADC_EAC_TOPQ: top_quartile               # mean of the top quartile of SADC∪EAC on each component
+  # Reform-to-component mapping reconstructed from Appendix 4/6 targets and Table 3.4 (validated on 2025)
+  reforms:
+    B1:  {components: [1C]}
+    B5:  {components: [2C]}
+    B6:  {components: [GDI], target: 1.0}
+    B7:  {components: [2B, 2F]}
+    B8:  {components: [4Div]}
+    B10: {components: [2H]}
+    B12: {components: [3D], discrete: [0, 5, 10]}
+    B14: {components: [4Bii]}
+    B15: {components: [4Bi]}
+    B16: {components: [4Di, 4Dii]}
+    B18: {components: [5Ci, 5Cii, 5Dii]}
+    B20: {components: [5Civ]}
+    B21: {components: [5Aii]}
+    B22: {components: [5Bi, 5Bii, 5Biii, 5Biv, 5Bv, 5Bvii]}
+  low_reforms: [B5, B7, B14]                  # reforms under way when 2025-edition reference scenarios were set (inferred, validated)
+  share_low: 0.5
+  share_moderate: 0.5
+  share_high: 1.0
+  reference_table31:                             # validation targets (area deltas, 2025-edition reference Table 3.1 / 04_scenarios.py)
+    Low:      {1: 0.00, 2: 0.09, 3: 0.00, 4: 0.28, 5: 0.00}
+    Moderate: {1: 0.13, 2: 0.25, 3: 1.25, 4: 0.61, 5: 0.18}
+    High:     {1: 0.26, 2: 0.51, 3: 1.25, 4: 1.22, 5: 0.44}
+
+impact:
+  prior_panel_csv: "data/intermediate/prior_run_efw2025/ssa_efw_wdi_panel.csv"
+  panel_columns_2026:                        # EFW Panel Dataset sheet, 2026 edition (renamed vs 2025)
+    "ECONOMIC FREEDOM ALL AREAS Panel Data Set": SUMMARY
+    "Area 1: Size of Government": AREA1
+    "Area 2: Legal System & Property Rights": AREA2
+    "Area 3: Sound Money": AREA3
+    "Area 4: Freedom to Trade Internationally": AREA4
+    "Area 5: Regulation": AREA5
+  use_cached_wdi: true                       # reuse tables/wdi_raw_efw2026.csv (download of 24-10-2026) so reruns match
+  welfare_outcomes: [poverty_headcount, child_employment, control_corruption]
+  periods_5yr: [[2000, 2004], [2005, 2009], [2010, 2014], [2015, 2019], [2020, 2024]]
+  min_years_5yr: 3
+  year_min: 2000
+  wdi_min: 1999
+  year_max_request: 2025                     # extended as far as WDI allows; actual end logged
+  core_p: 0.10
+  phase_in: {2026: 0.0, 2027: 0.5, 2028: 1.0}
+  horizon: 2030
+  gdp_2025_usd_bn: 91.8                      # 2025-edition reference §3.2.2
+  employment_m: 23.5
+  controls: [ln_gdppc_L1, pop_growth, nat_res_rents]
+  wdi:
+    NY.GDP.PCAP.KD.ZG: gdppc_growth
+    NE.GDI.TOTL.ZS: inv_gdp
+    BX.KLT.DINV.WD.GD.ZS: fdi_gdp
+    NE.EXP.GNFS.ZS: exports_gdp
+    SL.EMP.TOTL.SP.ZS: emp_pop_ratio
+    SP.POP.TOTL: pop_total
+    SP.POP.0014.TO: pop_0014
+    NY.GDP.PCAP.KD: gdppc_const
+    SP.POP.GROW: pop_growth
+    NY.GDP.TOTL.RT.ZS: nat_res_rents
+    SI.POV.DDAY: poverty_headcount
+    SL.TLF.0714.ZS: child_employment
+  wgi:
+    GOV_WGI_CC.EST: control_corruption
+  outcomes: [gdppc_growth, inv_gdp, fdi_gdp, exports_gdp, emp_growth, poverty_headcount, child_employment, control_corruption]
+  outcomes_reference: [gdppc_growth, inv_gdp, fdi_gdp, exports_gdp, emp_growth]
+
+figures:
+  dpi: 300
+  # dataviz reference palette, categorical slots 1-3 (documented all-pairs pass, light mode);
+  # SSA is a neutral reference line (grey, dashed); aqua < 3:1 contrast -> direct labels on every line
+  focus_color: "#2a78d6"
+  other_color: "#c9c8c2"
+  negative_color: "#e34948"
+  positive_color: "#2a78d6"
+  text_secondary: "#52514e"
+  series_colors: {TZA: "#2a78d6", SADC: "#eb6834", EAC: "#1baf7a", SSA: "#8a8984"}
+
+comparator_averages:
+  exclude_focus: true                          # group averages exclude Tanzania (gap = Tanzania minus the others)

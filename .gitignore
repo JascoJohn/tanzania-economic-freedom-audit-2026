@@ -1,0 +1,15 @@
+# Local environments and build products (never committed)
+.venv/
+venv/
+build/
+dist/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# Raw third-party data is not redistributed; obtain it with data/fetch_raw_data.py
+data/raw/
+
+# Office lock files
+~$*
+*.tmp

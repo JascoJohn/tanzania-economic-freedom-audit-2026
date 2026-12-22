@@ -1,0 +1,34 @@
+# Source: Authors' calculations for Box 2.1 of the final report (illustrative, not a re-rating). Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheet S6_1C_sensitivity
+series,year,share_used_pct,share_source,EFW_share_pct,1C_published,1C_sensitivity,AREA1_published,AREA1_sensitivity,SUMMARY_published,SUMMARY_sensitivity,SUMMARY_change_vs_published,ranks
+Sensitivity: NBS (c) spliced (2026 ed.),2014,27.99,IMF ICSD general government,22.603,7.828,6.289,7.302,6.994,6.49,6.43,-0.06,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2015,28.67,IMF ICSD general government,22.581,7.834,6.094,7.345,6.997,6.55,6.481,-0.069,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2016,29.7,IMF ICSD general government,25.0,7.143,5.8,7.097,6.829,6.53,6.476,-0.054,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2017,30.9,"NBS 2017-23 edition, (c)",25.0,7.143,5.457,6.995,6.658,6.52,6.455,-0.065,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2018,30.34,"NBS 2017-23 edition, (c)",30.44,5.589,5.617,6.783,6.789,6.49,6.493,0.003,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2019,29.7,"NBS 2019-25 rebased edition, (c)",37.59,3.546,5.8,6.487,6.938,6.45,6.538,0.088,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2020,30.9,"NBS 2019-25 rebased edition, (c)",39.31,3.054,5.457,6.333,6.813,6.36,6.454,0.094,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2021,30.25,"NBS 2019-25 rebased edition, (c)",42.55,2.129,5.643,6.091,6.794,6.18,6.316,0.136,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2022,29.64,"NBS 2019-25 rebased edition, (c)",43.25,1.929,5.817,5.953,6.73,6.28,6.434,0.154,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2023,29.3,"NBS 2019-25 rebased edition, (c)",44.07,1.694,5.914,5.867,6.711,6.27,6.441,0.171,not recomputed
+Sensitivity: NBS (c) spliced (2026 ed.),2024,30.0,"NBS 2019-25 rebased edition, (c)",41.86,2.326,5.714,5.794,6.472,6.26,6.392,0.132,not recomputed
+Box 2.1 original series (2026 ed.),2014,27.99,IMF ICSD general government,22.603,7.828,6.289,7.302,6.994,6.49,6.43,-0.06,not recomputed
+Box 2.1 original series (2026 ed.),2015,28.67,IMF ICSD general government,22.581,7.834,6.094,7.345,6.997,6.55,6.481,-0.069,not recomputed
+Box 2.1 original series (2026 ed.),2016,29.7,IMF ICSD general government,25.0,7.143,5.8,7.097,6.829,6.53,6.476,-0.054,not recomputed
+Box 2.1 original series (2026 ed.),2017,30.9,"NBS 2017-23 edition, (c)",25.0,7.143,5.457,6.995,6.658,6.52,6.455,-0.065,not recomputed
+Box 2.1 original series (2026 ed.),2018,30.34,"NBS 2017-23 edition, (c)",30.44,5.589,5.617,6.783,6.789,6.49,6.493,0.003,not recomputed
+Box 2.1 original series (2026 ed.),2019,29.7,"NBS 2017-23 edition, (c)",37.59,3.546,5.8,6.487,6.938,6.45,6.538,0.088,not recomputed
+Box 2.1 original series (2026 ed.),2020,30.9,"NBS 2017-23 edition, (c)",39.31,3.054,5.457,6.333,6.813,6.36,6.454,0.094,not recomputed
+Box 2.1 original series (2026 ed.),2021,30.25,"NBS 2017-23 edition, (c)",42.55,2.129,5.643,6.091,6.794,6.18,6.316,0.136,not recomputed
+Box 2.1 original series (2026 ed.),2022,29.64,"NBS 2017-23 edition, (c)",43.25,1.929,5.817,5.953,6.73,6.28,6.434,0.154,not recomputed
+Box 2.1 original series (2026 ed.),2023,30.9,"NBS 2017-23 edition, (c)",44.07,1.694,5.457,5.867,6.619,6.27,6.423,0.153,not recomputed
+"Box 2.1 series, 2025 ed.",2014,27.99,IMF ICSD general government,22.603,7.828,6.289,7.302,6.994,6.48,6.422,-0.058,not recomputed
+"Box 2.1 series, 2025 ed.",2015,28.67,IMF ICSD general government,22.581,7.834,6.094,7.345,6.997,6.54,6.474,-0.066,not recomputed
+"Box 2.1 series, 2025 ed.",2016,29.7,IMF ICSD general government,25.0,7.143,5.8,7.097,6.829,6.52,6.468,-0.052,not recomputed
+"Box 2.1 series, 2025 ed.",2017,30.9,"NBS 2017-23 edition, (c)",25.0,7.143,5.457,6.995,6.658,6.52,6.448,-0.072,not recomputed
+"Box 2.1 series, 2025 ed.",2018,30.34,"NBS 2017-23 edition, (c)",30.44,5.589,5.617,6.783,6.789,6.48,6.486,0.006,not recomputed
+"Box 2.1 series, 2025 ed.",2019,29.7,"NBS 2017-23 edition, (c)",37.59,3.546,5.8,6.487,6.938,6.44,6.531,0.091,not recomputed
+"Box 2.1 series, 2025 ed.",2020,30.9,"NBS 2017-23 edition, (c)",39.31,3.054,5.457,6.333,6.813,6.42,6.512,0.092,not recomputed
+"Box 2.1 series, 2025 ed.",2021,30.25,"NBS 2017-23 edition, (c)",42.55,2.129,5.643,6.091,6.794,6.17,6.315,0.145,not recomputed
+"Box 2.1 series, 2025 ed.",2022,29.64,"NBS 2017-23 edition, (c)",43.25,1.929,5.817,5.953,6.73,6.28,6.438,0.158,not recomputed
+"Box 2.1 series, 2025 ed.",2023,30.9,"NBS 2017-23 edition, (c)",44.07,1.694,5.457,5.867,6.619,6.27,6.424,0.154,not recomputed

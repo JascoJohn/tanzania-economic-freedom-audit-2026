@@ -1,0 +1,13 @@
+# PUBLIC COPY: a leader's component value that the final report does not print, and the area and summary changes from which it could be worked out, are shown as [withheld].
+2026-10-24 23:45:23,801 INFO moved 20 rows of the area-leader variants to validation_efw2026.xlsx
+2026-10-24 23:45:27,122 INFO excluded from all components: SSD - not in the 2024 EFW ratings (unrated)
+2026-10-24 23:45:27,126 INFO AREA1 1C: excluded (component not rated in 2024): Somalia (SOM)
+2026-10-24 23:45:27,128 INFO AREA1: driver 1C 2.33 -> 10.00 (leader Namibia, 19 members rated); area +1.53; summary +0.307
+2026-10-24 23:45:27,131 INFO AREA2 2D: excluded (component not rated in 2024): Burundi (BDI), Comoros (COM), Lesotho (LSO), Mauritius (MUS), Rwanda (RWA), Eswatini (SWZ), Seychelles (SYC)
+2026-10-24 23:45:27,137 INFO AREA2: driver 2D 5.83 -> [withheld] (leader Namibia, 13 members rated); area [withheld]; summary [withheld]
+2026-10-24 23:45:27,146 INFO AREA3 3A: excluded (component not rated in 2024): Somalia (SOM)
+2026-10-24 23:45:27,149 INFO AREA3: driver 3D 5.00 -> 10.00 (leader Mauritius, tied with 8 more, 20 members rated); area +1.25; summary +0.250
+2026-10-24 23:45:27,154 INFO AREA4: driver 4B 2.28 -> 8.40 (leader Mauritius, 20 members rated); area +1.53; summary +0.306
+2026-10-24 23:45:27,154 INFO AREA5 5A: excluded (component not rated in 2024): Somalia (SOM)
+2026-10-24 23:45:27,158 INFO AREA5: driver 5B 5.39 -> 7.33 (leader Mauritius, 20 members rated); area +0.49; summary +0.097
+2026-10-24 23:45:30,499 INFO STEP 6(b) revision complete

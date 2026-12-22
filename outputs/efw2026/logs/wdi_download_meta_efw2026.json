@@ -1,0 +1,19 @@
+{
+  "downloaded": "2026-10-24T23:32:58",
+  "source": "https://api.worldbank.org/v2 (WDI source 2; WGI source 3)",
+  "lastupdated": {
+    "NY.GDP.PCAP.KD.ZG": "2026-10-08",
+    "NE.GDI.TOTL.ZS": "2026-10-08",
+    "BX.KLT.DINV.WD.GD.ZS": "2026-10-08",
+    "NE.EXP.GNFS.ZS": "2026-10-08",
+    "SL.EMP.TOTL.SP.ZS": "2026-10-08",
+    "SP.POP.TOTL": "2026-10-08",
+    "SP.POP.0014.TO": "2026-10-08",
+    "NY.GDP.PCAP.KD": "2026-10-08",
+    "SP.POP.GROW": "2026-10-08",
+    "NY.GDP.TOTL.RT.ZS": "2026-10-08",
+    "SI.POV.DDAY": "2026-10-08",
+    "SL.TLF.0714.ZS": "2026-10-08",
+    "GOV_WGI_CC.EST": "2026-09-25"
+  }
+}

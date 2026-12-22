@@ -1,0 +1,37 @@
+2026-10-24 23:31:31,842 INFO GATE 2025 edition 2014-2023
+2026-10-24 23:31:31,842 INFO   sum of area contributions -0.210123 vs published summary change -0.210000 (diff -0.0001; published summary is rounded to 2 dp)
+2026-10-24 23:31:31,845 INFO   AREA1: within-area contributions sum -1.4352305073 vs area change -1.4352305073 -> OK
+2026-10-24 23:31:31,846 INFO   AREA2: within-area contributions sum 0.0267193105 vs area change 0.0267193105 -> OK
+2026-10-24 23:31:31,846 INFO   AREA3: within-area contributions sum 0.5007557464 vs area change 0.5007557464 -> OK
+2026-10-24 23:31:31,847 INFO   AREA4: within-area contributions sum -0.2723324038 vs area change -0.2723324038 -> OK
+2026-10-24 23:31:31,848 INFO   AREA5: within-area contributions sum 0.1294726999 vs area change 0.1294726999 -> OK
+2026-10-24 23:31:32,724 INFO gate note Area 2: Legal System and Property Rights: explained: 2025-edition reference divides the change between rounded ratings (+0.02/5 = +0.00); this run divides the unrounded change (+0.0267/5 = +0.0053)
+2026-10-24 23:31:32,725 INFO gate note Area 4: Freedom to Trade Internationally: explained: 2025-edition reference divides the change between rounded ratings (-0.28/5 = -0.06); this run divides the unrounded change (-0.2723/5 = -0.0545)
+2026-10-24 23:31:36,192 INFO gate Table 2.2 contribution               Area 1: Size of Government                 reference/prior -0.2900 recomputed -0.2870 PASS
+2026-10-24 23:31:36,192 INFO gate Table 2.2 contribution               Area 2: Legal System and Property Rights   reference/prior +0.0000 recomputed +0.0053 PASS
+2026-10-24 23:31:36,192 INFO gate Table 2.2 contribution               Area 3: Sound Money                        reference/prior +0.1000 recomputed +0.1002 PASS
+2026-10-24 23:31:36,193 INFO gate Table 2.2 contribution               Area 4: Freedom to Trade Internationally   reference/prior -0.0600 recomputed -0.0545 PASS
+2026-10-24 23:31:36,193 INFO gate Table 2.2 contribution               Area 5: Regulation                         reference/prior +0.0300 recomputed +0.0259 PASS
+2026-10-24 23:31:36,193 INFO gate Area 1 2015–2023 vs prior output     1A                                         reference/prior -0.0542 recomputed -0.0542 PASS
+2026-10-24 23:31:36,193 INFO gate Area 1 2015–2023 vs prior output     1B                                         reference/prior -0.1281 recomputed -0.1281 PASS
+2026-10-24 23:31:36,193 INFO gate Area 1 2015–2023 vs prior output     1C                                         reference/prior -1.2279 recomputed -1.2279 PASS
+2026-10-24 23:31:36,193 INFO gate Area 1 2015–2023 vs prior output     1D                                         reference/prior +0.0000 recomputed +0.0000 PASS
+2026-10-24 23:31:36,193 INFO gate Area 1 2015–2023 vs prior output     1E                                         reference/prior -0.0680 recomputed -0.0680 PASS
+2026-10-24 23:31:36,193 INFO GATE PASSED
+2026-10-24 23:31:39,445 INFO 2026 edition 2014-2024
+2026-10-24 23:31:39,452 INFO   sum of area contributions -0.235318 vs published summary change -0.230000 (diff -0.0053; published summary is rounded to 2 dp)
+2026-10-24 23:31:39,455 INFO   AREA1: within-area contributions sum -1.5076495123 vs area change -1.5076495123 -> OK
+2026-10-24 23:31:39,456 INFO   AREA2: within-area contributions sum -0.0958437180 vs area change -0.0958437180 -> OK
+2026-10-24 23:31:39,456 INFO   AREA3: within-area contributions sum 0.5980755778 vs area change 0.5980755778 -> OK
+2026-10-24 23:31:39,457 INFO   AREA4: within-area contributions sum -0.2630768482 vs area change -0.2630768482 -> OK
+2026-10-24 23:31:39,458 INFO   AREA5: within-area contributions sum 0.0919052955 vs area change 0.0919052955 -> OK
+2026-10-24 23:31:39,838 INFO   largest component contributions to the summary change: 1C -0.220; 3C +0.061; 4A -0.061; 1E -0.041; 5C +0.040
+2026-10-24 23:31:39,838 INFO 2026 edition 2023-2024
+2026-10-24 23:31:39,847 INFO   sum of area contributions -0.015913 vs published summary change -0.010000 (diff -0.0059; published summary is rounded to 2 dp)
+2026-10-24 23:31:39,850 INFO   AREA1: within-area contributions sum -0.0724190050 vs area change -0.0724190050 -> OK
+2026-10-24 23:31:39,851 INFO   AREA2: within-area contributions sum -0.0694930977 vs area change -0.0694930977 -> OK
+2026-10-24 23:31:39,852 INFO   AREA3: within-area contributions sum 0.0973198314 vs area change 0.0973198314 -> OK
+2026-10-24 23:31:39,853 INFO   AREA4: within-area contributions sum -0.0157444444 vs area change -0.0157444444 -> OK
+2026-10-24 23:31:39,855 INFO   AREA5: within-area contributions sum -0.0192258396 vs area change -0.0192258396 -> OK
+2026-10-24 23:31:40,166 INFO   largest component contributions to the summary change: 1E -0.028; 1C +0.025; 3C +0.015; 1A -0.012; 2F -0.011
+2026-10-24 23:31:41,495 INFO STEP 4 complete

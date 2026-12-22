@@ -1,0 +1,290 @@
+# Source: Final report, Tables 2.6, 2.8, 2.10, 2.12 and 2.14 (Tanzania). Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheets T2.6, T2.8, T2.10, T2.12 and T2.14
+area,code,component,year,rating,table
+Area 1,1A,Government consumption,2014,7.62,Table 2.6
+Area 1,1A,Government consumption,2016,7.7,Table 2.6
+Area 1,1A,Government consumption,2018,7.98,Table 2.6
+Area 1,1A,Government consumption,2020,7.83,Table 2.6
+Area 1,1A,Government consumption,2022,7.58,Table 2.6
+Area 1,1A,Government consumption,2023,7.31,Table 2.6
+Area 1,1A,Government consumption,2024,7.01,Table 2.6
+Area 1,1B,Transfers and subsidies,2014,7.83,Table 2.6
+Area 1,1B,Transfers and subsidies,2016,8.29,Table 2.6
+Area 1,1B,Transfers and subsidies,2018,7.99,Table 2.6
+Area 1,1B,Transfers and subsidies,2020,7.87,Table 2.6
+Area 1,1B,Transfers and subsidies,2022,7.35,Table 2.6
+Area 1,1B,Transfers and subsidies,2023,7.43,Table 2.6
+Area 1,1B,Transfers and subsidies,2024,7.43,Table 2.6
+Area 1,1C,Government investment,2014,7.83,Table 2.6
+Area 1,1C,Government investment,2016,7.14,Table 2.6
+Area 1,1C,Government investment,2018,5.59,Table 2.6
+Area 1,1C,Government investment,2020,3.05,Table 2.6
+Area 1,1C,Government investment,2022,1.93,Table 2.6
+Area 1,1C,Government investment,2023,1.69,Table 2.6
+Area 1,1C,Government investment,2024,2.33,Table 2.6
+Area 1,1D,Top marginal tax rate,2014,6.0,Table 2.6
+Area 1,1D,Top marginal tax rate,2016,6.0,Table 2.6
+Area 1,1D,Top marginal tax rate,2018,6.0,Table 2.6
+Area 1,1D,Top marginal tax rate,2020,6.0,Table 2.6
+Area 1,1D,Top marginal tax rate,2022,6.0,Table 2.6
+Area 1,1D,Top marginal tax rate,2023,6.0,Table 2.6
+Area 1,1D,Top marginal tax rate,2024,6.0,Table 2.6
+Area 1,1E,State ownership of assets,2014,7.24,Table 2.6
+Area 1,1E,State ownership of assets,2016,6.35,Table 2.6
+Area 1,1E,State ownership of assets,2018,6.35,Table 2.6
+Area 1,1E,State ownership of assets,2020,6.91,Table 2.6
+Area 1,1E,State ownership of assets,2022,6.91,Table 2.6
+Area 1,1E,State ownership of assets,2023,6.9,Table 2.6
+Area 1,1E,State ownership of assets,2024,6.21,Table 2.6
+Area 2,2A,Judicial independence,2014,5.51,Table 2.8
+Area 2,2A,Judicial independence,2016,5.76,Table 2.8
+Area 2,2A,Judicial independence,2018,5.58,Table 2.8
+Area 2,2A,Judicial independence,2020,5.76,Table 2.8
+Area 2,2A,Judicial independence,2022,5.71,Table 2.8
+Area 2,2A,Judicial independence,2023,5.8,Table 2.8
+Area 2,2A,Judicial independence,2024,5.8,Table 2.8
+Area 2,2B,Impartial courts,2014,3.96,Table 2.8
+Area 2,2B,Impartial courts,2016,4.18,Table 2.8
+Area 2,2B,Impartial courts,2018,4.13,Table 2.8
+Area 2,2B,Impartial courts,2020,3.96,Table 2.8
+Area 2,2B,Impartial courts,2022,4.12,Table 2.8
+Area 2,2B,Impartial courts,2023,4.15,Table 2.8
+Area 2,2B,Impartial courts,2024,4.03,Table 2.8
+Area 2,2C,Property rights,2014,3.88,Table 2.8
+Area 2,2C,Property rights,2016,4.2,Table 2.8
+Area 2,2C,Property rights,2018,4.05,Table 2.8
+Area 2,2C,Property rights,2020,4.05,Table 2.8
+Area 2,2C,Property rights,2022,4.05,Table 2.8
+Area 2,2C,Property rights,2023,4.05,Table 2.8
+Area 2,2C,Property rights,2024,4.05,Table 2.8
+Area 2,2D,Military interference,2014,6.67,Table 2.8
+Area 2,2D,Military interference,2016,6.67,Table 2.8
+Area 2,2D,Military interference,2018,5.8,Table 2.8
+Area 2,2D,Military interference,2020,5.83,Table 2.8
+Area 2,2D,Military interference,2022,5.83,Table 2.8
+Area 2,2D,Military interference,2023,5.83,Table 2.8
+Area 2,2D,Military interference,2024,5.83,Table 2.8
+Area 2,2E,Integrity of the legal system,2014,7.09,Table 2.8
+Area 2,2E,Integrity of the legal system,2016,7.3,Table 2.8
+Area 2,2E,Integrity of the legal system,2018,7.15,Table 2.8
+Area 2,2E,Integrity of the legal system,2020,6.61,Table 2.8
+Area 2,2E,Integrity of the legal system,2022,6.87,Table 2.8
+Area 2,2E,Integrity of the legal system,2023,6.91,Table 2.8
+Area 2,2E,Integrity of the legal system,2024,6.91,Table 2.8
+Area 2,2F,Contracts,2014,4.64,Table 2.8
+Area 2,2F,Contracts,2016,4.64,Table 2.8
+Area 2,2F,Contracts,2018,4.17,Table 2.8
+Area 2,2F,Contracts,2020,4.64,Table 2.8
+Area 2,2F,Contracts,2022,5.12,Table 2.8
+Area 2,2F,Contracts,2023,5.12,Table 2.8
+Area 2,2F,Contracts,2024,4.64,Table 2.8
+Area 2,2G,Real property,2014,7.87,Table 2.8
+Area 2,2G,Real property,2016,7.47,Table 2.8
+Area 2,2G,Real property,2018,7.46,Table 2.8
+Area 2,2G,Real property,2020,7.02,Table 2.8
+Area 2,2G,Real property,2022,7.02,Table 2.8
+Area 2,2G,Real property,2023,7.02,Table 2.8
+Area 2,2G,Real property,2024,7.02,Table 2.8
+Area 2,2H,Police and crime,2014,4.56,Table 2.8
+Area 2,2H,Police and crime,2016,5.31,Table 2.8
+Area 2,2H,Police and crime,2018,5.08,Table 2.8
+Area 2,2H,Police and crime,2020,5.08,Table 2.8
+Area 2,2H,Police and crime,2022,5.08,Table 2.8
+Area 2,2H,Police and crime,2023,5.08,Table 2.8
+Area 2,2H,Police and crime,2024,5.08,Table 2.8
+Area 3,3A,Money growth,2014,8.13,Table 2.10
+Area 3,3A,Money growth,2016,9.01,Table 2.10
+Area 3,3A,Money growth,2018,9.38,Table 2.10
+Area 3,3A,Money growth,2020,9.99,Table 2.10
+Area 3,3A,Money growth,2022,9.3,Table 2.10
+Area 3,3A,Money growth,2023,8.87,Table 2.10
+Area 3,3A,Money growth,2024,8.86,Table 2.10
+Area 3,3B,Standard deviation of inflation,2014,8.99,Table 2.10
+Area 3,3B,Standard deviation of inflation,2016,9.0,Table 2.10
+Area 3,3B,Standard deviation of inflation,2018,9.34,Table 2.10
+Area 3,3B,Standard deviation of inflation,2020,9.03,Table 2.10
+Area 3,3B,Standard deviation of inflation,2022,9.25,Table 2.10
+Area 3,3B,Standard deviation of inflation,2023,9.31,Table 2.10
+Area 3,3B,Standard deviation of inflation,2024,9.41,Table 2.10
+Area 3,3C,"Inflation, most recent year",2014,7.55,Table 2.10
+Area 3,3C,"Inflation, most recent year",2016,7.93,Table 2.10
+Area 3,3C,"Inflation, most recent year",2018,8.6,Table 2.10
+Area 3,3C,"Inflation, most recent year",2020,8.68,Table 2.10
+Area 3,3C,"Inflation, most recent year",2022,8.26,Table 2.10
+Area 3,3C,"Inflation, most recent year",2023,8.48,Table 2.10
+Area 3,3C,"Inflation, most recent year",2024,8.78,Table 2.10
+Area 3,3D,Foreign currency bank accounts,2014,5.0,Table 2.10
+Area 3,3D,Foreign currency bank accounts,2016,5.0,Table 2.10
+Area 3,3D,Foreign currency bank accounts,2018,5.0,Table 2.10
+Area 3,3D,Foreign currency bank accounts,2020,5.0,Table 2.10
+Area 3,3D,Foreign currency bank accounts,2022,5.0,Table 2.10
+Area 3,3D,Foreign currency bank accounts,2023,5.0,Table 2.10
+Area 3,3D,Foreign currency bank accounts,2024,5.0,Table 2.10
+Area 4,4Ai,Trade tax revenue,2014,8.56,Table 2.12
+Area 4,4Ai,Trade tax revenue,2016,8.11,Table 2.12
+Area 4,4Ai,Trade tax revenue,2018,7.95,Table 2.12
+Area 4,4Ai,Trade tax revenue,2020,5.13,Table 2.12
+Area 4,4Ai,Trade tax revenue,2022,5.73,Table 2.12
+Area 4,4Ai,Trade tax revenue,2023,6.03,Table 2.12
+Area 4,4Ai,Trade tax revenue,2024,5.96,Table 2.12
+Area 4,4Aii,Mean tariff rate,2014,7.44,Table 2.12
+Area 4,4Aii,Mean tariff rate,2016,7.42,Table 2.12
+Area 4,4Aii,Mean tariff rate,2018,7.4,Table 2.12
+Area 4,4Aii,Mean tariff rate,2020,7.38,Table 2.12
+Area 4,4Aii,Mean tariff rate,2022,7.22,Table 2.12
+Area 4,4Aii,Mean tariff rate,2023,7.18,Table 2.12
+Area 4,4Aii,Mean tariff rate,2024,7.16,Table 2.12
+Area 4,4Aiii,Standard deviation of tariff rates,2014,5.19,Table 2.12
+Area 4,4Aiii,Standard deviation of tariff rates,2016,5.1,Table 2.12
+Area 4,4Aiii,Standard deviation of tariff rates,2018,5.06,Table 2.12
+Area 4,4Aiii,Standard deviation of tariff rates,2020,5.02,Table 2.12
+Area 4,4Aiii,Standard deviation of tariff rates,2022,3.44,Table 2.12
+Area 4,4Aiii,Standard deviation of tariff rates,2023,4.53,Table 2.12
+Area 4,4Aiii,Standard deviation of tariff rates,2024,4.43,Table 2.12
+Area 4,4A,Tariffs,2014,7.06,Table 2.12
+Area 4,4A,Tariffs,2016,6.88,Table 2.12
+Area 4,4A,Tariffs,2018,6.8,Table 2.12
+Area 4,4A,Tariffs,2020,5.85,Table 2.12
+Area 4,4A,Tariffs,2022,5.46,Table 2.12
+Area 4,4A,Tariffs,2023,5.91,Table 2.12
+Area 4,4A,Tariffs,2024,5.85,Table 2.12
+Area 4,4Bi,Non-tariff trade barriers,2014,4.13,Table 2.12
+Area 4,4Bi,Non-tariff trade barriers,2016,3.66,Table 2.12
+Area 4,4Bi,Non-tariff trade barriers,2018,3.76,Table 2.12
+Area 4,4Bi,Non-tariff trade barriers,2020,3.76,Table 2.12
+Area 4,4Bi,Non-tariff trade barriers,2022,3.76,Table 2.12
+Area 4,4Bi,Non-tariff trade barriers,2023,3.76,Table 2.12
+Area 4,4Bi,Non-tariff trade barriers,2024,3.76,Table 2.12
+Area 4,4Bii,Costs of importing and exporting,2014,0.8,Table 2.12
+Area 4,4Bii,Costs of importing and exporting,2016,0.8,Table 2.12
+Area 4,4Bii,Costs of importing and exporting,2018,0.8,Table 2.12
+Area 4,4Bii,Costs of importing and exporting,2020,0.8,Table 2.12
+Area 4,4Bii,Costs of importing and exporting,2022,0.8,Table 2.12
+Area 4,4Bii,Costs of importing and exporting,2023,0.8,Table 2.12
+Area 4,4Bii,Costs of importing and exporting,2024,0.8,Table 2.12
+Area 4,4B,Regulatory trade barriers,2014,2.46,Table 2.12
+Area 4,4B,Regulatory trade barriers,2016,2.23,Table 2.12
+Area 4,4B,Regulatory trade barriers,2018,2.28,Table 2.12
+Area 4,4B,Regulatory trade barriers,2020,2.28,Table 2.12
+Area 4,4B,Regulatory trade barriers,2022,2.28,Table 2.12
+Area 4,4B,Regulatory trade barriers,2023,2.28,Table 2.12
+Area 4,4B,Regulatory trade barriers,2024,2.28,Table 2.12
+Area 4,4C,Black-market exchange rates,2014,10.0,Table 2.12
+Area 4,4C,Black-market exchange rates,2016,10.0,Table 2.12
+Area 4,4C,Black-market exchange rates,2018,10.0,Table 2.12
+Area 4,4C,Black-market exchange rates,2020,10.0,Table 2.12
+Area 4,4C,Black-market exchange rates,2022,10.0,Table 2.12
+Area 4,4C,Black-market exchange rates,2023,10.0,Table 2.12
+Area 4,4C,Black-market exchange rates,2024,10.0,Table 2.12
+Area 4,4Di,Financial openness,2014,3.33,Table 2.12
+Area 4,4Di,Financial openness,2016,3.33,Table 2.12
+Area 4,4Di,Financial openness,2018,3.32,Table 2.12
+Area 4,4Di,Financial openness,2020,3.32,Table 2.12
+Area 4,4Di,Financial openness,2022,3.31,Table 2.12
+Area 4,4Di,Financial openness,2023,3.31,Table 2.12
+Area 4,4Di,Financial openness,2024,3.31,Table 2.12
+Area 4,4Dii,Capital controls,2014,0.0,Table 2.12
+Area 4,4Dii,Capital controls,2016,0.0,Table 2.12
+Area 4,4Dii,Capital controls,2018,1.54,Table 2.12
+Area 4,4Dii,Capital controls,2020,1.54,Table 2.12
+Area 4,4Dii,Capital controls,2022,1.54,Table 2.12
+Area 4,4Dii,Capital controls,2023,1.54,Table 2.12
+Area 4,4Dii,Capital controls,2024,1.54,Table 2.12
+Area 4,4Diii,Freedom of foreigners to visit,2014,10.0,Table 2.12
+Area 4,4Diii,Freedom of foreigners to visit,2016,10.0,Table 2.12
+Area 4,4Diii,Freedom of foreigners to visit,2018,10.0,Table 2.12
+Area 4,4Diii,Freedom of foreigners to visit,2020,10.0,Table 2.12
+Area 4,4Diii,Freedom of foreigners to visit,2022,10.0,Table 2.12
+Area 4,4Diii,Freedom of foreigners to visit,2023,10.0,Table 2.12
+Area 4,4Diii,Freedom of foreigners to visit,2024,10.0,Table 2.12
+Area 4,4Div,Protection of foreign assets,2014,5.15,Table 2.12
+Area 4,4Div,Protection of foreign assets,2016,4.99,Table 2.12
+Area 4,4Div,Protection of foreign assets,2018,4.99,Table 2.12
+Area 4,4Div,Protection of foreign assets,2020,4.99,Table 2.12
+Area 4,4Div,Protection of foreign assets,2022,4.99,Table 2.12
+Area 4,4Div,Protection of foreign assets,2023,4.99,Table 2.12
+Area 4,4Div,Protection of foreign assets,2024,4.99,Table 2.12
+Area 4,4D,Controls on movement of capital and people,2014,4.62,Table 2.12
+Area 4,4D,Controls on movement of capital and people,2016,4.58,Table 2.12
+Area 4,4D,Controls on movement of capital and people,2018,4.96,Table 2.12
+Area 4,4D,Controls on movement of capital and people,2020,4.96,Table 2.12
+Area 4,4D,Controls on movement of capital and people,2022,4.96,Table 2.12
+Area 4,4D,Controls on movement of capital and people,2023,4.96,Table 2.12
+Area 4,4D,Controls on movement of capital and people,2024,4.96,Table 2.12
+Area 5,5Ai,Ownership of banks,2014,8.46,Table 2.14
+Area 5,5Ai,Ownership of banks,2016,8.46,Table 2.14
+Area 5,5Ai,Ownership of banks,2018,8.46,Table 2.14
+Area 5,5Ai,Ownership of banks,2020,8.46,Table 2.14
+Area 5,5Ai,Ownership of banks,2022,8.46,Table 2.14
+Area 5,5Ai,Ownership of banks,2023,8.46,Table 2.14
+Area 5,5Ai,Ownership of banks,2024,8.46,Table 2.14
+Area 5,5Aii,Private sector credit,2014,9.46,Table 2.14
+Area 5,5Aii,Private sector credit,2016,9.76,Table 2.14
+Area 5,5Aii,Private sector credit,2018,9.91,Table 2.14
+Area 5,5Aii,Private sector credit,2020,9.8,Table 2.14
+Area 5,5Aii,Private sector credit,2022,9.12,Table 2.14
+Area 5,5Aii,Private sector credit,2023,8.98,Table 2.14
+Area 5,5Aii,Private sector credit,2024,8.99,Table 2.14
+Area 5,5Aiii,Interest rate controls,2014,10.0,Table 2.14
+Area 5,5Aiii,Interest rate controls,2016,10.0,Table 2.14
+Area 5,5Aiii,Interest rate controls,2018,9.0,Table 2.14
+Area 5,5Aiii,Interest rate controls,2020,9.0,Table 2.14
+Area 5,5Aiii,Interest rate controls,2022,9.0,Table 2.14
+Area 5,5Aiii,Interest rate controls,2023,9.0,Table 2.14
+Area 5,5Aiii,Interest rate controls,2024,9.0,Table 2.14
+Area 5,5A,Credit market regulation,2014,9.31,Table 2.14
+Area 5,5A,Credit market regulation,2016,9.41,Table 2.14
+Area 5,5A,Credit market regulation,2018,9.12,Table 2.14
+Area 5,5A,Credit market regulation,2020,9.09,Table 2.14
+Area 5,5A,Credit market regulation,2022,8.86,Table 2.14
+Area 5,5A,Credit market regulation,2023,8.81,Table 2.14
+Area 5,5A,Credit market regulation,2024,8.82,Table 2.14
+Area 5,5B,Labour market regulation,2014,5.41,Table 2.14
+Area 5,5B,Labour market regulation,2016,5.41,Table 2.14
+Area 5,5B,Labour market regulation,2018,5.39,Table 2.14
+Area 5,5B,Labour market regulation,2020,5.39,Table 2.14
+Area 5,5B,Labour market regulation,2022,5.39,Table 2.14
+Area 5,5B,Labour market regulation,2023,5.39,Table 2.14
+Area 5,5B,Labour market regulation,2024,5.39,Table 2.14
+Area 5,5Ci,Regulatory burden,2014,4.22,Table 2.14
+Area 5,5Ci,Regulatory burden,2016,4.24,Table 2.14
+Area 5,5Ci,Regulatory burden,2018,4.61,Table 2.14
+Area 5,5Ci,Regulatory burden,2020,4.61,Table 2.14
+Area 5,5Ci,Regulatory burden,2022,4.61,Table 2.14
+Area 5,5Ci,Regulatory burden,2023,4.61,Table 2.14
+Area 5,5Ci,Regulatory burden,2024,4.61,Table 2.14
+Area 5,5Cii,Bureaucracy costs,2014,2.44,Table 2.14
+Area 5,5Cii,Bureaucracy costs,2016,1.78,Table 2.14
+Area 5,5Cii,Bureaucracy costs,2018,1.56,Table 2.14
+Area 5,5Cii,Bureaucracy costs,2020,1.33,Table 2.14
+Area 5,5Cii,Bureaucracy costs,2022,3.56,Table 2.14
+Area 5,5Cii,Bureaucracy costs,2023,4.0,Table 2.14
+Area 5,5Cii,Bureaucracy costs,2024,4.0,Table 2.14
+Area 5,5Ciii,Impartial public administration,2014,6.05,Table 2.14
+Area 5,5Ciii,Impartial public administration,2016,6.6,Table 2.14
+Area 5,5Ciii,Impartial public administration,2018,6.76,Table 2.14
+Area 5,5Ciii,Impartial public administration,2020,6.76,Table 2.14
+Area 5,5Ciii,Impartial public administration,2022,8.62,Table 2.14
+Area 5,5Ciii,Impartial public administration,2023,7.79,Table 2.14
+Area 5,5Ciii,Impartial public administration,2024,7.48,Table 2.14
+Area 5,5Civ,Tax compliance,2014,5.25,Table 2.14
+Area 5,5Civ,Tax compliance,2016,5.09,Table 2.14
+Area 5,5Civ,Tax compliance,2018,5.09,Table 2.14
+Area 5,5Civ,Tax compliance,2020,5.09,Table 2.14
+Area 5,5Civ,Tax compliance,2022,5.09,Table 2.14
+Area 5,5Civ,Tax compliance,2023,5.09,Table 2.14
+Area 5,5Civ,Tax compliance,2024,5.09,Table 2.14
+Area 5,5C,Business regulation,2014,4.49,Table 2.14
+Area 5,5C,Business regulation,2016,4.43,Table 2.14
+Area 5,5C,Business regulation,2018,4.5,Table 2.14
+Area 5,5C,Business regulation,2020,4.45,Table 2.14
+Area 5,5C,Business regulation,2022,5.47,Table 2.14
+Area 5,5C,Business regulation,2023,5.37,Table 2.14
+Area 5,5C,Business regulation,2024,5.29,Table 2.14
+Area 5,5D,Freedom to enter markets and compete,2014,6.82,Table 2.14
+Area 5,5D,Freedom to enter markets and compete,2016,6.9,Table 2.14
+Area 5,5D,Freedom to enter markets and compete,2018,6.9,Table 2.14
+Area 5,5D,Freedom to enter markets and compete,2020,6.9,Table 2.14
+Area 5,5D,Freedom to enter markets and compete,2022,6.9,Table 2.14
+Area 5,5D,Freedom to enter markets and compete,2023,6.9,Table 2.14
+Area 5,5D,Freedom to enter markets and compete,2024,6.9,Table 2.14

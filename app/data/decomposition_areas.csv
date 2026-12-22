@@ -1,0 +1,15 @@
+# Source: Final report, Table 2.2 and Figure 2.2. Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheet D2.2_areas
+period,area,start,end,change,contribution_to_summary
+2014–2024,AREA1,7.3018,5.7941,-1.5076,-0.3015
+2014–2024,AREA2,5.1978,5.102,-0.0958,-0.0192
+2014–2024,AREA3,7.4155,8.0136,0.5981,0.1196
+2014–2024,AREA4,6.0358,5.7728,-0.2631,-0.0526
+2014–2024,AREA5,6.5074,6.5993,0.0919,0.0184
+2014–2024,SUMMARY (published),6.49,6.26,-0.23,-0.2353
+2023–2024,AREA1,5.8665,5.7941,-0.0724,-0.0145
+2023–2024,AREA2,5.1715,5.102,-0.0695,-0.0139
+2023–2024,AREA3,7.9163,8.0136,0.0973,0.0195
+2023–2024,AREA4,5.7885,5.7728,-0.0157,-0.0031
+2023–2024,AREA5,6.6185,6.5993,-0.0192,-0.0038
+2023–2024,SUMMARY (published),6.27,6.26,-0.01,-0.0159

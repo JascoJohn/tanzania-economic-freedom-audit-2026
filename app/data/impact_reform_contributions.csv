@@ -1,0 +1,31 @@
+# Source: Final report, Table 3.4, for the Kenya/Uganda/Rwanda benchmark; authors' calculations for the top-quartile benchmark. Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheets T3.4_EAC3 and T3.4_TOPQ; B1's core growth effect 'Not reliable' is shown as 'No effect detected', as printed in the report
+benchmark,Reform (Reform Matrix reference),Change in summary rating,"Growth effect, core (pp)","Growth effect, full model (pp)","Investment effect, core (pp of GDP)"
+Kenya/Uganda/Rwanda average,B1,+0.01,No effect detected,0.00,—
+Kenya/Uganda/Rwanda average,B5,+0.03,0.24,0.24,—
+Kenya/Uganda/Rwanda average,B6,+0.06,0.55,0.55,—
+Kenya/Uganda/Rwanda average,B7,+0.01,0.05,0.05,—
+Kenya/Uganda/Rwanda average,B8,+0.01,Not reliable,0.05,—
+Kenya/Uganda/Rwanda average,B10,0.00 (no gap),—,—,—
+Kenya/Uganda/Rwanda average,B12,+0.25,Not reliable,0.44,—
+Kenya/Uganda/Rwanda average,B14,+0.11,Not reliable,0.60,—
+Kenya/Uganda/Rwanda average,B15,+0.02,Not reliable,0.09,—
+Kenya/Uganda/Rwanda average,B16,+0.10,Not reliable,0.52,—
+Kenya/Uganda/Rwanda average,B18,+0.04,0.20,0.20,0.88
+Kenya/Uganda/Rwanda average,B20,+0.01,0.07,0.07,0.29
+Kenya/Uganda/Rwanda average,B21,0.00 (no gap),—,—,—
+Kenya/Uganda/Rwanda average,B22,+0.03,0.15,0.15,0.66
+SADC ∪ EAC top-quartile average,B1,+0.27,Not reliable,-0.05,—
+SADC ∪ EAC top-quartile average,B5,+0.04,0.37,0.37,—
+SADC ∪ EAC top-quartile average,B6,+0.06,0.55,0.55,—
+SADC ∪ EAC top-quartile average,B7,+0.06,0.52,0.52,—
+SADC ∪ EAC top-quartile average,B8,+0.02,Not reliable,0.10,—
+SADC ∪ EAC top-quartile average,B10,+0.02,0.17,0.17,—
+SADC ∪ EAC top-quartile average,B12,+0.25,Not reliable,0.44,—
+SADC ∪ EAC top-quartile average,B14,+0.19,Not reliable,1.00,—
+SADC ∪ EAC top-quartile average,B15,+0.07,Not reliable,0.39,—
+SADC ∪ EAC top-quartile average,B16,+0.14,Not reliable,0.74,—
+SADC ∪ EAC top-quartile average,B18,+0.07,0.33,0.33,1.40
+SADC ∪ EAC top-quartile average,B20,+0.03,0.13,0.13,0.55
+SADC ∪ EAC top-quartile average,B21,+0.01,0.05,0.05,0.20
+SADC ∪ EAC top-quartile average,B22,+0.09,0.42,0.42,1.78

@@ -1,0 +1,13 @@
+2026-10-24 23:30:45,583 INFO edition 2025: sheet 'EFW Index 1970-2023', 4950 rows, years 1970-2023, 74 columns parsed
+2026-10-24 23:30:45,585 INFO edition 2025: 165 jurisdictions rated in 2023
+2026-10-24 23:30:45,586 INFO edition 2025 anchor TZA 2023: summary 6.27 rank 102 -> PASS
+2026-10-24 23:30:45,667 INFO edition 2025: 295 country-years (2000+) where the published summary differs from the mean of the five published-rule areas by >0.01 (none for TZA in window); examples: DJI 2018, BLR 2015, IRQ 2015, SDN 2015, BLR 2014, IRQ 2014, SDN 2014, BLR 2013
+2026-10-24 23:30:45,668 INFO edition 2025: gender adjustment AREA2 = AREA2_UNADJ*(1+GDI)/2 max abs error 1.78e-15 over 3903 obs
+2026-10-24 23:30:48,566 INFO edition 2026: sheet 'EFW Ratings', 5115 rows, years 1970-2024, 74 columns parsed
+2026-10-24 23:30:48,567 INFO edition 2026: 165 jurisdictions rated in 2024
+2026-10-24 23:30:48,568 INFO edition 2026 anchor TZA 2024: summary 6.26 rank 104 -> PASS
+2026-10-24 23:30:48,641 INFO edition 2026: 290 country-years (2000+) where the published summary differs from the mean of the five published-rule areas by >0.01 (none for TZA in window); examples: COM 2018, DJI 2018, COM 2017, DJI 2017, BLR 2015, IRQ 2015, SDN 2015, BLR 2014
+2026-10-24 23:30:48,642 INFO edition 2026: gender adjustment AREA2 = AREA2_UNADJ*(1+GDI)/2 max abs error 1.78e-15 over 4068 obs
+2026-10-24 23:30:48,645 INFO edition 2025 TZA reproduction: 160 checks, 160 pass, max diff 4.95e-03
+2026-10-24 23:30:48,645 INFO edition 2026 TZA reproduction: 176 checks, 176 pass, max diff 4.22e-03
+2026-10-24 23:30:48,841 INFO STEP 1 PASSED

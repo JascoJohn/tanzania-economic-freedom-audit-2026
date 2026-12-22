@@ -1,0 +1,19 @@
+# Tanzania Economic Freedom Audit 2026 — analysis environment
+# Versions are those resolved in the fresh environment built with Python 3.14.1 (Windows x64),
+# in which the tests in REPRO_CHECK.md were run. The versions used for the original run of 24-25 Oct 2026 were not
+# recorded. Full transitive pins: requirements-lock.txt.
+#
+#   python -m venv .venv
+#   .venv\Scripts\python -m pip install -r requirements.txt
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+openpyxl==3.1.5
+PyYAML==6.0.4
+python-docx==1.2.0          # 2025-edition reference parser (steps 02-07), literature pipelines
+matplotlib==3.11.2
+requests==2.34.2            # WDI download (only when the cached WDI file is not used)
+linearmodels==7.1           # optional coefficient cross-check in lib_estimate_efw2026.py
+pdfplumber==0.11.11         # literature pipelines (need the corpus; --with-external)
+python-pptx==1.0.2          # literature pipelines (.pptx sources)
+# R (plm system-GMM) is not used by the EFW2026 run; see REPRO_CHECK.md.

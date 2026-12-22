@@ -1,0 +1,34 @@
+# Source: Final report, Appendix 6 (M&E framework). EFW baselines: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+section,No.,Indicator,Baseline (year),Indicative target,Source; frequency
+,I-1,Government share of gross fixed capital formation (index and national-accounts series),"41.9% (EFW/World Bank, 2024a); 30.0% in 2024 (National Bureau of Statistics, 2026; Mainland)",Corrected series reflected in the index; no target until then,NBS; Fraser Institute; World Bank; annual
+,I-2,Share of major public projects with published appraisal,First monitoring round,All major projects,Ministry of Finance; annual
+,I-3,Public bodies below 5% return-on-equity benchmark,27 (2024/25),Declining number,National Audit Office; annual
+,I-4,EFW 1E State ownership of assets,6.21 (2024),Maintain or improve,EFW dataset; annual
+,I-5,Published evaluations of subsidy programmes,None recorded (2026),Evaluation of each major programme,Ministry of Agriculture; annual
+,I-6,EFW 1B Transfers and subsidies,7.43 (2024),Maintain or improve,EFW dataset; annual
+,I-7,Publication of the Citizen’s Budget,Published annually; limited use (2026),Accessible to citizens with each budget,Ministry of Finance; annual
+,I-8,Land certificates issued against programme targets; female share,"421,686 certificates issued under the Land Tenure Improvement Project against a target of 2.5 million; female share target 40%",Rising number of certificates; female share 40%,Ministry of Lands; World Bank; semi-annual
+,I-9,EFW 2C Property rights,4.05 (2024),5.25,EFW dataset; annual
+,I-10,Gender Disparity Index (EFW),0.88 (2024),1.00,EFW dataset; annual
+,I-11,EFW 2B Impartial courts; 2F Contracts,4.03; 4.64 (2024),4.12; maintain or improve,EFW dataset; annual
+,I-12,WJP Rule of Law Index score,0.46 (2025),Improving score,World Justice Project; annual
+,I-13,EFW 4Div Protection of foreign assets,4.99 (2024),5.74,EFW dataset; annual
+,I-14,Average time from valuation to payment of compensation,First monitoring round,Payment within the statutory period,Ministry of Lands; Chief Valuer; annual
+,I-15,EFW 2H Police and crime,5.08 (2024),Maintain or improve,EFW dataset; annual
+,I-16,Annual average headline inflation,3.3% (2025),Within 3–5% range,National Bureau of Statistics; monthly
+,I-17,EFW 3A Money growth,8.86 (2024),Maintain at or above 8.86,EFW dataset; annual
+,I-18,EFW 3D Foreign currency bank accounts,5.00 (2024),10.00,EFW dataset; annual
+,I-19,Average cost of a small mobile-money transaction,First monitoring round,Declining cost,Bank of Tanzania; TCRA; annual
+,I-20,EFW 4B Regulatory trade barriers; 4Bii Costs of importing and exporting,2.28; 0.80 (2024),4.86; 5.28,EFW dataset; annual
+,I-21,Average clearance time at principal ports and border posts,First monitoring round (baseline from TRA and TPA administrative data),Declining time,TRA (customs); TPA (port); Ministry of Transport (transport indicators); annual
+,I-22,Outstanding non-tariff barriers,47 identified (2024 Audit),Zero outstanding,Ministry of Industry and Trade; semi-annual
+,I-23,EFW 4Dii Capital controls,1.54 (2024),6.92,EFW dataset; annual
+,I-24,Number of distinct crop cess rates,First monitoring round,Single harmonised rate per crop,"PO-RALG, from a sample of LGAs; annual"
+,I-25,EFW 5Cii Bureaucracy costs; 5C Business regulation,4.00; 5.29 (2024),5.56; maintain or improve,EFW dataset; annual
+,I-26,Management time spent on regulation,"About 14% (International Monetary Fund, 2025a)",Regional average (about 8%),World Bank Enterprise Survey; three-yearly
+,I-27,Local fees and levies by district,First monitoring round (survey of a sample of LGAs),Uniform levy schedule,PO-RALG; annual
+,I-28,EFW 5Civ Tax compliance,5.09 (2024),6.21,EFW dataset; annual
+,I-29,EFW 5Aii Private sector credit,8.99 (2024),Maintain or improve,EFW dataset; annual
+,I-30,EFW 5B Labour market regulation,5.39 (2024),6.35,EFW dataset; annual
+,I-31,Time and cost of administrative and tax appeals,First monitoring round,Declining time and cost,Judiciary; TRA; annual
+,I-32,EFW 4Bi Non-tariff trade barriers,3.76 (2024),4.45,EFW dataset; annual

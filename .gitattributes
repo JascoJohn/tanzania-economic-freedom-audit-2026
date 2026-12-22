@@ -1,0 +1,2 @@
+# Store every file byte-for-byte (no line-ending conversion), so the SHA-256 values in MANIFEST.csv stay valid
+* -text

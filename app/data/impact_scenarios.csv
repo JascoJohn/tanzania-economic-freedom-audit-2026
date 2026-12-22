@@ -1,0 +1,11 @@
+# Source: Final report, Table 3.1, for the Kenya/Uganda/Rwanda benchmark; authors' calculations for the top-quartile benchmark. Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheets T3.1_EAC3 and T3.1_TOPQ
+benchmark,Scenario,Area 1,Area 2,Area 3,Area 4,Area 5,Summary rating,Change in summary rating
+Kenya/Uganda/Rwanda average,Baseline (2024),5.79,5.1,8.01,5.77,6.6,6.26,—
+Kenya/Uganda/Rwanda average,Low,5.79,5.19,8.01,6.05,6.6,6.33,+0.07
+Kenya/Uganda/Rwanda average,Moderate,5.81,5.35,9.26,6.36,6.82,6.72,+0.47
+Kenya/Uganda/Rwanda average,High,5.83,5.6,9.26,6.95,7.04,6.94,+0.68
+SADC ∪ EAC top-quartile average,Baseline (2024),5.79,5.1,8.01,5.77,6.6,6.26,—
+SADC ∪ EAC top-quartile average,Low,5.79,5.36,8.01,6.24,6.6,6.4,+0.15
+SADC ∪ EAC top-quartile average,Moderate,6.48,5.58,9.26,6.82,7.08,7.04,+0.79
+SADC ∪ EAC top-quartile average,High,7.16,6.08,9.26,7.86,7.55,7.58,+1.33

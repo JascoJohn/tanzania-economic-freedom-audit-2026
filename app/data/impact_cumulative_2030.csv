@@ -1,0 +1,11 @@
+# Source: Final report, Table 3.3, for the Kenya/Uganda/Rwanda benchmark; authors' calculations for the top-quartile benchmark. Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheets T3.3_EAC3 and T3.3_TOPQ
+benchmark,Indicator,Low,Moderate,High
+Kenya/Uganda/Rwanda average,Increase in the level of GDP by 2030,0.5%,2.2%,4.6%
+Kenya/Uganda/Rwanda average,Equivalent value at 2025 GDP (US$ bn),about 0.5,about 2.1,about 4.2
+Kenya/Uganda/Rwanda average,Additional investment per year at full effect (US$ bn),—,about 0.8,about 1.7
+Kenya/Uganda/Rwanda average,Additional jobs by 2030,No reliable effect,No reliable effect,No reliable effect
+SADC ∪ EAC top-quartile average,Increase in the level of GDP by 2030,1.6%,4.5%,9.4%
+SADC ∪ EAC top-quartile average,Equivalent value at 2025 GDP (US$ bn),about 1.4,about 4.2,about 8.6
+SADC ∪ EAC top-quartile average,Additional investment per year at full effect (US$ bn),—,about 1.8,about 3.6
+SADC ∪ EAC top-quartile average,Additional jobs by 2030,No reliable effect,No reliable effect,No reliable effect

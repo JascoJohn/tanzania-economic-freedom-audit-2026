@@ -1,0 +1,28 @@
+2026-10-24 23:31:12,639 INFO gate T2.1: 66 cells compared, 0 not OK
+2026-10-24 23:31:12,639 INFO gate T2.2: 30 cells compared, 0 not OK
+2026-10-24 23:31:12,640 INFO gate T2.6: 56 cells compared, 0 not OK
+2026-10-24 23:31:12,641 INFO gate T2.8: 77 cells compared, 0 not OK
+2026-10-24 23:31:12,642 INFO gate T2.10: 49 cells compared, 0 not OK
+2026-10-24 23:31:12,643 INFO gate T2.12: 105 cells compared, 0 not OK
+2026-10-24 23:31:12,645 INFO gate T2.14: 91 cells compared, 0 not OK
+2026-10-24 23:31:12,646 INFO gate T2.3: 48 cells compared, 0 not OK
+2026-10-24 23:31:12,647 INFO gate T2.4 | Area 1: Size of Government | Continental benchmark average | rounding convention: built 7.05 (difference/mean of displayed values); 2025-edition reference = 7.06 reproduced by 'mean of rounded country values'
+2026-10-24 23:31:12,648 INFO gate T2.4 | Area 1: Size of Government | Gap with benchmarks | rounding convention: built -1.18 (difference/mean of displayed values); 2025-edition reference = -1.19 reproduced by 'gap to mean of rounded values'
+2026-10-24 23:31:12,648 INFO gate T2.4: 36 cells compared, 0 not OK
+2026-10-24 23:31:12,648 INFO gate T2.7: 24 cells compared, 0 not OK
+2026-10-24 23:31:12,649 INFO gate T2.9: 28 cells compared, 0 not OK
+2026-10-24 23:31:12,649 INFO gate T2.11 | Rwanda | Change in Area 3 rating, 2014–2023 | rounding convention: built -2.33 (difference/mean of displayed values); 2025-edition reference = -2.32 reproduced by 'unrounded difference'
+2026-10-24 23:31:12,649 INFO gate T2.11 | Botswana | Change in Area 3 rating, 2014–2023 | rounding convention: built 0.05 (difference/mean of displayed values); 2025-edition reference = 0.04 reproduced by 'unrounded difference'
+2026-10-24 23:31:12,649 INFO gate T2.11 | Namibia | Change in Area 3 rating, 2014–2023 | rounding convention: built -0.15 (difference/mean of displayed values); 2025-edition reference = -0.14 reproduced by 'unrounded difference'
+2026-10-24 23:31:12,649 INFO gate T2.11: 32 cells compared, 0 not OK
+2026-10-24 23:31:12,650 INFO gate T2.13: 32 cells compared, 0 not OK
+2026-10-24 23:31:12,650 INFO gate T2.15: 35 cells compared, 0 not OK
+2026-10-24 23:31:15,984 INFO GATE: 709 cells, 704 OK, 5 explained mismatches, 0 unexplained
+2026-10-24 23:31:20,143 INFO wrote T2.1 (12 rows)
+2026-10-24 23:31:20,775 INFO wrote T2.2 (6 rows)
+2026-10-24 23:31:21,450 INFO wrote T2.6 (8 rows)
+2026-10-24 23:31:22,288 INFO wrote T2.8 (11 rows)
+2026-10-24 23:31:22,960 INFO wrote T2.10 (7 rows)
+2026-10-24 23:31:23,621 INFO wrote T2.12 (15 rows)
+2026-10-24 23:31:24,299 INFO wrote T2.14 (13 rows)
+2026-10-24 23:31:25,255 INFO STEP 3 complete

@@ -1,0 +1,15 @@
+2026-10-24 23:31:47,848 INFO SADC 2014: 15 of 16 members rated; unrated: COM
+2026-10-24 23:31:47,852 INFO SADC 2017: 16 of 16 members rated; unrated: none
+2026-10-24 23:31:47,861 INFO SADC 2024: 16 of 16 members rated; unrated: none
+2026-10-24 23:31:47,863 INFO EAC 2014: 6 of 8 members rated; unrated: SOM, SSD
+2026-10-24 23:31:47,868 INFO EAC 2019: 7 of 8 members rated; unrated: SSD
+2026-10-24 23:31:47,874 INFO EAC 2024: 7 of 8 members rated; unrated: SSD
+2026-10-24 23:31:47,876 INFO SADC ∪ EAC: 22 members in config, 21 rated in 2024
+2026-10-24 23:31:48,678 INFO Summary rating: Tanzania 10th of 21 in SADC ∪ EAC; outperforms 11
+2026-10-24 23:31:48,685 INFO Area 1: Size of Government: Tanzania 15th of 21 in SADC ∪ EAC; outperforms 6
+2026-10-24 23:31:48,696 INFO Area 2: Legal System and Property Rights: Tanzania 7th of 21 in SADC ∪ EAC; outperforms 14
+2026-10-24 23:31:48,707 INFO Area 3: Sound Money: Tanzania 8th of 21 in SADC ∪ EAC; outperforms 13
+2026-10-24 23:31:48,714 INFO Area 4: Freedom to Trade: Tanzania 16th of 21 in SADC ∪ EAC; outperforms 5
+2026-10-24 23:31:48,726 INFO Area 5: Regulation: Tanzania 5th of 21 in SADC ∪ EAC; outperforms 16
+2026-10-24 23:32:04,255 INFO figures written
+2026-10-24 23:32:04,256 INFO STEP 5 complete

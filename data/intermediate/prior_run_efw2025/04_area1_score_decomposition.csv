@@ -1,0 +1,17 @@
+period,from_year,to_year,component,value_start,value_end,delta,contribution_to_area1_change,pct_of_total_area1_change
+Peak period (2000→peak 2015),2000,2015,1A,8.599,7.581,-1.018,-0.2035,-88.3
+Peak period (2000→peak 2015),2000,2015,1C,7.346,7.834,0.488,0.0976,42.4
+Peak period (2000→peak 2015),2000,2015,1D,5.0,6.0,1.0,0.2,86.8
+Peak period (2000→peak 2015),2000,2015,1E,7.512,7.237,-0.275,-0.055,-23.9
+Peak period (2000→peak 2015),2000,2015,TOTAL Area1,7.114,7.345,0.23,0.2304,100.0
+Decline period (peak 2015→latest 2023),2015,2023,1A,7.581,7.31,-0.271,-0.0542,3.7
+Decline period (peak 2015→latest 2023),2015,2023,1B,8.071,7.431,-0.64,-0.1281,8.7
+Decline period (peak 2015→latest 2023),2015,2023,1C,7.834,1.694,-6.14,-1.2279,83.1
+Decline period (peak 2015→latest 2023),2015,2023,1D,6.0,6.0,0.0,0.0,-0.0
+Decline period (peak 2015→latest 2023),2015,2023,1E,7.237,6.897,-0.34,-0.068,4.6
+Decline period (peak 2015→latest 2023),2015,2023,TOTAL Area1,7.345,5.867,-1.478,-1.4782,100.0
+Full period (2000→2023),2000,2023,1A,8.599,7.31,-1.289,-0.2577,20.7
+Full period (2000→2023),2000,2023,1C,7.346,1.694,-5.652,-1.1304,90.6
+Full period (2000→2023),2000,2023,1D,5.0,6.0,1.0,0.2,-16.0
+Full period (2000→2023),2000,2023,1E,7.512,6.897,-0.615,-0.123,9.9
+Full period (2000→2023),2000,2023,TOTAL Area1,7.114,5.867,-1.248,-1.2478,100.0

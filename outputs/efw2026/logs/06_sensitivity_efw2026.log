@@ -1,0 +1,44 @@
+# PUBLIC COPY: a leader's component value that the final report does not print, and the area and summary changes from which it could be worked out, are shown as [withheld].
+2026-10-24 23:32:09,919 INFO edition 2025: formula reproduces published 1C for 4401 of 4401 country-years (max |diff| 1.78e-15)
+2026-10-24 23:32:12,832 INFO edition 2026: formula reproduces published 1C for 4562 of 4562 country-years (max |diff| 1.78e-15)
+2026-10-24 23:32:16,862 INFO 1C_reconciliation_efw2026.csv rows 2014-2023 identical to the Box 2.1 file: True
+2026-10-24 23:32:16,867 INFO check 2024 EFW inputs in the reconciliation file vs EFW 2026 edition: share 41.86 vs 41.86, rating 2.33 vs 2.33
+2026-10-24 23:32:16,869 INFO Sensitivity series (NBS (c), as specified) splice points: 2014-2016: IMF ICSD general government (imf_icsd_gg_share_pct) | 2017-2018: NBS 2017-23 edition, (c) (nbs2017_23_c_all_public_pct) | 2019-2024: NBS 2019-25 rebased edition, (c) (nbs2019_25_rebased_c_all_public_pct)
+2026-10-24 23:32:16,869 INFO   splice 2016|2017: 29.70 (IMF ICSD general government) -> 30.90 (NBS 2017-23 edition, (c))
+2026-10-24 23:32:16,869 INFO   splice 2018|2019: 30.34 (NBS 2017-23 edition, (c)) -> 29.70 (NBS 2019-25 rebased edition, (c))
+2026-10-24 23:32:16,872 INFO Box 2.1 original series splice points: 2014-2016: IMF ICSD general government (imf_icsd_gg_share_pct) | 2017-2023: NBS 2017-23 edition, (c) (nbs2017_23_c_all_public_pct)
+2026-10-24 23:32:16,872 INFO   splice 2016|2017: 29.70 (IMF ICSD general government) -> 30.90 (NBS 2017-23 edition, (c))
+2026-10-24 23:32:20,430 INFO gate 1C 2023       recomputed 5.457 vs Box 2.1 5.50 -> PASS
+2026-10-24 23:32:20,430 INFO gate Area 1 2014   recomputed 6.994 vs Box 2.1 7.00 -> PASS
+2026-10-24 23:32:20,430 INFO gate Area 1 2023   recomputed 6.619 vs Box 2.1 6.60 -> PASS
+2026-10-24 23:32:20,431 INFO gate Summary 2014  recomputed 6.422 vs Box 2.1 6.43 -> PASS
+2026-10-24 23:32:20,431 INFO gate Summary 2023  recomputed 6.424 vs Box 2.1 6.42 -> PASS
+2026-10-24 23:32:21,518 INFO new: 1C 2014 6.29 -> 2024 5.71; Area 1 6.99 -> 6.47 (published 7.30 -> 5.79); summary 6.43 -> 6.39 (published 6.49 -> 6.26)
+2026-10-24 23:32:21,519 INFO box21 on 2026 ed.: 1C 2014 6.29 -> 2023 5.46; Area 1 6.99 -> 6.62 (published 7.30 -> 5.87); summary 6.43 -> 6.42 (published 6.49 -> 6.27)
+2026-10-24 23:32:21,527 INFO gap test [literal] EAC AREA1: leader Somalia (9.45 vs TZ 5.79); driver 1D 6.00 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,529 INFO gap test [literal] EAC AREA2: leader Rwanda (6.06 vs TZ 5.10); driver 2G 7.02 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,531 INFO gap test [literal] EAC AREA3: leader Somalia (9.33 vs TZ 8.01); driver 3D 5.00 -> 10.00; area +1.25; summary +0.250
+2026-10-24 23:32:21,532 INFO gap test [literal] EAC AREA4: leader Rwanda (7.51 vs TZ 5.77); driver 4B 2.28 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,534 INFO gap test [literal] EAC AREA5: leader Rwanda (7.11 vs TZ 6.60); driver 5C 5.29 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,537 INFO gap test [literal] SADC_EAC AREA1: leader Somalia (9.45 vs TZ 5.79); driver 1D 6.00 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,539 INFO gap test [literal] SADC_EAC AREA2: leader Mauritius (6.86 vs TZ 5.10); driver 2C 4.05 -> 7.35; area +0.39; summary +0.078
+2026-10-24 23:32:21,541 INFO gap test [literal] SADC_EAC AREA3: leader Seychelles (9.56 vs TZ 8.01); driver 3D 5.00 -> 10.00; area +1.25; summary +0.250
+2026-10-24 23:32:21,543 INFO gap test [literal] SADC_EAC AREA4: leader Mauritius (8.76 vs TZ 5.77); driver 4B 2.28 -> 8.40; area +1.53; summary +0.306
+2026-10-24 23:32:21,545 INFO gap test [literal] SADC_EAC AREA5: leader Mauritius (7.51 vs TZ 6.60); driver 5B 5.39 -> 7.33; area +0.49; summary +0.097
+2026-10-24 23:32:21,550 INFO gap test EAC AREA1: Somalia (9.45) excluded as leader - components missing: 1C
+2026-10-24 23:32:21,551 INFO gap test [complete_coverage] EAC AREA1: leader Burundi (6.74 vs TZ 5.79); driver 1C 2.33 -> 8.55; area +1.24; summary +0.249
+2026-10-24 23:32:21,555 INFO gap test EAC AREA2: Rwanda (6.06) excluded as leader - components missing: 2D
+2026-10-24 23:32:21,556 INFO gap test [complete_coverage] EAC AREA2: leader Kenya (4.72 vs TZ 5.10); driver 2C 4.05 -> 5.19; area +0.13; summary +0.027
+2026-10-24 23:32:21,560 INFO gap test EAC AREA3: Somalia (9.33) excluded as leader - components missing: 3A
+2026-10-24 23:32:21,561 INFO gap test [complete_coverage] EAC AREA3: leader Uganda (9.29 vs TZ 8.01); driver 3D 5.00 -> 10.00; area +1.25; summary +0.250
+2026-10-24 23:32:21,565 INFO gap test [complete_coverage] EAC AREA4: leader Rwanda (7.51 vs TZ 5.77); driver 4B 2.28 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,569 INFO gap test [complete_coverage] EAC AREA5: leader Rwanda (7.11 vs TZ 6.60); driver 5C 5.29 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,574 INFO gap test SADC_EAC AREA1: Somalia (9.45) excluded as leader - components missing: 1C
+2026-10-24 23:32:21,575 INFO gap test [complete_coverage] SADC_EAC AREA1: leader Madagascar (8.09 vs TZ 5.79); driver 1C 2.33 -> 8.70; area +1.28; summary +0.255
+2026-10-24 23:32:21,579 INFO gap test SADC_EAC AREA2: Mauritius (6.86) excluded as leader - components missing: 2D
+2026-10-24 23:32:21,580 INFO gap test SADC_EAC AREA2: Seychelles (6.43) excluded as leader - components missing: 2D
+2026-10-24 23:32:21,583 INFO gap test [complete_coverage] SADC_EAC AREA2: leader Botswana (6.23 vs TZ 5.10); driver 2D 5.83 -> [withheld]; area [withheld]; summary [withheld]
+2026-10-24 23:32:21,588 INFO gap test [complete_coverage] SADC_EAC AREA3: leader Seychelles (9.56 vs TZ 8.01); driver 3D 5.00 -> 10.00; area +1.25; summary +0.250
+2026-10-24 23:32:21,592 INFO gap test [complete_coverage] SADC_EAC AREA4: leader Mauritius (8.76 vs TZ 5.77); driver 4B 2.28 -> 8.40; area +1.53; summary +0.306
+2026-10-24 23:32:21,596 INFO gap test [complete_coverage] SADC_EAC AREA5: leader Mauritius (7.51 vs TZ 6.60); driver 5B 5.39 -> 7.33; area +0.49; summary +0.097
+2026-10-24 23:32:23,434 INFO STEP 6 complete

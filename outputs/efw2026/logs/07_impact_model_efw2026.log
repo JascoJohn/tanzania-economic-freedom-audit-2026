@@ -1,0 +1,57 @@
+2026-10-24 23:46:48,076 INFO G1: max |coef diff| 1.78e-15, max |se diff| 4.44e-16 over 40 coefficients
+2026-10-24 23:46:51,486 WARNING G2 Moderate Area 5: 2025-edition reference +0.18, rebuilt with the documented rule +0.22
+2026-10-24 23:46:54,765 INFO G2: 14 of 15 area deltas reproduced; 1 explained discrepancy, 0 unexplained
+2026-10-24 23:46:54,766 WARNING G2 note Moderate Area 5: Not reproducible from the documented rule (half of every mapped gap gives 0.22). The 2025-edition reference's 0.18 equals half the gap with 5Dii (business permits) left out, although 5Dii is in B18's full-closure effect (Table 3.4, +0.04). The documented rule is used here; 2025-edition reference Moderate effects are understated by this difference.
+2026-10-24 23:46:59,220 INFO G3: 25 of 25 Table 3.2 cells reproduced
+2026-10-24 23:47:02,906 INFO WDI: cached download reused (build/efw2026\tables\wdi_raw_efw2026.csv, downloaded 2026-10-24T23:32:58)
+2026-10-24 23:47:02,913 INFO WDI child_employment     non-missing  102, years 1999-2015
+2026-10-24 23:47:02,913 INFO WDI control_corruption   non-missing 1188, years 1996-2025
+2026-10-24 23:47:02,913 INFO WDI emp_pop_ratio        non-missing 1158, years 1999-2025
+2026-10-24 23:47:02,914 INFO WDI exports_gdp          non-missing 1033, years 1999-2025
+2026-10-24 23:47:02,914 INFO WDI fdi_gdp              non-missing 1185, years 1999-2025
+2026-10-24 23:47:02,914 INFO WDI gdppc_const          non-missing 1188, years 1999-2025
+2026-10-24 23:47:02,914 INFO WDI gdppc_growth         non-missing 1188, years 1999-2025
+2026-10-24 23:47:02,915 INFO WDI inv_gdp              non-missing 1025, years 1999-2025
+2026-10-24 23:47:02,915 INFO WDI nat_res_rents        non-missing  997, years 1999-2021
+2026-10-24 23:47:02,915 INFO WDI pop_0014             non-missing 1188, years 1999-2025
+2026-10-24 23:47:02,915 INFO WDI pop_growth           non-missing 1187, years 1999-2025
+2026-10-24 23:47:02,916 INFO WDI pop_total            non-missing 1188, years 1999-2025
+2026-10-24 23:47:02,916 INFO WDI poverty_headcount    non-missing  176, years 1999-2024
+2026-10-24 23:47:04,448 INFO note: the reused five-year builder prints 'last period 2020-23 has 4 years' (hard-coded message); periods used here are [[2000, 2004], [2005, 2009], [2010, 2014], [2015, 2019], [2020, 2024]]
+2026-10-24 23:47:04,449 INFO panel: 44 SSA countries, 2000-2025; five-year panel 220 country-periods
+2026-10-24 23:47:04,470 INFO coverage gdppc_growth         spec A        : N=772, countries=44, year 2001-2021, within R2 0.252
+2026-10-24 23:47:04,494 INFO coverage gdppc_growth         spec A_noRents: N=947, countries=44, year 2001-2025, within R2 0.207
+2026-10-24 23:47:04,515 INFO coverage gdppc_growth         spec B        : N=140, countries=38, period 2-5, within R2 0.423
+2026-10-24 23:47:04,536 INFO coverage inv_gdp              spec A        : N=695, countries=41, year 2001-2021, within R2 0.165
+2026-10-24 23:47:04,557 INFO coverage inv_gdp              spec A_noRents: N=851, countries=41, year 2001-2025, within R2 0.138
+2026-10-24 23:47:04,580 INFO coverage inv_gdp              spec B        : N=129, countries=36, period 2-5, within R2 0.202
+2026-10-24 23:47:04,601 INFO coverage fdi_gdp              spec A        : N=770, countries=44, year 2001-2021, within R2 0.111
+2026-10-24 23:47:04,624 INFO coverage fdi_gdp              spec A_noRents: N=945, countries=44, year 2001-2025, within R2 0.082
+2026-10-24 23:47:04,646 INFO coverage fdi_gdp              spec B        : N=140, countries=38, period 2-5, within R2 0.234
+2026-10-24 23:47:04,667 INFO coverage exports_gdp          spec A        : N=699, countries=41, year 2001-2021, within R2 0.326
+2026-10-24 23:47:04,691 INFO coverage exports_gdp          spec A_noRents: N=856, countries=41, year 2001-2025, within R2 0.138
+2026-10-24 23:47:04,713 INFO coverage exports_gdp          spec B        : N=130, countries=36, period 2-5, within R2 0.346
+2026-10-24 23:47:04,735 INFO coverage emp_growth           spec A        : N=764, countries=43, year 2001-2021, within R2 0.123
+2026-10-24 23:47:04,758 INFO coverage emp_growth           spec A_noRents: N=933, countries=43, year 2001-2025, within R2 0.172
+2026-10-24 23:47:04,779 INFO coverage emp_growth           spec B        : N=140, countries=38, period 2-5, within R2 0.330
+2026-10-24 23:47:04,800 INFO coverage poverty_headcount    spec A        : N=129, countries=35, year 2001-2021, within R2 0.652
+2026-10-24 23:47:04,820 INFO coverage poverty_headcount    spec A_noRents: N=139, countries=36, year 2001-2024, within R2 0.647
+2026-10-24 23:47:04,839 INFO coverage child_employment     spec A        : N=66, countries=23, year 2001-2015, within R2 0.473
+2026-10-24 23:47:04,862 INFO coverage child_employment     spec A_noRents: N=66, countries=23, year 2001-2015, within R2 0.465
+2026-10-24 23:47:04,884 INFO coverage control_corruption   spec A        : N=743, countries=44, year 2002-2021, within R2 0.257
+2026-10-24 23:47:04,905 INFO coverage control_corruption   spec A_noRents: N=918, countries=44, year 2002-2025, within R2 0.235
+2026-10-24 23:47:06,028 INFO Spec A gdppc_growth : A1 -0.03; A2 +1.71*; A3 +0.35; A4 +1.07; A5 +0.96*
+2026-10-24 23:47:06,028 INFO Spec A inv_gdp      : A1 -0.60; A2 -0.25; A3 -0.87; A4 +0.08; A5 +4.12*
+2026-10-24 23:47:06,029 INFO Spec A fdi_gdp      : A1 -0.50; A2 -0.43; A3 -0.36; A4 +0.58; A5 +2.68*
+2026-10-24 23:47:06,029 INFO Spec A exports_gdp  : A1 -0.61; A2 +0.59; A3 -0.42; A4 +0.61; A5 +1.67
+2026-10-24 23:47:06,030 INFO Spec A emp_growth   : A1 +0.01; A2 +0.25; A3 +0.10; A4 +0.04; A5 +0.35
+2026-10-24 23:47:07,207 INFO T3.1 EAC3: Low Δ +0.00 +0.09 +0.00 +0.28 +0.00 summary +0.07; Moderate Δ +0.02 +0.25 +1.25 +0.59 +0.22 summary +0.47; High Δ +0.03 +0.50 +1.25 +1.18 +0.44 summary +0.68
+2026-10-24 23:47:11,846 INFO T3.1 TOPQ: Low Δ +0.00 +0.26 +0.00 +0.47 +0.00 summary +0.15; Moderate Δ +0.68 +0.48 +1.25 +1.04 +0.48 summary +0.79; High Δ +1.37 +0.97 +1.25 +2.09 +0.95 summary +1.33
+2026-10-24 23:47:17,638 INFO welfare poverty_headcount    A         N=129 countries=35 2001-2021
+2026-10-24 23:47:17,641 INFO welfare poverty_headcount    A_noRents N=139 countries=36 2001-2024
+2026-10-24 23:47:17,644 INFO welfare child_employment     A         N=66 countries=23 2001-2015
+2026-10-24 23:47:17,647 INFO welfare child_employment     A_noRents N=66 countries=23 2001-2015
+2026-10-24 23:47:17,650 INFO welfare control_corruption   A         N=743 countries=44 2002-2021
+2026-10-24 23:47:17,654 INFO welfare control_corruption   A_noRents N=918 countries=44 2002-2025
+2026-10-24 23:47:20,021 INFO sample end: main specification limited to 2021 by natural resource rents (WDI); extended variant (A_noRents) runs to 2025
+2026-10-24 23:47:20,021 INFO STEP 7 complete

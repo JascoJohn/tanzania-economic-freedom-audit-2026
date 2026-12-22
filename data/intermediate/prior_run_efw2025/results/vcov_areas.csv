@@ -1,0 +1,2011 @@
+reg_id,var1,var2,cov
+A|gdppc_growth|joint,AREA1_L1,AREA1_L1,0.13330453710205242
+A|gdppc_growth|joint,AREA1_L1,AREA2_L1,-0.061390715561048345
+A|gdppc_growth|joint,AREA1_L1,AREA3_L1,0.04724936857508284
+A|gdppc_growth|joint,AREA1_L1,AREA4_L1,0.0751947821989778
+A|gdppc_growth|joint,AREA1_L1,AREA5_L1,-0.02729811917851565
+A|gdppc_growth|joint,AREA1_L1,ln_gdppc_L1,-0.2695351572396684
+A|gdppc_growth|joint,AREA1_L1,pop_growth,0.032852481899804484
+A|gdppc_growth|joint,AREA1_L1,nat_res_rents,-0.001697306333031248
+A|gdppc_growth|joint,AREA2_L1,AREA1_L1,-0.061390715561031574
+A|gdppc_growth|joint,AREA2_L1,AREA2_L1,0.469142587409127
+A|gdppc_growth|joint,AREA2_L1,AREA3_L1,0.05338385548566098
+A|gdppc_growth|joint,AREA2_L1,AREA4_L1,0.11786129881231337
+A|gdppc_growth|joint,AREA2_L1,AREA5_L1,0.09833980217028464
+A|gdppc_growth|joint,AREA2_L1,ln_gdppc_L1,-1.1159361149386557
+A|gdppc_growth|joint,AREA2_L1,pop_growth,0.0029182888259416014
+A|gdppc_growth|joint,AREA2_L1,nat_res_rents,0.009728953233002676
+A|gdppc_growth|joint,AREA3_L1,AREA1_L1,0.047249368575084424
+A|gdppc_growth|joint,AREA3_L1,AREA2_L1,0.053383855485656745
+A|gdppc_growth|joint,AREA3_L1,AREA3_L1,0.08302875863205222
+A|gdppc_growth|joint,AREA3_L1,AREA4_L1,0.0933310124969221
+A|gdppc_growth|joint,AREA3_L1,AREA5_L1,0.03496220606721013
+A|gdppc_growth|joint,AREA3_L1,ln_gdppc_L1,-0.5606652103683117
+A|gdppc_growth|joint,AREA3_L1,pop_growth,0.04399479136536926
+A|gdppc_growth|joint,AREA3_L1,nat_res_rents,-0.0011335023630005296
+A|gdppc_growth|joint,AREA4_L1,AREA1_L1,0.07519478219897927
+A|gdppc_growth|joint,AREA4_L1,AREA2_L1,0.1178612988123093
+A|gdppc_growth|joint,AREA4_L1,AREA3_L1,0.09333101249692195
+A|gdppc_growth|joint,AREA4_L1,AREA4_L1,0.46838417036329466
+A|gdppc_growth|joint,AREA4_L1,AREA5_L1,-0.03733683026959313
+A|gdppc_growth|joint,AREA4_L1,ln_gdppc_L1,-0.9819282809676719
+A|gdppc_growth|joint,AREA4_L1,pop_growth,0.1595150501384443
+A|gdppc_growth|joint,AREA4_L1,nat_res_rents,0.0005639797149487722
+A|gdppc_growth|joint,AREA5_L1,AREA1_L1,-0.02729811917851524
+A|gdppc_growth|joint,AREA5_L1,AREA2_L1,0.09833980217028772
+A|gdppc_growth|joint,AREA5_L1,AREA3_L1,0.0349622060672109
+A|gdppc_growth|joint,AREA5_L1,AREA4_L1,-0.03733683026959378
+A|gdppc_growth|joint,AREA5_L1,AREA5_L1,0.25626400313193076
+A|gdppc_growth|joint,AREA5_L1,ln_gdppc_L1,-0.4976569324648973
+A|gdppc_growth|joint,AREA5_L1,pop_growth,0.0663866189624234
+A|gdppc_growth|joint,AREA5_L1,nat_res_rents,0.007939738924499425
+A|gdppc_growth|joint,ln_gdppc_L1,AREA1_L1,-0.26953515723968846
+A|gdppc_growth|joint,ln_gdppc_L1,AREA2_L1,-1.1159361149386458
+A|gdppc_growth|joint,ln_gdppc_L1,AREA3_L1,-0.5606652103683127
+A|gdppc_growth|joint,ln_gdppc_L1,AREA4_L1,-0.9819282809676737
+A|gdppc_growth|joint,ln_gdppc_L1,AREA5_L1,-0.49765693246489784
+A|gdppc_growth|joint,ln_gdppc_L1,ln_gdppc_L1,9.20701857686573
+A|gdppc_growth|joint,ln_gdppc_L1,pop_growth,-0.7248460838108196
+A|gdppc_growth|joint,ln_gdppc_L1,nat_res_rents,-0.004460229741926691
+A|gdppc_growth|joint,pop_growth,AREA1_L1,0.03285248189980519
+A|gdppc_growth|joint,pop_growth,AREA2_L1,0.00291828882594156
+A|gdppc_growth|joint,pop_growth,AREA3_L1,0.04399479136537019
+A|gdppc_growth|joint,pop_growth,AREA4_L1,0.15951505013844444
+A|gdppc_growth|joint,pop_growth,AREA5_L1,0.06638661896242354
+A|gdppc_growth|joint,pop_growth,ln_gdppc_L1,-0.7248460838108184
+A|gdppc_growth|joint,pop_growth,pop_growth,0.3320023849195253
+A|gdppc_growth|joint,pop_growth,nat_res_rents,0.00306821126565195
+A|gdppc_growth|joint,nat_res_rents,AREA1_L1,-0.001697306333030847
+A|gdppc_growth|joint,nat_res_rents,AREA2_L1,0.009728953233002593
+A|gdppc_growth|joint,nat_res_rents,AREA3_L1,-0.0011335023630000632
+A|gdppc_growth|joint,nat_res_rents,AREA4_L1,0.0005639797149490266
+A|gdppc_growth|joint,nat_res_rents,AREA5_L1,0.007939738924499467
+A|gdppc_growth|joint,nat_res_rents,ln_gdppc_L1,-0.00446022974192709
+A|gdppc_growth|joint,nat_res_rents,pop_growth,0.003068211265652007
+A|gdppc_growth|joint,nat_res_rents,nat_res_rents,0.0021566063591710745
+A_sep|gdppc_growth|AREA1_L1 only,AREA1_L1,AREA1_L1,0.05668395876655676
+A_sep|gdppc_growth|AREA1_L1 only,AREA1_L1,ln_gdppc_L1,-0.15660132904979146
+A_sep|gdppc_growth|AREA1_L1 only,AREA1_L1,pop_growth,0.04616053089825376
+A_sep|gdppc_growth|AREA1_L1 only,AREA1_L1,nat_res_rents,-0.004806997386092246
+A_sep|gdppc_growth|AREA1_L1 only,ln_gdppc_L1,AREA1_L1,-0.1566013290497749
+A_sep|gdppc_growth|AREA1_L1 only,ln_gdppc_L1,ln_gdppc_L1,6.343198775765733
+A_sep|gdppc_growth|AREA1_L1 only,ln_gdppc_L1,pop_growth,-0.4356008264939907
+A_sep|gdppc_growth|AREA1_L1 only,ln_gdppc_L1,nat_res_rents,-0.02345802159634593
+A_sep|gdppc_growth|AREA1_L1 only,pop_growth,AREA1_L1,0.04616053089825304
+A_sep|gdppc_growth|AREA1_L1 only,pop_growth,ln_gdppc_L1,-0.43560082649399656
+A_sep|gdppc_growth|AREA1_L1 only,pop_growth,pop_growth,0.28171408987939456
+A_sep|gdppc_growth|AREA1_L1 only,pop_growth,nat_res_rents,-0.004828383727048157
+A_sep|gdppc_growth|AREA1_L1 only,nat_res_rents,AREA1_L1,-0.0048069973860923095
+A_sep|gdppc_growth|AREA1_L1 only,nat_res_rents,ln_gdppc_L1,-0.02345802159634549
+A_sep|gdppc_growth|AREA1_L1 only,nat_res_rents,pop_growth,-0.004828383727048125
+A_sep|gdppc_growth|AREA1_L1 only,nat_res_rents,nat_res_rents,0.0033111205543257553
+A_sep|gdppc_growth|AREA2_L1 only,AREA2_L1,AREA2_L1,0.5601342685914611
+A_sep|gdppc_growth|AREA2_L1 only,AREA2_L1,ln_gdppc_L1,-0.6978998560221511
+A_sep|gdppc_growth|AREA2_L1 only,AREA2_L1,pop_growth,0.07031322689606176
+A_sep|gdppc_growth|AREA2_L1 only,AREA2_L1,nat_res_rents,0.016697265854992024
+A_sep|gdppc_growth|AREA2_L1 only,ln_gdppc_L1,AREA2_L1,-0.6978998560222842
+A_sep|gdppc_growth|AREA2_L1 only,ln_gdppc_L1,ln_gdppc_L1,8.298994569114358
+A_sep|gdppc_growth|AREA2_L1 only,ln_gdppc_L1,pop_growth,-0.4027500690416011
+A_sep|gdppc_growth|AREA2_L1 only,ln_gdppc_L1,nat_res_rents,-0.029013073776155036
+A_sep|gdppc_growth|AREA2_L1 only,pop_growth,AREA2_L1,0.07031322689606494
+A_sep|gdppc_growth|AREA2_L1 only,pop_growth,ln_gdppc_L1,-0.4027500690416013
+A_sep|gdppc_growth|AREA2_L1 only,pop_growth,pop_growth,0.2640829664257182
+A_sep|gdppc_growth|AREA2_L1 only,pop_growth,nat_res_rents,-0.004908856254052513
+A_sep|gdppc_growth|AREA2_L1 only,nat_res_rents,AREA2_L1,0.016697265854992337
+A_sep|gdppc_growth|AREA2_L1 only,nat_res_rents,ln_gdppc_L1,-0.029013073776154575
+A_sep|gdppc_growth|AREA2_L1 only,nat_res_rents,pop_growth,-0.004908856254052108
+A_sep|gdppc_growth|AREA2_L1 only,nat_res_rents,nat_res_rents,0.003520024604752139
+A_sep|gdppc_growth|AREA3_L1 only,AREA3_L1,AREA3_L1,0.07627381831771457
+A_sep|gdppc_growth|AREA3_L1 only,AREA3_L1,ln_gdppc_L1,-0.380813426492065
+A_sep|gdppc_growth|AREA3_L1 only,AREA3_L1,pop_growth,0.04341502077482773
+A_sep|gdppc_growth|AREA3_L1 only,AREA3_L1,nat_res_rents,-0.0017296997023211302
+A_sep|gdppc_growth|AREA3_L1 only,ln_gdppc_L1,AREA3_L1,-0.38081342649204175
+A_sep|gdppc_growth|AREA3_L1 only,ln_gdppc_L1,ln_gdppc_L1,7.647098962082299
+A_sep|gdppc_growth|AREA3_L1 only,ln_gdppc_L1,pop_growth,-0.4567474817132068
+A_sep|gdppc_growth|AREA3_L1 only,ln_gdppc_L1,nat_res_rents,-0.030503346356255758
+A_sep|gdppc_growth|AREA3_L1 only,pop_growth,AREA3_L1,0.04341502077483157
+A_sep|gdppc_growth|AREA3_L1 only,pop_growth,ln_gdppc_L1,-0.45674748171321483
+A_sep|gdppc_growth|AREA3_L1 only,pop_growth,pop_growth,0.2630608988645657
+A_sep|gdppc_growth|AREA3_L1 only,pop_growth,nat_res_rents,-0.0031387913880440085
+A_sep|gdppc_growth|AREA3_L1 only,nat_res_rents,AREA3_L1,-0.0017296997023212985
+A_sep|gdppc_growth|AREA3_L1 only,nat_res_rents,ln_gdppc_L1,-0.030503346356252837
+A_sep|gdppc_growth|AREA3_L1 only,nat_res_rents,pop_growth,-0.0031387913880440393
+A_sep|gdppc_growth|AREA3_L1 only,nat_res_rents,nat_res_rents,0.0033786402401868184
+A_sep|gdppc_growth|AREA4_L1 only,AREA4_L1,AREA4_L1,0.5369943006131271
+A_sep|gdppc_growth|AREA4_L1 only,AREA4_L1,ln_gdppc_L1,-0.8313321336207748
+A_sep|gdppc_growth|AREA4_L1 only,AREA4_L1,pop_growth,0.15585251996392568
+A_sep|gdppc_growth|AREA4_L1 only,AREA4_L1,nat_res_rents,-0.00556688569273728
+A_sep|gdppc_growth|AREA4_L1 only,ln_gdppc_L1,AREA4_L1,-0.8313321336209287
+A_sep|gdppc_growth|AREA4_L1 only,ln_gdppc_L1,ln_gdppc_L1,5.379803999185624
+A_sep|gdppc_growth|AREA4_L1 only,ln_gdppc_L1,pop_growth,-0.5066220404471505
+A_sep|gdppc_growth|AREA4_L1 only,ln_gdppc_L1,nat_res_rents,0.021358324310544307
+A_sep|gdppc_growth|AREA4_L1 only,pop_growth,AREA4_L1,0.15585251996393126
+A_sep|gdppc_growth|AREA4_L1 only,pop_growth,ln_gdppc_L1,-0.5066220404471333
+A_sep|gdppc_growth|AREA4_L1 only,pop_growth,pop_growth,0.3173678017912097
+A_sep|gdppc_growth|AREA4_L1 only,pop_growth,nat_res_rents,0.0038753365887375484
+A_sep|gdppc_growth|AREA4_L1 only,nat_res_rents,AREA4_L1,-0.0055668856927370775
+A_sep|gdppc_growth|AREA4_L1 only,nat_res_rents,ln_gdppc_L1,0.021358324310538634
+A_sep|gdppc_growth|AREA4_L1 only,nat_res_rents,pop_growth,0.003875336588737812
+A_sep|gdppc_growth|AREA4_L1 only,nat_res_rents,nat_res_rents,0.00253835875360705
+A_sep|gdppc_growth|AREA5_L1 only,AREA5_L1,AREA5_L1,0.18859278031537838
+A_sep|gdppc_growth|AREA5_L1 only,AREA5_L1,ln_gdppc_L1,-0.3496388808183167
+A_sep|gdppc_growth|AREA5_L1 only,AREA5_L1,pop_growth,0.00878376313040867
+A_sep|gdppc_growth|AREA5_L1 only,AREA5_L1,nat_res_rents,0.0013770404913434398
+A_sep|gdppc_growth|AREA5_L1 only,ln_gdppc_L1,AREA5_L1,-0.3496388808183753
+A_sep|gdppc_growth|AREA5_L1 only,ln_gdppc_L1,ln_gdppc_L1,7.231824955073417
+A_sep|gdppc_growth|AREA5_L1 only,ln_gdppc_L1,pop_growth,-0.45602136631858203
+A_sep|gdppc_growth|AREA5_L1 only,ln_gdppc_L1,nat_res_rents,-0.016141504372705062
+A_sep|gdppc_growth|AREA5_L1 only,pop_growth,AREA5_L1,0.00878376313041068
+A_sep|gdppc_growth|AREA5_L1 only,pop_growth,ln_gdppc_L1,-0.45602136631857954
+A_sep|gdppc_growth|AREA5_L1 only,pop_growth,pop_growth,0.25698039800047084
+A_sep|gdppc_growth|AREA5_L1 only,pop_growth,nat_res_rents,-0.004693139703997348
+A_sep|gdppc_growth|AREA5_L1 only,nat_res_rents,AREA5_L1,0.0013770404913435324
+A_sep|gdppc_growth|AREA5_L1 only,nat_res_rents,ln_gdppc_L1,-0.016141504372703272
+A_sep|gdppc_growth|AREA5_L1 only,nat_res_rents,pop_growth,-0.00469313970399735
+A_sep|gdppc_growth|AREA5_L1 only,nat_res_rents,nat_res_rents,0.0035301421929900215
+A_ToT|gdppc_growth|joint,AREA1_L1,AREA1_L1,0.18771904911488405
+A_ToT|gdppc_growth|joint,AREA1_L1,AREA2_L1,-0.046613090030888815
+A_ToT|gdppc_growth|joint,AREA1_L1,AREA3_L1,0.05200618566853901
+A_ToT|gdppc_growth|joint,AREA1_L1,AREA4_L1,0.10205872403856185
+A_ToT|gdppc_growth|joint,AREA1_L1,AREA5_L1,-0.04073804153424724
+A_ToT|gdppc_growth|joint,AREA1_L1,ln_gdppc_L1,-0.36865862007287226
+A_ToT|gdppc_growth|joint,AREA1_L1,pop_growth,0.010174347011642774
+A_ToT|gdppc_growth|joint,AREA1_L1,nat_res_rents,-0.004119308094822331
+A_ToT|gdppc_growth|joint,AREA1_L1,tot_change,-0.0002384368022708097
+A_ToT|gdppc_growth|joint,AREA2_L1,AREA1_L1,-0.046613090030850624
+A_ToT|gdppc_growth|joint,AREA2_L1,AREA2_L1,0.7713968188311329
+A_ToT|gdppc_growth|joint,AREA2_L1,AREA3_L1,0.03682703371112062
+A_ToT|gdppc_growth|joint,AREA2_L1,AREA4_L1,0.08455153022318253
+A_ToT|gdppc_growth|joint,AREA2_L1,AREA5_L1,-0.0028540087041949605
+A_ToT|gdppc_growth|joint,AREA2_L1,ln_gdppc_L1,-0.9870861204329208
+A_ToT|gdppc_growth|joint,AREA2_L1,pop_growth,-0.0771918866100549
+A_ToT|gdppc_growth|joint,AREA2_L1,nat_res_rents,0.006740452725920737
+A_ToT|gdppc_growth|joint,AREA2_L1,tot_change,0.0012250271801143014
+A_ToT|gdppc_growth|joint,AREA3_L1,AREA1_L1,0.05200618566854235
+A_ToT|gdppc_growth|joint,AREA3_L1,AREA2_L1,0.03682703371110053
+A_ToT|gdppc_growth|joint,AREA3_L1,AREA3_L1,0.07184949243794495
+A_ToT|gdppc_growth|joint,AREA3_L1,AREA4_L1,0.07830900396709653
+A_ToT|gdppc_growth|joint,AREA3_L1,AREA5_L1,0.036416765611907986
+A_ToT|gdppc_growth|joint,AREA3_L1,ln_gdppc_L1,-0.5837161295874302
+A_ToT|gdppc_growth|joint,AREA3_L1,pop_growth,0.036053505448303366
+A_ToT|gdppc_growth|joint,AREA3_L1,nat_res_rents,-0.003943119872374143
+A_ToT|gdppc_growth|joint,AREA3_L1,tot_change,0.00029872987305173157
+A_ToT|gdppc_growth|joint,AREA4_L1,AREA1_L1,0.10205872403856557
+A_ToT|gdppc_growth|joint,AREA4_L1,AREA2_L1,0.08455153022316687
+A_ToT|gdppc_growth|joint,AREA4_L1,AREA3_L1,0.07830900396709568
+A_ToT|gdppc_growth|joint,AREA4_L1,AREA4_L1,0.6333720709198667
+A_ToT|gdppc_growth|joint,AREA4_L1,AREA5_L1,-0.021479674263055103
+A_ToT|gdppc_growth|joint,AREA4_L1,ln_gdppc_L1,-1.2326007672126806
+A_ToT|gdppc_growth|joint,AREA4_L1,pop_growth,0.14134658239162995
+A_ToT|gdppc_growth|joint,AREA4_L1,nat_res_rents,-0.009636082686281622
+A_ToT|gdppc_growth|joint,AREA4_L1,tot_change,-0.0001148133822714574
+A_ToT|gdppc_growth|joint,AREA5_L1,AREA1_L1,-0.04073804153425316
+A_ToT|gdppc_growth|joint,AREA5_L1,AREA2_L1,-0.0028540087042107174
+A_ToT|gdppc_growth|joint,AREA5_L1,AREA3_L1,0.03641676561190414
+A_ToT|gdppc_growth|joint,AREA5_L1,AREA4_L1,-0.02147967426305909
+A_ToT|gdppc_growth|joint,AREA5_L1,AREA5_L1,0.22927567803162666
+A_ToT|gdppc_growth|joint,AREA5_L1,ln_gdppc_L1,-0.5754538392918999
+A_ToT|gdppc_growth|joint,AREA5_L1,pop_growth,0.07114078458686517
+A_ToT|gdppc_growth|joint,AREA5_L1,nat_res_rents,-0.004251038728463133
+A_ToT|gdppc_growth|joint,AREA5_L1,tot_change,0.00031619800342352075
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,AREA1_L1,-0.36865862007289024
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,AREA2_L1,-0.987086120432731
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,AREA3_L1,-0.5837161295874274
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,AREA4_L1,-1.2326007672126764
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,AREA5_L1,-0.575453839291949
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,ln_gdppc_L1,12.251443778484601
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,pop_growth,-0.337649590210878
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,nat_res_rents,0.04389997518877314
+A_ToT|gdppc_growth|joint,ln_gdppc_L1,tot_change,-0.0005276671285412335
+A_ToT|gdppc_growth|joint,pop_growth,AREA1_L1,0.010174347011641554
+A_ToT|gdppc_growth|joint,pop_growth,AREA2_L1,-0.07719188661003987
+A_ToT|gdppc_growth|joint,pop_growth,AREA3_L1,0.036053505448302874
+A_ToT|gdppc_growth|joint,pop_growth,AREA4_L1,0.14134658239162964
+A_ToT|gdppc_growth|joint,pop_growth,AREA5_L1,0.07114078458686207
+A_ToT|gdppc_growth|joint,pop_growth,ln_gdppc_L1,-0.33764959021087926
+A_ToT|gdppc_growth|joint,pop_growth,pop_growth,0.2911006329005553
+A_ToT|gdppc_growth|joint,pop_growth,nat_res_rents,-0.004264456561332451
+A_ToT|gdppc_growth|joint,pop_growth,tot_change,-0.00031454533201832966
+A_ToT|gdppc_growth|joint,nat_res_rents,AREA1_L1,-0.004119308094822204
+A_ToT|gdppc_growth|joint,nat_res_rents,AREA2_L1,0.006740452725924771
+A_ToT|gdppc_growth|joint,nat_res_rents,AREA3_L1,-0.003943119872373843
+A_ToT|gdppc_growth|joint,nat_res_rents,AREA4_L1,-0.009636082686281345
+A_ToT|gdppc_growth|joint,nat_res_rents,AREA5_L1,-0.004251038728463591
+A_ToT|gdppc_growth|joint,nat_res_rents,ln_gdppc_L1,0.04389997518876969
+A_ToT|gdppc_growth|joint,nat_res_rents,pop_growth,-0.00426445656133278
+A_ToT|gdppc_growth|joint,nat_res_rents,nat_res_rents,0.002057706204347231
+A_ToT|gdppc_growth|joint,nat_res_rents,tot_change,-5.868336517057466e-05
+A_ToT|gdppc_growth|joint,tot_change,AREA1_L1,-0.00023843680227072543
+A_ToT|gdppc_growth|joint,tot_change,AREA2_L1,0.0012250271801137072
+A_ToT|gdppc_growth|joint,tot_change,AREA3_L1,0.0002987298730517268
+A_ToT|gdppc_growth|joint,tot_change,AREA4_L1,-0.00011481338227147766
+A_ToT|gdppc_growth|joint,tot_change,AREA5_L1,0.0003161980034235634
+A_ToT|gdppc_growth|joint,tot_change,ln_gdppc_L1,-0.0005276671285407951
+A_ToT|gdppc_growth|joint,tot_change,pop_growth,-0.00031454533201829215
+A_ToT|gdppc_growth|joint,tot_change,nat_res_rents,-5.868336517058296e-05
+A_ToT|gdppc_growth|joint,tot_change,tot_change,2.3134767363192177e-05
+A_noRents|gdppc_growth|joint,AREA1_L1,AREA1_L1,0.12438051475401482
+A_noRents|gdppc_growth|joint,AREA1_L1,AREA2_L1,-0.07186719993384008
+A_noRents|gdppc_growth|joint,AREA1_L1,AREA3_L1,0.04290306231981763
+A_noRents|gdppc_growth|joint,AREA1_L1,AREA4_L1,0.05799891000335372
+A_noRents|gdppc_growth|joint,AREA1_L1,AREA5_L1,-0.037369544858965195
+A_noRents|gdppc_growth|joint,AREA1_L1,ln_gdppc_L1,-0.23246788132752716
+A_noRents|gdppc_growth|joint,AREA1_L1,pop_growth,0.03479631967323586
+A_noRents|gdppc_growth|joint,AREA2_L1,AREA1_L1,-0.0718671999338402
+A_noRents|gdppc_growth|joint,AREA2_L1,AREA2_L1,0.35994804106641237
+A_noRents|gdppc_growth|joint,AREA2_L1,AREA3_L1,0.025952017368867035
+A_noRents|gdppc_growth|joint,AREA2_L1,AREA4_L1,0.0396217822499395
+A_noRents|gdppc_growth|joint,AREA2_L1,AREA5_L1,0.09528057755255952
+A_noRents|gdppc_growth|joint,AREA2_L1,ln_gdppc_L1,-0.7021904251389788
+A_noRents|gdppc_growth|joint,AREA2_L1,pop_growth,0.039344584780702484
+A_noRents|gdppc_growth|joint,AREA3_L1,AREA1_L1,0.04290306231981751
+A_noRents|gdppc_growth|joint,AREA3_L1,AREA2_L1,0.025952017368866893
+A_noRents|gdppc_growth|joint,AREA3_L1,AREA3_L1,0.06507655817360304
+A_noRents|gdppc_growth|joint,AREA3_L1,AREA4_L1,0.05986692695164922
+A_noRents|gdppc_growth|joint,AREA3_L1,AREA5_L1,0.01286646844247011
+A_noRents|gdppc_growth|joint,AREA3_L1,ln_gdppc_L1,-0.382788199355668
+A_noRents|gdppc_growth|joint,AREA3_L1,pop_growth,0.04708633520490684
+A_noRents|gdppc_growth|joint,AREA4_L1,AREA1_L1,0.057998910003353554
+A_noRents|gdppc_growth|joint,AREA4_L1,AREA2_L1,0.03962178224993867
+A_noRents|gdppc_growth|joint,AREA4_L1,AREA3_L1,0.0598669269516492
+A_noRents|gdppc_growth|joint,AREA4_L1,AREA4_L1,0.4629589517166377
+A_noRents|gdppc_growth|joint,AREA4_L1,AREA5_L1,0.0024667754470637957
+A_noRents|gdppc_growth|joint,AREA4_L1,ln_gdppc_L1,-1.009179596154568
+A_noRents|gdppc_growth|joint,AREA4_L1,pop_growth,0.0923027627358823
+A_noRents|gdppc_growth|joint,AREA5_L1,AREA1_L1,-0.03736954485896511
+A_noRents|gdppc_growth|joint,AREA5_L1,AREA2_L1,0.09528057755255903
+A_noRents|gdppc_growth|joint,AREA5_L1,AREA3_L1,0.012866468442469938
+A_noRents|gdppc_growth|joint,AREA5_L1,AREA4_L1,0.002466775447064115
+A_noRents|gdppc_growth|joint,AREA5_L1,AREA5_L1,0.29808370501461917
+A_noRents|gdppc_growth|joint,AREA5_L1,ln_gdppc_L1,-0.4715348684466192
+A_noRents|gdppc_growth|joint,AREA5_L1,pop_growth,0.04764603079959896
+A_noRents|gdppc_growth|joint,ln_gdppc_L1,AREA1_L1,-0.23246788132752602
+A_noRents|gdppc_growth|joint,ln_gdppc_L1,AREA2_L1,-0.7021904251389766
+A_noRents|gdppc_growth|joint,ln_gdppc_L1,AREA3_L1,-0.38278819935566727
+A_noRents|gdppc_growth|joint,ln_gdppc_L1,AREA4_L1,-1.0091795961545644
+A_noRents|gdppc_growth|joint,ln_gdppc_L1,AREA5_L1,-0.47153486844661724
+A_noRents|gdppc_growth|joint,ln_gdppc_L1,ln_gdppc_L1,7.1038346840750375
+A_noRents|gdppc_growth|joint,ln_gdppc_L1,pop_growth,-0.46511640856428094
+A_noRents|gdppc_growth|joint,pop_growth,AREA1_L1,0.034796319673235675
+A_noRents|gdppc_growth|joint,pop_growth,AREA2_L1,0.039344584780703344
+A_noRents|gdppc_growth|joint,pop_growth,AREA3_L1,0.047086335204906904
+A_noRents|gdppc_growth|joint,pop_growth,AREA4_L1,0.09230276273588243
+A_noRents|gdppc_growth|joint,pop_growth,AREA5_L1,0.0476460307995988
+A_noRents|gdppc_growth|joint,pop_growth,ln_gdppc_L1,-0.4651164085642826
+A_noRents|gdppc_growth|joint,pop_growth,pop_growth,0.39997082478423135
+D|gdppc_growth|joint,AREA1_idx_L1,AREA1_idx_L1,0.12766350632436135
+D|gdppc_growth|joint,AREA1_idx_L1,AREA2_idx_L1,-0.007429732829734521
+D|gdppc_growth|joint,AREA1_idx_L1,AREA3_idx_L1,0.049088448187610545
+D|gdppc_growth|joint,AREA1_idx_L1,AREA4_idx_L1,0.06818521939242049
+D|gdppc_growth|joint,AREA1_idx_L1,AREA5_idx_L1,-0.021376980922354297
+D|gdppc_growth|joint,AREA1_idx_L1,ln_gdppc_L1,-0.4381145654241387
+D|gdppc_growth|joint,AREA1_idx_L1,pop_growth,0.03691203831858502
+D|gdppc_growth|joint,AREA1_idx_L1,nat_res_rents,0.0009249428972337954
+D|gdppc_growth|joint,AREA2_idx_L1,AREA1_idx_L1,-0.007429732829730784
+D|gdppc_growth|joint,AREA2_idx_L1,AREA2_idx_L1,0.48012774785635526
+D|gdppc_growth|joint,AREA2_idx_L1,AREA3_idx_L1,0.02095518070663877
+D|gdppc_growth|joint,AREA2_idx_L1,AREA4_idx_L1,0.03989991617510935
+D|gdppc_growth|joint,AREA2_idx_L1,AREA5_idx_L1,0.03445059197057915
+D|gdppc_growth|joint,AREA2_idx_L1,ln_gdppc_L1,-0.8837649323278558
+D|gdppc_growth|joint,AREA2_idx_L1,pop_growth,0.04534279739507664
+D|gdppc_growth|joint,AREA2_idx_L1,nat_res_rents,0.016047638577848678
+D|gdppc_growth|joint,AREA3_idx_L1,AREA1_idx_L1,0.04908844818761129
+D|gdppc_growth|joint,AREA3_idx_L1,AREA2_idx_L1,0.020955180706635494
+D|gdppc_growth|joint,AREA3_idx_L1,AREA3_idx_L1,0.0869267873152535
+D|gdppc_growth|joint,AREA3_idx_L1,AREA4_idx_L1,0.08854596672703521
+D|gdppc_growth|joint,AREA3_idx_L1,AREA5_idx_L1,0.03177214365069783
+D|gdppc_growth|joint,AREA3_idx_L1,ln_gdppc_L1,-0.5606980806958388
+D|gdppc_growth|joint,AREA3_idx_L1,pop_growth,0.03620984967322261
+D|gdppc_growth|joint,AREA3_idx_L1,nat_res_rents,0.0002785289331384149
+D|gdppc_growth|joint,AREA4_idx_L1,AREA1_idx_L1,0.06818521939242055
+D|gdppc_growth|joint,AREA4_idx_L1,AREA2_idx_L1,0.039899916175106916
+D|gdppc_growth|joint,AREA4_idx_L1,AREA3_idx_L1,0.0885459667270345
+D|gdppc_growth|joint,AREA4_idx_L1,AREA4_idx_L1,0.44975879605102215
+D|gdppc_growth|joint,AREA4_idx_L1,AREA5_idx_L1,0.003826627702152115
+D|gdppc_growth|joint,AREA4_idx_L1,ln_gdppc_L1,-0.9561549498358223
+D|gdppc_growth|joint,AREA4_idx_L1,pop_growth,0.1463283098047245
+D|gdppc_growth|joint,AREA4_idx_L1,nat_res_rents,-0.00064799746995796
+D|gdppc_growth|joint,AREA5_idx_L1,AREA1_idx_L1,-0.02137698092235364
+D|gdppc_growth|joint,AREA5_idx_L1,AREA2_idx_L1,0.03445059197057914
+D|gdppc_growth|joint,AREA5_idx_L1,AREA3_idx_L1,0.03177214365069899
+D|gdppc_growth|joint,AREA5_idx_L1,AREA4_idx_L1,0.003826627702154334
+D|gdppc_growth|joint,AREA5_idx_L1,AREA5_idx_L1,0.17528454615300962
+D|gdppc_growth|joint,AREA5_idx_L1,ln_gdppc_L1,-0.4091964212630619
+D|gdppc_growth|joint,AREA5_idx_L1,pop_growth,0.04770262869637661
+D|gdppc_growth|joint,AREA5_idx_L1,nat_res_rents,0.0015797873044363629
+D|gdppc_growth|joint,ln_gdppc_L1,AREA1_idx_L1,-0.43811456542413524
+D|gdppc_growth|joint,ln_gdppc_L1,AREA2_idx_L1,-0.8837649323278535
+D|gdppc_growth|joint,ln_gdppc_L1,AREA3_idx_L1,-0.560698080695834
+D|gdppc_growth|joint,ln_gdppc_L1,AREA4_idx_L1,-0.9561549498358126
+D|gdppc_growth|joint,ln_gdppc_L1,AREA5_idx_L1,-0.40919642126306427
+D|gdppc_growth|joint,ln_gdppc_L1,ln_gdppc_L1,9.10346846700956
+D|gdppc_growth|joint,ln_gdppc_L1,pop_growth,-0.6659191829147091
+D|gdppc_growth|joint,ln_gdppc_L1,nat_res_rents,-0.006571462351986393
+D|gdppc_growth|joint,pop_growth,AREA1_idx_L1,0.03691203831858532
+D|gdppc_growth|joint,pop_growth,AREA2_idx_L1,0.04534279739507775
+D|gdppc_growth|joint,pop_growth,AREA3_idx_L1,0.03620984967322346
+D|gdppc_growth|joint,pop_growth,AREA4_idx_L1,0.146328309804724
+D|gdppc_growth|joint,pop_growth,AREA5_idx_L1,0.04770262869637708
+D|gdppc_growth|joint,pop_growth,ln_gdppc_L1,-0.6659191829147165
+D|gdppc_growth|joint,pop_growth,pop_growth,0.3163848728907963
+D|gdppc_growth|joint,pop_growth,nat_res_rents,0.005106332165185384
+D|gdppc_growth|joint,nat_res_rents,AREA1_idx_L1,0.0009249428972344742
+D|gdppc_growth|joint,nat_res_rents,AREA2_idx_L1,0.016047638577848845
+D|gdppc_growth|joint,nat_res_rents,AREA3_idx_L1,0.00027852893313932184
+D|gdppc_growth|joint,nat_res_rents,AREA4_idx_L1,-0.0006479974699571657
+D|gdppc_growth|joint,nat_res_rents,AREA5_idx_L1,0.0015797873044365036
+D|gdppc_growth|joint,nat_res_rents,ln_gdppc_L1,-0.006571462351989341
+D|gdppc_growth|joint,nat_res_rents,pop_growth,0.005106332165185543
+D|gdppc_growth|joint,nat_res_rents,nat_res_rents,0.002402032175227119
+B|gdppc_growth|joint,AREA1_Lp,AREA1_Lp,0.10511694030457569
+B|gdppc_growth|joint,AREA1_Lp,AREA2_Lp,-0.0401159520628279
+B|gdppc_growth|joint,AREA1_Lp,AREA3_Lp,-0.007091083806195172
+B|gdppc_growth|joint,AREA1_Lp,AREA4_Lp,-0.010276676268543606
+B|gdppc_growth|joint,AREA1_Lp,AREA5_Lp,-0.05438662485460005
+B|gdppc_growth|joint,AREA1_Lp,ln_gdppc_init,0.10677785729398005
+B|gdppc_growth|joint,AREA1_Lp,pop_growth,-0.04902604157760166
+B|gdppc_growth|joint,AREA1_Lp,nat_res_rents,-0.006799866052923645
+B|gdppc_growth|joint,AREA2_Lp,AREA1_Lp,-0.040115952062824096
+B|gdppc_growth|joint,AREA2_Lp,AREA2_Lp,0.3926300267469381
+B|gdppc_growth|joint,AREA2_Lp,AREA3_Lp,0.033569281961371614
+B|gdppc_growth|joint,AREA2_Lp,AREA4_Lp,0.0255098276092229
+B|gdppc_growth|joint,AREA2_Lp,AREA5_Lp,0.06595540874300962
+B|gdppc_growth|joint,AREA2_Lp,ln_gdppc_init,-0.23947565715375335
+B|gdppc_growth|joint,AREA2_Lp,pop_growth,-0.020770143146184968
+B|gdppc_growth|joint,AREA2_Lp,nat_res_rents,0.003626870775139067
+B|gdppc_growth|joint,AREA3_Lp,AREA1_Lp,-0.007091083806194217
+B|gdppc_growth|joint,AREA3_Lp,AREA2_Lp,0.03356928196137129
+B|gdppc_growth|joint,AREA3_Lp,AREA3_Lp,0.05417807337797183
+B|gdppc_growth|joint,AREA3_Lp,AREA4_Lp,-0.024355531920479723
+B|gdppc_growth|joint,AREA3_Lp,AREA5_Lp,-0.005282231077809746
+B|gdppc_growth|joint,AREA3_Lp,ln_gdppc_init,-0.03967705962862095
+B|gdppc_growth|joint,AREA3_Lp,pop_growth,0.028659068525522607
+B|gdppc_growth|joint,AREA3_Lp,nat_res_rents,0.002288291005243594
+B|gdppc_growth|joint,AREA4_Lp,AREA1_Lp,-0.010276676268543505
+B|gdppc_growth|joint,AREA4_Lp,AREA2_Lp,0.02550982760922368
+B|gdppc_growth|joint,AREA4_Lp,AREA3_Lp,-0.024355531920479772
+B|gdppc_growth|joint,AREA4_Lp,AREA4_Lp,0.14454316219737223
+B|gdppc_growth|joint,AREA4_Lp,AREA5_Lp,-0.014820013675817253
+B|gdppc_growth|joint,AREA4_Lp,ln_gdppc_init,-0.4541869768516476
+B|gdppc_growth|joint,AREA4_Lp,pop_growth,0.025429823499546055
+B|gdppc_growth|joint,AREA4_Lp,nat_res_rents,-0.006853532073170352
+B|gdppc_growth|joint,AREA5_Lp,AREA1_Lp,-0.05438662485459984
+B|gdppc_growth|joint,AREA5_Lp,AREA2_Lp,0.06595540874301142
+B|gdppc_growth|joint,AREA5_Lp,AREA3_Lp,-0.005282231077809561
+B|gdppc_growth|joint,AREA5_Lp,AREA4_Lp,-0.01482001367581721
+B|gdppc_growth|joint,AREA5_Lp,AREA5_Lp,0.29020123030837053
+B|gdppc_growth|joint,AREA5_Lp,ln_gdppc_init,-0.13731914986770322
+B|gdppc_growth|joint,AREA5_Lp,pop_growth,0.04854075854758584
+B|gdppc_growth|joint,AREA5_Lp,nat_res_rents,-0.0025012978351103975
+B|gdppc_growth|joint,ln_gdppc_init,AREA1_Lp,0.10677785729397807
+B|gdppc_growth|joint,ln_gdppc_init,AREA2_Lp,-0.23947565715376262
+B|gdppc_growth|joint,ln_gdppc_init,AREA3_Lp,-0.03967705962862076
+B|gdppc_growth|joint,ln_gdppc_init,AREA4_Lp,-0.454186976851648
+B|gdppc_growth|joint,ln_gdppc_init,AREA5_Lp,-0.13731914986770305
+B|gdppc_growth|joint,ln_gdppc_init,ln_gdppc_init,4.797587971111413
+B|gdppc_growth|joint,ln_gdppc_init,pop_growth,-0.4913498221104201
+B|gdppc_growth|joint,ln_gdppc_init,nat_res_rents,0.056281903688162306
+B|gdppc_growth|joint,pop_growth,AREA1_Lp,-0.04902604157760117
+B|gdppc_growth|joint,pop_growth,AREA2_Lp,-0.02077014314618343
+B|gdppc_growth|joint,pop_growth,AREA3_Lp,0.02865906852552284
+B|gdppc_growth|joint,pop_growth,AREA4_Lp,0.025429823499546745
+B|gdppc_growth|joint,pop_growth,AREA5_Lp,0.04854075854758559
+B|gdppc_growth|joint,pop_growth,ln_gdppc_init,-0.4913498221104244
+B|gdppc_growth|joint,pop_growth,pop_growth,0.7688033643771515
+B|gdppc_growth|joint,pop_growth,nat_res_rents,-0.01694519633195901
+B|gdppc_growth|joint,nat_res_rents,AREA1_Lp,-0.006799866052923603
+B|gdppc_growth|joint,nat_res_rents,AREA2_Lp,0.0036268707751391637
+B|gdppc_growth|joint,nat_res_rents,AREA3_Lp,0.002288291005243646
+B|gdppc_growth|joint,nat_res_rents,AREA4_Lp,-0.00685353207317036
+B|gdppc_growth|joint,nat_res_rents,AREA5_Lp,-0.0025012978351103277
+B|gdppc_growth|joint,nat_res_rents,ln_gdppc_init,0.05628190368816225
+B|gdppc_growth|joint,nat_res_rents,pop_growth,-0.016945196331958953
+B|gdppc_growth|joint,nat_res_rents,nat_res_rents,0.0032931656461953813
+A|inv_gdp|joint,AREA1_L1,AREA1_L1,0.5956445477989116
+A|inv_gdp|joint,AREA1_L1,AREA2_L1,0.5478512214997336
+A|inv_gdp|joint,AREA1_L1,AREA3_L1,0.11050494249513383
+A|inv_gdp|joint,AREA1_L1,AREA4_L1,0.0875996467350936
+A|inv_gdp|joint,AREA1_L1,AREA5_L1,-0.12445939492511693
+A|inv_gdp|joint,AREA1_L1,ln_gdppc_L1,-1.3438877103377902
+A|inv_gdp|joint,AREA1_L1,pop_growth,-0.034599316057567574
+A|inv_gdp|joint,AREA1_L1,nat_res_rents,0.04010576661735121
+A|inv_gdp|joint,AREA2_L1,AREA1_L1,0.5478512214997918
+A|inv_gdp|joint,AREA2_L1,AREA2_L1,3.3394408221116985
+A|inv_gdp|joint,AREA2_L1,AREA3_L1,0.5701556781913449
+A|inv_gdp|joint,AREA2_L1,AREA4_L1,0.7885806584857675
+A|inv_gdp|joint,AREA2_L1,AREA5_L1,0.9821208547172574
+A|inv_gdp|joint,AREA2_L1,ln_gdppc_L1,-8.893368158970183
+A|inv_gdp|joint,AREA2_L1,pop_growth,0.2624078623564267
+A|inv_gdp|joint,AREA2_L1,nat_res_rents,0.11963908049542964
+A|inv_gdp|joint,AREA3_L1,AREA1_L1,0.11050494249514067
+A|inv_gdp|joint,AREA3_L1,AREA2_L1,0.5701556781913413
+A|inv_gdp|joint,AREA3_L1,AREA3_L1,0.4881265923480161
+A|inv_gdp|joint,AREA3_L1,AREA4_L1,0.02076605780374058
+A|inv_gdp|joint,AREA3_L1,AREA5_L1,0.03757832083499799
+A|inv_gdp|joint,AREA3_L1,ln_gdppc_L1,-1.3614345937560361
+A|inv_gdp|joint,AREA3_L1,pop_growth,0.06308454439695489
+A|inv_gdp|joint,AREA3_L1,nat_res_rents,0.039741010657660225
+A|inv_gdp|joint,AREA4_L1,AREA1_L1,0.08759964673509969
+A|inv_gdp|joint,AREA4_L1,AREA2_L1,0.7885806584857668
+A|inv_gdp|joint,AREA4_L1,AREA3_L1,0.02076605780374048
+A|inv_gdp|joint,AREA4_L1,AREA4_L1,0.7659879854536117
+A|inv_gdp|joint,AREA4_L1,AREA5_L1,0.691389716179717
+A|inv_gdp|joint,AREA4_L1,ln_gdppc_L1,-2.411345311983587
+A|inv_gdp|joint,AREA4_L1,pop_growth,0.46590306359384404
+A|inv_gdp|joint,AREA4_L1,nat_res_rents,-0.01533711903985315
+A|inv_gdp|joint,AREA5_L1,AREA1_L1,-0.12445939492511156
+A|inv_gdp|joint,AREA5_L1,AREA2_L1,0.9821208547172636
+A|inv_gdp|joint,AREA5_L1,AREA3_L1,0.0375783208349968
+A|inv_gdp|joint,AREA5_L1,AREA4_L1,0.6913897161797186
+A|inv_gdp|joint,AREA5_L1,AREA5_L1,2.459227693950871
+A|inv_gdp|joint,AREA5_L1,ln_gdppc_L1,-4.149276704584959
+A|inv_gdp|joint,AREA5_L1,pop_growth,0.8886487650186705
+A|inv_gdp|joint,AREA5_L1,nat_res_rents,-0.08890683155635566
+A|inv_gdp|joint,ln_gdppc_L1,AREA1_L1,-1.3438877103378954
+A|inv_gdp|joint,ln_gdppc_L1,AREA2_L1,-8.893368158970201
+A|inv_gdp|joint,ln_gdppc_L1,AREA3_L1,-1.3614345937560428
+A|inv_gdp|joint,ln_gdppc_L1,AREA4_L1,-2.4113453119835846
+A|inv_gdp|joint,ln_gdppc_L1,AREA5_L1,-4.149276704584929
+A|inv_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,90.81434784234322
+A|inv_gdp|joint,ln_gdppc_L1,pop_growth,1.4202675409545036
+A|inv_gdp|joint,ln_gdppc_L1,nat_res_rents,-0.361782094309867
+A|inv_gdp|joint,pop_growth,AREA1_L1,-0.034599316057564125
+A|inv_gdp|joint,pop_growth,AREA2_L1,0.2624078623564274
+A|inv_gdp|joint,pop_growth,AREA3_L1,0.06308454439695442
+A|inv_gdp|joint,pop_growth,AREA4_L1,0.46590306359384176
+A|inv_gdp|joint,pop_growth,AREA5_L1,0.8886487650186645
+A|inv_gdp|joint,pop_growth,ln_gdppc_L1,1.4202675409544976
+A|inv_gdp|joint,pop_growth,pop_growth,1.018368519335325
+A|inv_gdp|joint,pop_growth,nat_res_rents,-0.05099632964185889
+A|inv_gdp|joint,nat_res_rents,AREA1_L1,0.040105766617353315
+A|inv_gdp|joint,nat_res_rents,AREA2_L1,0.11963908049543176
+A|inv_gdp|joint,nat_res_rents,AREA3_L1,0.03974101065766099
+A|inv_gdp|joint,nat_res_rents,AREA4_L1,-0.015337119039852508
+A|inv_gdp|joint,nat_res_rents,AREA5_L1,-0.08890683155635465
+A|inv_gdp|joint,nat_res_rents,ln_gdppc_L1,-0.36178209430986774
+A|inv_gdp|joint,nat_res_rents,pop_growth,-0.05099632964185864
+A|inv_gdp|joint,nat_res_rents,nat_res_rents,0.032754137183073455
+A_sep|inv_gdp|AREA1_L1 only,AREA1_L1,AREA1_L1,0.3977361271534555
+A_sep|inv_gdp|AREA1_L1 only,AREA1_L1,ln_gdppc_L1,0.32052746004931226
+A_sep|inv_gdp|AREA1_L1 only,AREA1_L1,pop_growth,0.2211706481436328
+A_sep|inv_gdp|AREA1_L1 only,AREA1_L1,nat_res_rents,0.007906563567556292
+A_sep|inv_gdp|AREA1_L1 only,ln_gdppc_L1,AREA1_L1,0.3205274600491428
+A_sep|inv_gdp|AREA1_L1 only,ln_gdppc_L1,ln_gdppc_L1,83.4822401568566
+A_sep|inv_gdp|AREA1_L1 only,ln_gdppc_L1,pop_growth,0.14405926569303534
+A_sep|inv_gdp|AREA1_L1 only,ln_gdppc_L1,nat_res_rents,-0.41699823521875995
+A_sep|inv_gdp|AREA1_L1 only,pop_growth,AREA1_L1,0.221170648143638
+A_sep|inv_gdp|AREA1_L1 only,pop_growth,ln_gdppc_L1,0.14405926569306032
+A_sep|inv_gdp|AREA1_L1 only,pop_growth,pop_growth,0.7336388329976523
+A_sep|inv_gdp|AREA1_L1 only,pop_growth,nat_res_rents,-0.010643789385538635
+A_sep|inv_gdp|AREA1_L1 only,nat_res_rents,AREA1_L1,0.007906563567556283
+A_sep|inv_gdp|AREA1_L1 only,nat_res_rents,ln_gdppc_L1,-0.4169982352188343
+A_sep|inv_gdp|AREA1_L1 only,nat_res_rents,pop_growth,-0.010643789385539153
+A_sep|inv_gdp|AREA1_L1 only,nat_res_rents,nat_res_rents,0.03144436222812693
+A_sep|inv_gdp|AREA2_L1 only,AREA2_L1,AREA2_L1,4.200814787035803
+A_sep|inv_gdp|AREA2_L1 only,AREA2_L1,ln_gdppc_L1,-11.540748508033284
+A_sep|inv_gdp|AREA2_L1 only,AREA2_L1,pop_growth,0.3909894202640247
+A_sep|inv_gdp|AREA2_L1 only,AREA2_L1,nat_res_rents,0.09245835091046639
+A_sep|inv_gdp|AREA2_L1 only,ln_gdppc_L1,AREA2_L1,-11.54074850803618
+A_sep|inv_gdp|AREA2_L1 only,ln_gdppc_L1,ln_gdppc_L1,97.23638244386954
+A_sep|inv_gdp|AREA2_L1 only,ln_gdppc_L1,pop_growth,-0.5703815436650519
+A_sep|inv_gdp|AREA2_L1 only,ln_gdppc_L1,nat_res_rents,-0.49881184214772667
+A_sep|inv_gdp|AREA2_L1 only,pop_growth,AREA2_L1,0.39098942026404193
+A_sep|inv_gdp|AREA2_L1 only,pop_growth,ln_gdppc_L1,-0.5703815436650538
+A_sep|inv_gdp|AREA2_L1 only,pop_growth,pop_growth,0.6888488142356161
+A_sep|inv_gdp|AREA2_L1 only,pop_growth,nat_res_rents,-0.015586091759200222
+A_sep|inv_gdp|AREA2_L1 only,nat_res_rents,AREA2_L1,0.09245835091048558
+A_sep|inv_gdp|AREA2_L1 only,nat_res_rents,ln_gdppc_L1,-0.498811842147774
+A_sep|inv_gdp|AREA2_L1 only,nat_res_rents,pop_growth,-0.015586091759201191
+A_sep|inv_gdp|AREA2_L1 only,nat_res_rents,nat_res_rents,0.030948070564604514
+A_sep|inv_gdp|AREA3_L1 only,AREA3_L1,AREA3_L1,0.4443181479262967
+A_sep|inv_gdp|AREA3_L1 only,AREA3_L1,ln_gdppc_L1,-0.5942450539613032
+A_sep|inv_gdp|AREA3_L1 only,AREA3_L1,pop_growth,-0.1238011719776304
+A_sep|inv_gdp|AREA3_L1 only,AREA3_L1,nat_res_rents,0.029359312596807914
+A_sep|inv_gdp|AREA3_L1 only,ln_gdppc_L1,AREA3_L1,-0.5942450539611034
+A_sep|inv_gdp|AREA3_L1 only,ln_gdppc_L1,ln_gdppc_L1,82.48435852642884
+A_sep|inv_gdp|AREA3_L1 only,ln_gdppc_L1,pop_growth,-0.32851647683101026
+A_sep|inv_gdp|AREA3_L1 only,ln_gdppc_L1,nat_res_rents,-0.41556711386854484
+A_sep|inv_gdp|AREA3_L1 only,pop_growth,AREA3_L1,-0.12380117197762927
+A_sep|inv_gdp|AREA3_L1 only,pop_growth,ln_gdppc_L1,-0.3285164768309892
+A_sep|inv_gdp|AREA3_L1 only,pop_growth,pop_growth,0.6639360963484474
+A_sep|inv_gdp|AREA3_L1 only,pop_growth,nat_res_rents,-0.020020728292336504
+A_sep|inv_gdp|AREA3_L1 only,nat_res_rents,AREA3_L1,0.029359312596807477
+A_sep|inv_gdp|AREA3_L1 only,nat_res_rents,ln_gdppc_L1,-0.4155671138685404
+A_sep|inv_gdp|AREA3_L1 only,nat_res_rents,pop_growth,-0.020020728292336847
+A_sep|inv_gdp|AREA3_L1 only,nat_res_rents,nat_res_rents,0.031149165468602413
+A_sep|inv_gdp|AREA4_L1 only,AREA4_L1,AREA4_L1,1.0340899827046417
+A_sep|inv_gdp|AREA4_L1 only,AREA4_L1,ln_gdppc_L1,-2.0849024288624056
+A_sep|inv_gdp|AREA4_L1 only,AREA4_L1,pop_growth,0.3552630259785224
+A_sep|inv_gdp|AREA4_L1 only,AREA4_L1,nat_res_rents,-0.009156348721200828
+A_sep|inv_gdp|AREA4_L1 only,ln_gdppc_L1,AREA4_L1,-2.0849024288615405
+A_sep|inv_gdp|AREA4_L1 only,ln_gdppc_L1,ln_gdppc_L1,78.75016977103672
+A_sep|inv_gdp|AREA4_L1 only,ln_gdppc_L1,pop_growth,2.161754487639362
+A_sep|inv_gdp|AREA4_L1 only,ln_gdppc_L1,nat_res_rents,-0.2811584261826927
+A_sep|inv_gdp|AREA4_L1 only,pop_growth,AREA4_L1,0.3552630259785423
+A_sep|inv_gdp|AREA4_L1 only,pop_growth,ln_gdppc_L1,2.1617544876393286
+A_sep|inv_gdp|AREA4_L1 only,pop_growth,pop_growth,1.1593307698863078
+A_sep|inv_gdp|AREA4_L1 only,pop_growth,nat_res_rents,-0.051945617227732395
+A_sep|inv_gdp|AREA4_L1 only,nat_res_rents,AREA4_L1,-0.009156348721203123
+A_sep|inv_gdp|AREA4_L1 only,nat_res_rents,ln_gdppc_L1,-0.2811584261827212
+A_sep|inv_gdp|AREA4_L1 only,nat_res_rents,pop_growth,-0.05194561722773298
+A_sep|inv_gdp|AREA4_L1 only,nat_res_rents,nat_res_rents,0.029255442985037444
+A_sep|inv_gdp|AREA5_L1 only,AREA5_L1,AREA5_L1,2.8349026985370203
+A_sep|inv_gdp|AREA5_L1 only,AREA5_L1,ln_gdppc_L1,-5.122683946592433
+A_sep|inv_gdp|AREA5_L1 only,AREA5_L1,pop_growth,0.3090313938305056
+A_sep|inv_gdp|AREA5_L1 only,AREA5_L1,nat_res_rents,-0.04607632920689038
+A_sep|inv_gdp|AREA5_L1 only,ln_gdppc_L1,AREA5_L1,-5.122683946593911
+A_sep|inv_gdp|AREA5_L1 only,ln_gdppc_L1,ln_gdppc_L1,89.69731828708215
+A_sep|inv_gdp|AREA5_L1 only,ln_gdppc_L1,pop_growth,-0.295669786050154
+A_sep|inv_gdp|AREA5_L1 only,ln_gdppc_L1,nat_res_rents,-0.38347937335070104
+A_sep|inv_gdp|AREA5_L1 only,pop_growth,AREA5_L1,0.30903139383050776
+A_sep|inv_gdp|AREA5_L1 only,pop_growth,ln_gdppc_L1,-0.29566978605012617
+A_sep|inv_gdp|AREA5_L1 only,pop_growth,pop_growth,0.6985348409923824
+A_sep|inv_gdp|AREA5_L1 only,pop_growth,nat_res_rents,-0.018509318930548125
+A_sep|inv_gdp|AREA5_L1 only,nat_res_rents,AREA5_L1,-0.04607632920688215
+A_sep|inv_gdp|AREA5_L1 only,nat_res_rents,ln_gdppc_L1,-0.38347937335076465
+A_sep|inv_gdp|AREA5_L1 only,nat_res_rents,pop_growth,-0.01850931893054821
+A_sep|inv_gdp|AREA5_L1 only,nat_res_rents,nat_res_rents,0.030889084996404994
+A_ToT|inv_gdp|joint,AREA1_L1,AREA1_L1,0.5020805172873698
+A_ToT|inv_gdp|joint,AREA1_L1,AREA2_L1,0.39690754811504375
+A_ToT|inv_gdp|joint,AREA1_L1,AREA3_L1,0.11230225599559084
+A_ToT|inv_gdp|joint,AREA1_L1,AREA4_L1,-0.07688709070229709
+A_ToT|inv_gdp|joint,AREA1_L1,AREA5_L1,-0.0963830855322134
+A_ToT|inv_gdp|joint,AREA1_L1,ln_gdppc_L1,0.46293538687292873
+A_ToT|inv_gdp|joint,AREA1_L1,pop_growth,0.07438170620760608
+A_ToT|inv_gdp|joint,AREA1_L1,nat_res_rents,0.035522956977071425
+A_ToT|inv_gdp|joint,AREA1_L1,tot_change,0.0009234873150821165
+A_ToT|inv_gdp|joint,AREA2_L1,AREA1_L1,0.3969075481161597
+A_ToT|inv_gdp|joint,AREA2_L1,AREA2_L1,4.001484622424857
+A_ToT|inv_gdp|joint,AREA2_L1,AREA3_L1,0.5211332087810251
+A_ToT|inv_gdp|joint,AREA2_L1,AREA4_L1,0.19926847452683222
+A_ToT|inv_gdp|joint,AREA2_L1,AREA5_L1,-0.08296534972554119
+A_ToT|inv_gdp|joint,AREA2_L1,ln_gdppc_L1,-12.206439864222453
+A_ToT|inv_gdp|joint,AREA2_L1,pop_growth,-0.1771200757591982
+A_ToT|inv_gdp|joint,AREA2_L1,nat_res_rents,0.11371576784955997
+A_ToT|inv_gdp|joint,AREA2_L1,tot_change,-0.0005976678254251314
+A_ToT|inv_gdp|joint,AREA3_L1,AREA1_L1,0.11230225599568339
+A_ToT|inv_gdp|joint,AREA3_L1,AREA2_L1,0.5211332087809112
+A_ToT|inv_gdp|joint,AREA3_L1,AREA3_L1,0.35368485813095757
+A_ToT|inv_gdp|joint,AREA3_L1,AREA4_L1,-0.0740829469677324
+A_ToT|inv_gdp|joint,AREA3_L1,AREA5_L1,-0.06782872566530405
+A_ToT|inv_gdp|joint,AREA3_L1,ln_gdppc_L1,-2.8883584087809555
+A_ToT|inv_gdp|joint,AREA3_L1,pop_growth,-0.09518647326926266
+A_ToT|inv_gdp|joint,AREA3_L1,nat_res_rents,0.03812738780512875
+A_ToT|inv_gdp|joint,AREA3_L1,tot_change,0.0010087118373889336
+A_ToT|inv_gdp|joint,AREA4_L1,AREA1_L1,-0.0768870907022773
+A_ToT|inv_gdp|joint,AREA4_L1,AREA2_L1,0.19926847452682303
+A_ToT|inv_gdp|joint,AREA4_L1,AREA3_L1,-0.07408294696773346
+A_ToT|inv_gdp|joint,AREA4_L1,AREA4_L1,0.694444339717126
+A_ToT|inv_gdp|joint,AREA4_L1,AREA5_L1,0.4557550489117073
+A_ToT|inv_gdp|joint,AREA4_L1,ln_gdppc_L1,-4.824188493050477
+A_ToT|inv_gdp|joint,AREA4_L1,pop_growth,0.0560399045645599
+A_ToT|inv_gdp|joint,AREA4_L1,nat_res_rents,0.006414838312214617
+A_ToT|inv_gdp|joint,AREA4_L1,tot_change,0.0009438688044930476
+A_ToT|inv_gdp|joint,AREA5_L1,AREA1_L1,-0.09638308553236599
+A_ToT|inv_gdp|joint,AREA5_L1,AREA2_L1,-0.08296534972582142
+A_ToT|inv_gdp|joint,AREA5_L1,AREA3_L1,-0.06782872566534376
+A_ToT|inv_gdp|joint,AREA5_L1,AREA4_L1,0.4557550489116999
+A_ToT|inv_gdp|joint,AREA5_L1,AREA5_L1,2.197068885182655
+A_ToT|inv_gdp|joint,AREA5_L1,ln_gdppc_L1,-4.701238289717903
+A_ToT|inv_gdp|joint,AREA5_L1,pop_growth,0.27775924054378914
+A_ToT|inv_gdp|joint,AREA5_L1,nat_res_rents,-0.05134542740957471
+A_ToT|inv_gdp|joint,AREA5_L1,tot_change,-0.0037147673382129927
+A_ToT|inv_gdp|joint,ln_gdppc_L1,AREA1_L1,0.4629353868710216
+A_ToT|inv_gdp|joint,ln_gdppc_L1,AREA2_L1,-12.206439864221885
+A_ToT|inv_gdp|joint,ln_gdppc_L1,AREA3_L1,-2.8883584087809844
+A_ToT|inv_gdp|joint,ln_gdppc_L1,AREA4_L1,-4.824188493050453
+A_ToT|inv_gdp|joint,ln_gdppc_L1,AREA5_L1,-4.701238289718214
+A_ToT|inv_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,128.4614496157948
+A_ToT|inv_gdp|joint,ln_gdppc_L1,pop_growth,1.5654608568573258
+A_ToT|inv_gdp|joint,ln_gdppc_L1,nat_res_rents,-0.7772552897174718
+A_ToT|inv_gdp|joint,ln_gdppc_L1,tot_change,-0.002347184094068765
+A_ToT|inv_gdp|joint,pop_growth,AREA1_L1,0.07438170620757645
+A_ToT|inv_gdp|joint,pop_growth,AREA2_L1,-0.17712007575916977
+A_ToT|inv_gdp|joint,pop_growth,AREA3_L1,-0.09518647326925933
+A_ToT|inv_gdp|joint,pop_growth,AREA4_L1,0.05603990456455313
+A_ToT|inv_gdp|joint,pop_growth,AREA5_L1,0.2777592405437686
+A_ToT|inv_gdp|joint,pop_growth,ln_gdppc_L1,1.5654608568573394
+A_ToT|inv_gdp|joint,pop_growth,pop_growth,1.1253198898744305
+A_ToT|inv_gdp|joint,pop_growth,nat_res_rents,-0.039390281373143536
+A_ToT|inv_gdp|joint,pop_growth,tot_change,-0.0008697715715404248
+A_ToT|inv_gdp|joint,nat_res_rents,AREA1_L1,0.03552295697708996
+A_ToT|inv_gdp|joint,nat_res_rents,AREA2_L1,0.11371576784954683
+A_ToT|inv_gdp|joint,nat_res_rents,AREA3_L1,0.038127387805128816
+A_ToT|inv_gdp|joint,nat_res_rents,AREA4_L1,0.006414838312215511
+A_ToT|inv_gdp|joint,nat_res_rents,AREA5_L1,-0.051345427409568316
+A_ToT|inv_gdp|joint,nat_res_rents,ln_gdppc_L1,-0.7772552897174707
+A_ToT|inv_gdp|joint,nat_res_rents,pop_growth,-0.03939028137314383
+A_ToT|inv_gdp|joint,nat_res_rents,nat_res_rents,0.02609040222392025
+A_ToT|inv_gdp|joint,nat_res_rents,tot_change,0.00030894113122524944
+A_ToT|inv_gdp|joint,tot_change,AREA1_L1,0.000923487315081852
+A_ToT|inv_gdp|joint,tot_change,AREA2_L1,-0.0005976678254249343
+A_ToT|inv_gdp|joint,tot_change,AREA3_L1,0.001008711837389112
+A_ToT|inv_gdp|joint,tot_change,AREA4_L1,0.0009438688044931254
+A_ToT|inv_gdp|joint,tot_change,AREA5_L1,-0.0037147673382125004
+A_ToT|inv_gdp|joint,tot_change,ln_gdppc_L1,-0.0023471840940715127
+A_ToT|inv_gdp|joint,tot_change,pop_growth,-0.0008697715715405065
+A_ToT|inv_gdp|joint,tot_change,nat_res_rents,0.00030894113122522597
+A_ToT|inv_gdp|joint,tot_change,tot_change,0.00018242988549478954
+A_noRents|inv_gdp|joint,AREA1_L1,AREA1_L1,0.5562177961280904
+A_noRents|inv_gdp|joint,AREA1_L1,AREA2_L1,0.38432103071537727
+A_noRents|inv_gdp|joint,AREA1_L1,AREA3_L1,0.03344497443468827
+A_noRents|inv_gdp|joint,AREA1_L1,AREA4_L1,0.103022369871547
+A_noRents|inv_gdp|joint,AREA1_L1,AREA5_L1,-0.000811768263728145
+A_noRents|inv_gdp|joint,AREA1_L1,ln_gdppc_L1,-0.7499353553876812
+A_noRents|inv_gdp|joint,AREA1_L1,pop_growth,0.08050306465653881
+A_noRents|inv_gdp|joint,AREA2_L1,AREA1_L1,0.3843210307153783
+A_noRents|inv_gdp|joint,AREA2_L1,AREA2_L1,2.7268565808708187
+A_noRents|inv_gdp|joint,AREA2_L1,AREA3_L1,0.42685999737957436
+A_noRents|inv_gdp|joint,AREA2_L1,AREA4_L1,0.6169048875442785
+A_noRents|inv_gdp|joint,AREA2_L1,AREA5_L1,0.933251806706866
+A_noRents|inv_gdp|joint,AREA2_L1,ln_gdppc_L1,-7.904000013381506
+A_noRents|inv_gdp|joint,AREA2_L1,pop_growth,0.4636873780637043
+A_noRents|inv_gdp|joint,AREA3_L1,AREA1_L1,0.03344497443468852
+A_noRents|inv_gdp|joint,AREA3_L1,AREA2_L1,0.42685999737957464
+A_noRents|inv_gdp|joint,AREA3_L1,AREA3_L1,0.27003111376201616
+A_noRents|inv_gdp|joint,AREA3_L1,AREA4_L1,0.028693934458437115
+A_noRents|inv_gdp|joint,AREA3_L1,AREA5_L1,0.15274366585886956
+A_noRents|inv_gdp|joint,AREA3_L1,ln_gdppc_L1,-0.6381591432277447
+A_noRents|inv_gdp|joint,AREA3_L1,pop_growth,0.19400581603091652
+A_noRents|inv_gdp|joint,AREA4_L1,AREA1_L1,0.10302236987154736
+A_noRents|inv_gdp|joint,AREA4_L1,AREA2_L1,0.6169048875442802
+A_noRents|inv_gdp|joint,AREA4_L1,AREA3_L1,0.028693934458437313
+A_noRents|inv_gdp|joint,AREA4_L1,AREA4_L1,0.7012103313351714
+A_noRents|inv_gdp|joint,AREA4_L1,AREA5_L1,0.41362194789803464
+A_noRents|inv_gdp|joint,AREA4_L1,ln_gdppc_L1,-1.9458439905735725
+A_noRents|inv_gdp|joint,AREA4_L1,pop_growth,0.2932002510301526
+A_noRents|inv_gdp|joint,AREA5_L1,AREA1_L1,-0.0008117682637285156
+A_noRents|inv_gdp|joint,AREA5_L1,AREA2_L1,0.933251806706865
+A_noRents|inv_gdp|joint,AREA5_L1,AREA3_L1,0.15274366585886917
+A_noRents|inv_gdp|joint,AREA5_L1,AREA4_L1,0.41362194789803297
+A_noRents|inv_gdp|joint,AREA5_L1,AREA5_L1,2.321977443113548
+A_noRents|inv_gdp|joint,AREA5_L1,ln_gdppc_L1,-4.338904989712535
+A_noRents|inv_gdp|joint,AREA5_L1,pop_growth,0.5782615441548123
+A_noRents|inv_gdp|joint,ln_gdppc_L1,AREA1_L1,-0.7499353553876834
+A_noRents|inv_gdp|joint,ln_gdppc_L1,AREA2_L1,-7.90400001338149
+A_noRents|inv_gdp|joint,ln_gdppc_L1,AREA3_L1,-0.6381591432277411
+A_noRents|inv_gdp|joint,ln_gdppc_L1,AREA4_L1,-1.9458439905735545
+A_noRents|inv_gdp|joint,ln_gdppc_L1,AREA5_L1,-4.338904989712556
+A_noRents|inv_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,73.16005860910016
+A_noRents|inv_gdp|joint,ln_gdppc_L1,pop_growth,0.2671543398404964
+A_noRents|inv_gdp|joint,pop_growth,AREA1_L1,0.08050306465653875
+A_noRents|inv_gdp|joint,pop_growth,AREA2_L1,0.46368737806370136
+A_noRents|inv_gdp|joint,pop_growth,AREA3_L1,0.19400581603091602
+A_noRents|inv_gdp|joint,pop_growth,AREA4_L1,0.29320025103015224
+A_noRents|inv_gdp|joint,pop_growth,AREA5_L1,0.5782615441548127
+A_noRents|inv_gdp|joint,pop_growth,ln_gdppc_L1,0.2671543398405141
+A_noRents|inv_gdp|joint,pop_growth,pop_growth,0.7152531232468952
+D|inv_gdp|joint,AREA1_idx_L1,AREA1_idx_L1,0.8369358564474454
+D|inv_gdp|joint,AREA1_idx_L1,AREA2_idx_L1,0.898009177360633
+D|inv_gdp|joint,AREA1_idx_L1,AREA3_idx_L1,0.05287405160348241
+D|inv_gdp|joint,AREA1_idx_L1,AREA4_idx_L1,0.42888801375132857
+D|inv_gdp|joint,AREA1_idx_L1,AREA5_idx_L1,0.09854810608849218
+D|inv_gdp|joint,AREA1_idx_L1,ln_gdppc_L1,-2.7852639285250658
+D|inv_gdp|joint,AREA1_idx_L1,pop_growth,0.20935231279581115
+D|inv_gdp|joint,AREA1_idx_L1,nat_res_rents,0.03464485211224171
+D|inv_gdp|joint,AREA2_idx_L1,AREA1_idx_L1,0.8980091773606809
+D|inv_gdp|joint,AREA2_idx_L1,AREA2_idx_L1,5.735868233639111
+D|inv_gdp|joint,AREA2_idx_L1,AREA3_idx_L1,0.6086503276671594
+D|inv_gdp|joint,AREA2_idx_L1,AREA4_idx_L1,1.149234872587419
+D|inv_gdp|joint,AREA2_idx_L1,AREA5_idx_L1,0.4903376078066701
+D|inv_gdp|joint,AREA2_idx_L1,ln_gdppc_L1,-8.96837616361947
+D|inv_gdp|joint,AREA2_idx_L1,pop_growth,0.663085076928014
+D|inv_gdp|joint,AREA2_idx_L1,nat_res_rents,0.11749054577362193
+D|inv_gdp|joint,AREA3_idx_L1,AREA1_idx_L1,0.05287405160348519
+D|inv_gdp|joint,AREA3_idx_L1,AREA2_idx_L1,0.6086503276671569
+D|inv_gdp|joint,AREA3_idx_L1,AREA3_idx_L1,0.49210509610478725
+D|inv_gdp|joint,AREA3_idx_L1,AREA4_idx_L1,0.056534385979934466
+D|inv_gdp|joint,AREA3_idx_L1,AREA5_idx_L1,-0.14843250348741116
+D|inv_gdp|joint,AREA3_idx_L1,ln_gdppc_L1,-0.9827818341365105
+D|inv_gdp|joint,AREA3_idx_L1,pop_growth,0.023690184240878553
+D|inv_gdp|joint,AREA3_idx_L1,nat_res_rents,0.04027217488932649
+D|inv_gdp|joint,AREA4_idx_L1,AREA1_idx_L1,0.42888801375133057
+D|inv_gdp|joint,AREA4_idx_L1,AREA2_idx_L1,1.1492348725874069
+D|inv_gdp|joint,AREA4_idx_L1,AREA3_idx_L1,0.056534385979934196
+D|inv_gdp|joint,AREA4_idx_L1,AREA4_idx_L1,0.9109922312981102
+D|inv_gdp|joint,AREA4_idx_L1,AREA5_idx_L1,0.16302069820658704
+D|inv_gdp|joint,AREA4_idx_L1,ln_gdppc_L1,-2.9309153347776165
+D|inv_gdp|joint,AREA4_idx_L1,pop_growth,0.3133461785940455
+D|inv_gdp|joint,AREA4_idx_L1,nat_res_rents,0.031154580594311636
+D|inv_gdp|joint,AREA5_idx_L1,AREA1_idx_L1,0.09854810608848895
+D|inv_gdp|joint,AREA5_idx_L1,AREA2_idx_L1,0.4903376078066617
+D|inv_gdp|joint,AREA5_idx_L1,AREA3_idx_L1,-0.14843250348741235
+D|inv_gdp|joint,AREA5_idx_L1,AREA4_idx_L1,0.16302069820658457
+D|inv_gdp|joint,AREA5_idx_L1,AREA5_idx_L1,2.2182479864913383
+D|inv_gdp|joint,AREA5_idx_L1,ln_gdppc_L1,-4.592006168334409
+D|inv_gdp|joint,AREA5_idx_L1,pop_growth,0.5928362224848878
+D|inv_gdp|joint,AREA5_idx_L1,nat_res_rents,-0.1119160668256921
+D|inv_gdp|joint,ln_gdppc_L1,AREA1_idx_L1,-2.7852639285250937
+D|inv_gdp|joint,ln_gdppc_L1,AREA2_idx_L1,-8.968376163619327
+D|inv_gdp|joint,ln_gdppc_L1,AREA3_idx_L1,-0.9827818341365113
+D|inv_gdp|joint,ln_gdppc_L1,AREA4_idx_L1,-2.9309153347776298
+D|inv_gdp|joint,ln_gdppc_L1,AREA5_idx_L1,-4.5920061683344695
+D|inv_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,90.26571739319061
+D|inv_gdp|joint,ln_gdppc_L1,pop_growth,0.26095860449107283
+D|inv_gdp|joint,ln_gdppc_L1,nat_res_rents,-0.3047765015050961
+D|inv_gdp|joint,pop_growth,AREA1_idx_L1,0.20935231279581604
+D|inv_gdp|joint,pop_growth,AREA2_idx_L1,0.6630850769280101
+D|inv_gdp|joint,pop_growth,AREA3_idx_L1,0.023690184240878216
+D|inv_gdp|joint,pop_growth,AREA4_idx_L1,0.31334617859404673
+D|inv_gdp|joint,pop_growth,AREA5_idx_L1,0.5928362224848877
+D|inv_gdp|joint,pop_growth,ln_gdppc_L1,0.26095860449108293
+D|inv_gdp|joint,pop_growth,pop_growth,1.1771031518563744
+D|inv_gdp|joint,pop_growth,nat_res_rents,-0.042945183899712754
+D|inv_gdp|joint,nat_res_rents,AREA1_idx_L1,0.03464485211224249
+D|inv_gdp|joint,nat_res_rents,AREA2_idx_L1,0.11749054577362304
+D|inv_gdp|joint,nat_res_rents,AREA3_idx_L1,0.040272174889326995
+D|inv_gdp|joint,nat_res_rents,AREA4_idx_L1,0.03115458059431205
+D|inv_gdp|joint,nat_res_rents,AREA5_idx_L1,-0.11191606682569201
+D|inv_gdp|joint,nat_res_rents,ln_gdppc_L1,-0.3047765015050994
+D|inv_gdp|joint,nat_res_rents,pop_growth,-0.042945183899712525
+D|inv_gdp|joint,nat_res_rents,nat_res_rents,0.0331156008635402
+B|inv_gdp|joint,AREA1_Lp,AREA1_Lp,1.1483139331599694
+B|inv_gdp|joint,AREA1_Lp,AREA2_Lp,0.12722344363210822
+B|inv_gdp|joint,AREA1_Lp,AREA3_Lp,-0.026319088607302303
+B|inv_gdp|joint,AREA1_Lp,AREA4_Lp,0.4113270505678572
+B|inv_gdp|joint,AREA1_Lp,AREA5_Lp,0.05182849861878951
+B|inv_gdp|joint,AREA1_Lp,ln_gdppc_init,-4.474201164664568
+B|inv_gdp|joint,AREA1_Lp,pop_growth,-0.01454670807264683
+B|inv_gdp|joint,AREA1_Lp,nat_res_rents,0.005343973232175051
+B|inv_gdp|joint,AREA2_Lp,AREA1_Lp,0.12722344363206306
+B|inv_gdp|joint,AREA2_Lp,AREA2_Lp,2.2219523584047756
+B|inv_gdp|joint,AREA2_Lp,AREA3_Lp,0.3458618829292798
+B|inv_gdp|joint,AREA2_Lp,AREA4_Lp,0.06891223117116396
+B|inv_gdp|joint,AREA2_Lp,AREA5_Lp,-0.4890099788775767
+B|inv_gdp|joint,AREA2_Lp,ln_gdppc_init,-3.8938037440056688
+B|inv_gdp|joint,AREA2_Lp,pop_growth,-0.46113836724065826
+B|inv_gdp|joint,AREA2_Lp,nat_res_rents,0.06974021643690054
+B|inv_gdp|joint,AREA3_Lp,AREA1_Lp,-0.02631908860730528
+B|inv_gdp|joint,AREA3_Lp,AREA2_Lp,0.34586188292927966
+B|inv_gdp|joint,AREA3_Lp,AREA3_Lp,0.8087214328930034
+B|inv_gdp|joint,AREA3_Lp,AREA4_Lp,-0.8628289254835525
+B|inv_gdp|joint,AREA3_Lp,AREA5_Lp,0.13541457935635234
+B|inv_gdp|joint,AREA3_Lp,ln_gdppc_init,1.5522666203817899
+B|inv_gdp|joint,AREA3_Lp,pop_growth,-0.08540223666768366
+B|inv_gdp|joint,AREA3_Lp,nat_res_rents,0.004121340077564591
+B|inv_gdp|joint,AREA4_Lp,AREA1_Lp,0.4113270505678583
+B|inv_gdp|joint,AREA4_Lp,AREA2_Lp,0.06891223117117465
+B|inv_gdp|joint,AREA4_Lp,AREA3_Lp,-0.8628289254835528
+B|inv_gdp|joint,AREA4_Lp,AREA4_Lp,1.9736146333216529
+B|inv_gdp|joint,AREA4_Lp,AREA5_Lp,-0.3899687352756519
+B|inv_gdp|joint,AREA4_Lp,ln_gdppc_init,-5.009781423245145
+B|inv_gdp|joint,AREA4_Lp,pop_growth,-0.11243187770619574
+B|inv_gdp|joint,AREA4_Lp,nat_res_rents,0.0084732678069872
+B|inv_gdp|joint,AREA5_Lp,AREA1_Lp,0.05182849861879847
+B|inv_gdp|joint,AREA5_Lp,AREA2_Lp,-0.48900997887757325
+B|inv_gdp|joint,AREA5_Lp,AREA3_Lp,0.13541457935635126
+B|inv_gdp|joint,AREA5_Lp,AREA4_Lp,-0.38996873527564996
+B|inv_gdp|joint,AREA5_Lp,AREA5_Lp,1.5009320669967243
+B|inv_gdp|joint,AREA5_Lp,ln_gdppc_init,0.22324372078679738
+B|inv_gdp|joint,AREA5_Lp,pop_growth,-0.1670945066629219
+B|inv_gdp|joint,AREA5_Lp,nat_res_rents,0.004079003205171236
+B|inv_gdp|joint,ln_gdppc_init,AREA1_Lp,-4.474201164664532
+B|inv_gdp|joint,ln_gdppc_init,AREA2_Lp,-3.8938037440058206
+B|inv_gdp|joint,ln_gdppc_init,AREA3_Lp,1.5522666203817927
+B|inv_gdp|joint,ln_gdppc_init,AREA4_Lp,-5.009781423245139
+B|inv_gdp|joint,ln_gdppc_init,AREA5_Lp,0.22324372078684765
+B|inv_gdp|joint,ln_gdppc_init,ln_gdppc_init,56.1338839436364
+B|inv_gdp|joint,ln_gdppc_init,pop_growth,1.673035842093372
+B|inv_gdp|joint,ln_gdppc_init,nat_res_rents,-0.2779292919555483
+B|inv_gdp|joint,pop_growth,AREA1_Lp,-0.014546708072644856
+B|inv_gdp|joint,pop_growth,AREA2_Lp,-0.46113836724065876
+B|inv_gdp|joint,pop_growth,AREA3_Lp,-0.0854022366676852
+B|inv_gdp|joint,pop_growth,AREA4_Lp,-0.11243187770619494
+B|inv_gdp|joint,pop_growth,AREA5_Lp,-0.16709450666292225
+B|inv_gdp|joint,pop_growth,ln_gdppc_init,1.6730358420933582
+B|inv_gdp|joint,pop_growth,pop_growth,1.4177561913476509
+B|inv_gdp|joint,pop_growth,nat_res_rents,-0.0149791030071462
+B|inv_gdp|joint,nat_res_rents,AREA1_Lp,0.005343973232174766
+B|inv_gdp|joint,nat_res_rents,AREA2_Lp,0.06974021643690223
+B|inv_gdp|joint,nat_res_rents,AREA3_Lp,0.0041213400775646225
+B|inv_gdp|joint,nat_res_rents,AREA4_Lp,0.008473267806987348
+B|inv_gdp|joint,nat_res_rents,AREA5_Lp,0.0040790032051708286
+B|inv_gdp|joint,nat_res_rents,ln_gdppc_init,-0.27792929195555044
+B|inv_gdp|joint,nat_res_rents,pop_growth,-0.014979103007146452
+B|inv_gdp|joint,nat_res_rents,nat_res_rents,0.01203541239327194
+A|fdi_gdp|joint,AREA1_L1,AREA1_L1,0.11772043837311309
+A|fdi_gdp|joint,AREA1_L1,AREA2_L1,0.13576020541675018
+A|fdi_gdp|joint,AREA1_L1,AREA3_L1,-0.034566215649040506
+A|fdi_gdp|joint,AREA1_L1,AREA4_L1,0.05869901321481971
+A|fdi_gdp|joint,AREA1_L1,AREA5_L1,0.1412050948307745
+A|fdi_gdp|joint,AREA1_L1,ln_gdppc_L1,-0.5597454655236331
+A|fdi_gdp|joint,AREA1_L1,pop_growth,0.1043545891734065
+A|fdi_gdp|joint,AREA1_L1,nat_res_rents,-0.0068599327365567045
+A|fdi_gdp|joint,AREA2_L1,AREA1_L1,0.13576020541675832
+A|fdi_gdp|joint,AREA2_L1,AREA2_L1,0.6465639306641936
+A|fdi_gdp|joint,AREA2_L1,AREA3_L1,-0.08000429506288624
+A|fdi_gdp|joint,AREA2_L1,AREA4_L1,0.20961105248079107
+A|fdi_gdp|joint,AREA2_L1,AREA5_L1,0.4528616750167895
+A|fdi_gdp|joint,AREA2_L1,ln_gdppc_L1,-2.1815752371854877
+A|fdi_gdp|joint,AREA2_L1,pop_growth,0.21782151299435087
+A|fdi_gdp|joint,AREA2_L1,nat_res_rents,-0.02809121194007158
+A|fdi_gdp|joint,AREA3_L1,AREA1_L1,-0.034566215649039944
+A|fdi_gdp|joint,AREA3_L1,AREA2_L1,-0.08000429506288184
+A|fdi_gdp|joint,AREA3_L1,AREA3_L1,0.11322752982891456
+A|fdi_gdp|joint,AREA3_L1,AREA4_L1,-0.016454589019558537
+A|fdi_gdp|joint,AREA3_L1,AREA5_L1,-0.07661752598947356
+A|fdi_gdp|joint,AREA3_L1,ln_gdppc_L1,-0.3303327931568384
+A|fdi_gdp|joint,AREA3_L1,pop_growth,-0.14110799126964946
+A|fdi_gdp|joint,AREA3_L1,nat_res_rents,-0.005524155576939777
+A|fdi_gdp|joint,AREA4_L1,AREA1_L1,0.058699013214820475
+A|fdi_gdp|joint,AREA4_L1,AREA2_L1,0.2096110524807904
+A|fdi_gdp|joint,AREA4_L1,AREA3_L1,-0.016454589019561806
+A|fdi_gdp|joint,AREA4_L1,AREA4_L1,0.2399299933364866
+A|fdi_gdp|joint,AREA4_L1,AREA5_L1,0.31826265074265103
+A|fdi_gdp|joint,AREA4_L1,ln_gdppc_L1,-1.5818640172984404
+A|fdi_gdp|joint,AREA4_L1,pop_growth,0.15034007758246787
+A|fdi_gdp|joint,AREA4_L1,nat_res_rents,-0.029673672012622287
+A|fdi_gdp|joint,AREA5_L1,AREA1_L1,0.14120509483077523
+A|fdi_gdp|joint,AREA5_L1,AREA2_L1,0.4528616750167844
+A|fdi_gdp|joint,AREA5_L1,AREA3_L1,-0.07661752598947937
+A|fdi_gdp|joint,AREA5_L1,AREA4_L1,0.3182626507426496
+A|fdi_gdp|joint,AREA5_L1,AREA5_L1,0.8451254031033593
+A|fdi_gdp|joint,AREA5_L1,ln_gdppc_L1,-2.7579502757079966
+A|fdi_gdp|joint,AREA5_L1,pop_growth,0.3483414523363987
+A|fdi_gdp|joint,AREA5_L1,nat_res_rents,-0.05666740920582375
+A|fdi_gdp|joint,ln_gdppc_L1,AREA1_L1,-0.5597454655236367
+A|fdi_gdp|joint,ln_gdppc_L1,AREA2_L1,-2.1815752371854575
+A|fdi_gdp|joint,ln_gdppc_L1,AREA3_L1,-0.33033279315680353
+A|fdi_gdp|joint,ln_gdppc_L1,AREA4_L1,-1.5818640172984266
+A|fdi_gdp|joint,ln_gdppc_L1,AREA5_L1,-2.757950275707984
+A|fdi_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,22.42717046642314
+A|fdi_gdp|joint,ln_gdppc_L1,pop_growth,-0.6736185496710727
+A|fdi_gdp|joint,ln_gdppc_L1,nat_res_rents,0.30515865896588745
+A|fdi_gdp|joint,pop_growth,AREA1_L1,0.10435458917340762
+A|fdi_gdp|joint,pop_growth,AREA2_L1,0.21782151299434852
+A|fdi_gdp|joint,pop_growth,AREA3_L1,-0.14110799126965126
+A|fdi_gdp|joint,pop_growth,AREA4_L1,0.15034007758246667
+A|fdi_gdp|joint,pop_growth,AREA5_L1,0.34834145233639874
+A|fdi_gdp|joint,pop_growth,ln_gdppc_L1,-0.673618549671076
+A|fdi_gdp|joint,pop_growth,pop_growth,0.4019933026276468
+A|fdi_gdp|joint,pop_growth,nat_res_rents,-0.014734966262600624
+A|fdi_gdp|joint,nat_res_rents,AREA1_L1,-0.006859932736556623
+A|fdi_gdp|joint,nat_res_rents,AREA2_L1,-0.028091211940071213
+A|fdi_gdp|joint,nat_res_rents,AREA3_L1,-0.005524155576938829
+A|fdi_gdp|joint,nat_res_rents,AREA4_L1,-0.029673672012622002
+A|fdi_gdp|joint,nat_res_rents,AREA5_L1,-0.05666740920582339
+A|fdi_gdp|joint,nat_res_rents,ln_gdppc_L1,0.30515865896588656
+A|fdi_gdp|joint,nat_res_rents,pop_growth,-0.014734966262600803
+A|fdi_gdp|joint,nat_res_rents,nat_res_rents,0.006510086698600255
+A_sep|fdi_gdp|AREA1_L1 only,AREA1_L1,AREA1_L1,0.21500681352774595
+A_sep|fdi_gdp|AREA1_L1 only,AREA1_L1,ln_gdppc_L1,0.34743105699272514
+A_sep|fdi_gdp|AREA1_L1 only,AREA1_L1,pop_growth,0.0693856923487207
+A_sep|fdi_gdp|AREA1_L1 only,AREA1_L1,nat_res_rents,0.018137505274404515
+A_sep|fdi_gdp|AREA1_L1 only,ln_gdppc_L1,AREA1_L1,0.34743105699260174
+A_sep|fdi_gdp|AREA1_L1 only,ln_gdppc_L1,ln_gdppc_L1,13.819524855194247
+A_sep|fdi_gdp|AREA1_L1 only,ln_gdppc_L1,pop_growth,0.4793713235263539
+A_sep|fdi_gdp|AREA1_L1 only,ln_gdppc_L1,nat_res_rents,0.2827566853028293
+A_sep|fdi_gdp|AREA1_L1 only,pop_growth,AREA1_L1,0.06938569234871839
+A_sep|fdi_gdp|AREA1_L1 only,pop_growth,ln_gdppc_L1,0.47937132352638273
+A_sep|fdi_gdp|AREA1_L1 only,pop_growth,pop_growth,0.1911777531889594
+A_sep|fdi_gdp|AREA1_L1 only,pop_growth,nat_res_rents,0.010207133955184314
+A_sep|fdi_gdp|AREA1_L1 only,nat_res_rents,AREA1_L1,0.01813750527440334
+A_sep|fdi_gdp|AREA1_L1 only,nat_res_rents,ln_gdppc_L1,0.2827566853028361
+A_sep|fdi_gdp|AREA1_L1 only,nat_res_rents,pop_growth,0.010207133955184149
+A_sep|fdi_gdp|AREA1_L1 only,nat_res_rents,nat_res_rents,0.009346922559512052
+A_sep|fdi_gdp|AREA2_L1 only,AREA2_L1,AREA2_L1,4.02577061504922
+A_sep|fdi_gdp|AREA2_L1 only,AREA2_L1,ln_gdppc_L1,-1.0372788048749135
+A_sep|fdi_gdp|AREA2_L1 only,AREA2_L1,pop_growth,0.32936381973389167
+A_sep|fdi_gdp|AREA2_L1 only,AREA2_L1,nat_res_rents,0.04953475775463368
+A_sep|fdi_gdp|AREA2_L1 only,ln_gdppc_L1,AREA2_L1,-1.037278804876124
+A_sep|fdi_gdp|AREA2_L1 only,ln_gdppc_L1,ln_gdppc_L1,12.896427601704906
+A_sep|fdi_gdp|AREA2_L1 only,ln_gdppc_L1,pop_growth,0.2701712897328466
+A_sep|fdi_gdp|AREA2_L1 only,ln_gdppc_L1,nat_res_rents,0.23452205049574426
+A_sep|fdi_gdp|AREA2_L1 only,pop_growth,AREA2_L1,0.3293638197338657
+A_sep|fdi_gdp|AREA2_L1 only,pop_growth,ln_gdppc_L1,0.27017128973290067
+A_sep|fdi_gdp|AREA2_L1 only,pop_growth,pop_growth,0.14677813479037535
+A_sep|fdi_gdp|AREA2_L1 only,pop_growth,nat_res_rents,0.006680218996287546
+A_sep|fdi_gdp|AREA2_L1 only,nat_res_rents,AREA2_L1,0.04953475775462532
+A_sep|fdi_gdp|AREA2_L1 only,nat_res_rents,ln_gdppc_L1,0.23452205049576363
+A_sep|fdi_gdp|AREA2_L1 only,nat_res_rents,pop_growth,0.0066802189962886305
+A_sep|fdi_gdp|AREA2_L1 only,nat_res_rents,nat_res_rents,0.008197430094203257
+A_sep|fdi_gdp|AREA3_L1 only,AREA3_L1,AREA3_L1,0.06300917055753806
+A_sep|fdi_gdp|AREA3_L1 only,AREA3_L1,ln_gdppc_L1,-0.5019566778400646
+A_sep|fdi_gdp|AREA3_L1 only,AREA3_L1,pop_growth,-0.032623245517313174
+A_sep|fdi_gdp|AREA3_L1 only,AREA3_L1,nat_res_rents,-0.008079907883390604
+A_sep|fdi_gdp|AREA3_L1 only,ln_gdppc_L1,AREA3_L1,-0.5019566778400825
+A_sep|fdi_gdp|AREA3_L1 only,ln_gdppc_L1,ln_gdppc_L1,14.298487942483431
+A_sep|fdi_gdp|AREA3_L1 only,ln_gdppc_L1,pop_growth,0.40267766570637614
+A_sep|fdi_gdp|AREA3_L1 only,ln_gdppc_L1,nat_res_rents,0.255183184763676
+A_sep|fdi_gdp|AREA3_L1 only,pop_growth,AREA3_L1,-0.0326232455173113
+A_sep|fdi_gdp|AREA3_L1 only,pop_growth,ln_gdppc_L1,0.4026776657063837
+A_sep|fdi_gdp|AREA3_L1 only,pop_growth,pop_growth,0.18953207753888263
+A_sep|fdi_gdp|AREA3_L1 only,pop_growth,nat_res_rents,0.007800369716462541
+A_sep|fdi_gdp|AREA3_L1 only,nat_res_rents,AREA3_L1,-0.008079907883390728
+A_sep|fdi_gdp|AREA3_L1 only,nat_res_rents,ln_gdppc_L1,0.25518318476367124
+A_sep|fdi_gdp|AREA3_L1 only,nat_res_rents,pop_growth,0.0078003697164622104
+A_sep|fdi_gdp|AREA3_L1 only,nat_res_rents,nat_res_rents,0.007771550302120879
+A_sep|fdi_gdp|AREA4_L1 only,AREA4_L1,AREA4_L1,0.2936091461266572
+A_sep|fdi_gdp|AREA4_L1 only,AREA4_L1,ln_gdppc_L1,-1.623487782486323
+A_sep|fdi_gdp|AREA4_L1 only,AREA4_L1,pop_growth,0.11107183112378997
+A_sep|fdi_gdp|AREA4_L1 only,AREA4_L1,nat_res_rents,-0.03368265290130327
+A_sep|fdi_gdp|AREA4_L1 only,ln_gdppc_L1,AREA4_L1,-1.6234877824862153
+A_sep|fdi_gdp|AREA4_L1 only,ln_gdppc_L1,ln_gdppc_L1,17.611323209128862
+A_sep|fdi_gdp|AREA4_L1 only,ln_gdppc_L1,pop_growth,-0.28444749369259786
+A_sep|fdi_gdp|AREA4_L1 only,ln_gdppc_L1,nat_res_rents,0.2805002878867317
+A_sep|fdi_gdp|AREA4_L1 only,pop_growth,AREA4_L1,0.11107183112378943
+A_sep|fdi_gdp|AREA4_L1 only,pop_growth,ln_gdppc_L1,-0.2844474936926184
+A_sep|fdi_gdp|AREA4_L1 only,pop_growth,pop_growth,0.33790559915418805
+A_sep|fdi_gdp|AREA4_L1 only,pop_growth,nat_res_rents,-0.008374826821480233
+A_sep|fdi_gdp|AREA4_L1 only,nat_res_rents,AREA4_L1,-0.03368265290130194
+A_sep|fdi_gdp|AREA4_L1 only,nat_res_rents,ln_gdppc_L1,0.2805002878867326
+A_sep|fdi_gdp|AREA4_L1 only,nat_res_rents,pop_growth,-0.008374826821480084
+A_sep|fdi_gdp|AREA4_L1 only,nat_res_rents,nat_res_rents,0.006687696137597323
+A_sep|fdi_gdp|AREA5_L1 only,AREA5_L1,AREA5_L1,0.34967296094851624
+A_sep|fdi_gdp|AREA5_L1 only,AREA5_L1,ln_gdppc_L1,-0.3212400285644753
+A_sep|fdi_gdp|AREA5_L1 only,AREA5_L1,pop_growth,0.0999538960339635
+A_sep|fdi_gdp|AREA5_L1 only,AREA5_L1,nat_res_rents,-0.010868778632407317
+A_sep|fdi_gdp|AREA5_L1 only,ln_gdppc_L1,AREA5_L1,-0.32124002856448475
+A_sep|fdi_gdp|AREA5_L1 only,ln_gdppc_L1,ln_gdppc_L1,13.596961734710003
+A_sep|fdi_gdp|AREA5_L1 only,ln_gdppc_L1,pop_growth,0.3880659682942393
+A_sep|fdi_gdp|AREA5_L1 only,ln_gdppc_L1,nat_res_rents,0.26576836423809047
+A_sep|fdi_gdp|AREA5_L1 only,pop_growth,AREA5_L1,0.09995389603396267
+A_sep|fdi_gdp|AREA5_L1 only,pop_growth,ln_gdppc_L1,0.38806596829424544
+A_sep|fdi_gdp|AREA5_L1 only,pop_growth,pop_growth,0.19000472817609323
+A_sep|fdi_gdp|AREA5_L1 only,pop_growth,nat_res_rents,0.009095606900177959
+A_sep|fdi_gdp|AREA5_L1 only,nat_res_rents,AREA5_L1,-0.010868778632407306
+A_sep|fdi_gdp|AREA5_L1 only,nat_res_rents,ln_gdppc_L1,0.26576836423808003
+A_sep|fdi_gdp|AREA5_L1 only,nat_res_rents,pop_growth,0.009095606900177508
+A_sep|fdi_gdp|AREA5_L1 only,nat_res_rents,nat_res_rents,0.008664291480597129
+A_ToT|fdi_gdp|joint,AREA1_L1,AREA1_L1,0.09857795932432337
+A_ToT|fdi_gdp|joint,AREA1_L1,AREA2_L1,0.02681866980543627
+A_ToT|fdi_gdp|joint,AREA1_L1,AREA3_L1,-0.0202328378527512
+A_ToT|fdi_gdp|joint,AREA1_L1,AREA4_L1,-0.03358549297649158
+A_ToT|fdi_gdp|joint,AREA1_L1,AREA5_L1,0.048203413346175075
+A_ToT|fdi_gdp|joint,AREA1_L1,ln_gdppc_L1,-0.053160675484276984
+A_ToT|fdi_gdp|joint,AREA1_L1,pop_growth,0.06793036689060514
+A_ToT|fdi_gdp|joint,AREA1_L1,nat_res_rents,0.0012399489718574776
+A_ToT|fdi_gdp|joint,AREA1_L1,tot_change,0.0007222252492466031
+A_ToT|fdi_gdp|joint,AREA2_L1,AREA1_L1,0.02681866980545308
+A_ToT|fdi_gdp|joint,AREA2_L1,AREA2_L1,0.8974722975860658
+A_ToT|fdi_gdp|joint,AREA2_L1,AREA3_L1,0.1557033208589378
+A_ToT|fdi_gdp|joint,AREA2_L1,AREA4_L1,0.09920526738065195
+A_ToT|fdi_gdp|joint,AREA2_L1,AREA5_L1,-0.2741198933404544
+A_ToT|fdi_gdp|joint,AREA2_L1,ln_gdppc_L1,-1.7075994650360782
+A_ToT|fdi_gdp|joint,AREA2_L1,pop_growth,-0.3323491622174411
+A_ToT|fdi_gdp|joint,AREA2_L1,nat_res_rents,-0.002948847225417997
+A_ToT|fdi_gdp|joint,AREA2_L1,tot_change,-0.0029933201649612914
+A_ToT|fdi_gdp|joint,AREA3_L1,AREA1_L1,-0.020232837852748636
+A_ToT|fdi_gdp|joint,AREA3_L1,AREA2_L1,0.15570332085892225
+A_ToT|fdi_gdp|joint,AREA3_L1,AREA3_L1,0.12373386922403071
+A_ToT|fdi_gdp|joint,AREA3_L1,AREA4_L1,0.001423570632965594
+A_ToT|fdi_gdp|joint,AREA3_L1,AREA5_L1,-0.15014489522188454
+A_ToT|fdi_gdp|joint,AREA3_L1,ln_gdppc_L1,-0.2734885326588656
+A_ToT|fdi_gdp|joint,AREA3_L1,pop_growth,-0.12067144567034296
+A_ToT|fdi_gdp|joint,AREA3_L1,nat_res_rents,-0.0010107662142146599
+A_ToT|fdi_gdp|joint,AREA3_L1,tot_change,-0.00017141595798817271
+A_ToT|fdi_gdp|joint,AREA4_L1,AREA1_L1,-0.0335854929764903
+A_ToT|fdi_gdp|joint,AREA4_L1,AREA2_L1,0.09920526738065222
+A_ToT|fdi_gdp|joint,AREA4_L1,AREA3_L1,0.0014235706329659662
+A_ToT|fdi_gdp|joint,AREA4_L1,AREA4_L1,0.08446068179499959
+A_ToT|fdi_gdp|joint,AREA4_L1,AREA5_L1,-0.05790243909823128
+A_ToT|fdi_gdp|joint,AREA4_L1,ln_gdppc_L1,-0.37706367743252106
+A_ToT|fdi_gdp|joint,AREA4_L1,pop_growth,-0.057982701388032784
+A_ToT|fdi_gdp|joint,AREA4_L1,nat_res_rents,-0.0046231689765332835
+A_ToT|fdi_gdp|joint,AREA4_L1,tot_change,-0.0008512544522369297
+A_ToT|fdi_gdp|joint,AREA5_L1,AREA1_L1,0.04820341334617002
+A_ToT|fdi_gdp|joint,AREA5_L1,AREA2_L1,-0.27411989334045783
+A_ToT|fdi_gdp|joint,AREA5_L1,AREA3_L1,-0.15014489522188929
+A_ToT|fdi_gdp|joint,AREA5_L1,AREA4_L1,-0.057902439098232554
+A_ToT|fdi_gdp|joint,AREA5_L1,AREA5_L1,0.5814000723437377
+A_ToT|fdi_gdp|joint,AREA5_L1,ln_gdppc_L1,1.6220238438126613
+A_ToT|fdi_gdp|joint,AREA5_L1,pop_growth,0.21826462149817424
+A_ToT|fdi_gdp|joint,AREA5_L1,nat_res_rents,0.0005228897642240654
+A_ToT|fdi_gdp|joint,AREA5_L1,tot_change,0.0015323908532424695
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,AREA1_L1,-0.0531606754842888
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,AREA2_L1,-1.7075994650359736
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,AREA3_L1,-0.2734885326588664
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,AREA4_L1,-0.37706367743251756
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,AREA5_L1,1.6220238438126189
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,10.987153814519914
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,pop_growth,1.145177367187096
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,nat_res_rents,-0.004462432642461902
+A_ToT|fdi_gdp|joint,ln_gdppc_L1,tot_change,0.006879600195085202
+A_ToT|fdi_gdp|joint,pop_growth,AREA1_L1,0.06793036689060326
+A_ToT|fdi_gdp|joint,pop_growth,AREA2_L1,-0.33234916221739985
+A_ToT|fdi_gdp|joint,pop_growth,AREA3_L1,-0.12067144567034198
+A_ToT|fdi_gdp|joint,pop_growth,AREA4_L1,-0.05798270138803151
+A_ToT|fdi_gdp|joint,pop_growth,AREA5_L1,0.21826462149816067
+A_ToT|fdi_gdp|joint,pop_growth,ln_gdppc_L1,1.145177367187077
+A_ToT|fdi_gdp|joint,pop_growth,pop_growth,0.45966233139914314
+A_ToT|fdi_gdp|joint,pop_growth,nat_res_rents,0.00601862676515967
+A_ToT|fdi_gdp|joint,pop_growth,tot_change,0.001057515138028158
+A_ToT|fdi_gdp|joint,nat_res_rents,AREA1_L1,0.001239948971857563
+A_ToT|fdi_gdp|joint,nat_res_rents,AREA2_L1,-0.00294884722541543
+A_ToT|fdi_gdp|joint,nat_res_rents,AREA3_L1,-0.0010107662142143428
+A_ToT|fdi_gdp|joint,nat_res_rents,AREA4_L1,-0.004623168976533113
+A_ToT|fdi_gdp|joint,nat_res_rents,AREA5_L1,0.0005228897642233684
+A_ToT|fdi_gdp|joint,nat_res_rents,ln_gdppc_L1,-0.004462432642465332
+A_ToT|fdi_gdp|joint,nat_res_rents,pop_growth,0.006018626765159015
+A_ToT|fdi_gdp|joint,nat_res_rents,nat_res_rents,0.0011798040829764224
+A_ToT|fdi_gdp|joint,nat_res_rents,tot_change,2.6147589067591925e-05
+A_ToT|fdi_gdp|joint,tot_change,AREA1_L1,0.000722225249246583
+A_ToT|fdi_gdp|joint,tot_change,AREA2_L1,-0.00299332016496211
+A_ToT|fdi_gdp|joint,tot_change,AREA3_L1,-0.00017141595798830501
+A_ToT|fdi_gdp|joint,tot_change,AREA4_L1,-0.0008512544522370063
+A_ToT|fdi_gdp|joint,tot_change,AREA5_L1,0.0015323908532426957
+A_ToT|fdi_gdp|joint,tot_change,ln_gdppc_L1,0.006879600195086374
+A_ToT|fdi_gdp|joint,tot_change,pop_growth,0.001057515138028418
+A_ToT|fdi_gdp|joint,tot_change,nat_res_rents,2.614758906759713e-05
+A_ToT|fdi_gdp|joint,tot_change,tot_change,6.126078555905809e-05
+A_noRents|fdi_gdp|joint,AREA1_L1,AREA1_L1,0.11257167722428622
+A_noRents|fdi_gdp|joint,AREA1_L1,AREA2_L1,0.13859229097203576
+A_noRents|fdi_gdp|joint,AREA1_L1,AREA3_L1,-0.007792540633912554
+A_noRents|fdi_gdp|joint,AREA1_L1,AREA4_L1,0.06036107059729105
+A_noRents|fdi_gdp|joint,AREA1_L1,AREA5_L1,0.15576422359125056
+A_noRents|fdi_gdp|joint,AREA1_L1,ln_gdppc_L1,-0.7480167023159104
+A_noRents|fdi_gdp|joint,AREA1_L1,pop_growth,0.06514515985299707
+A_noRents|fdi_gdp|joint,AREA2_L1,AREA1_L1,0.13859229097203585
+A_noRents|fdi_gdp|joint,AREA2_L1,AREA2_L1,0.54855760430446
+A_noRents|fdi_gdp|joint,AREA2_L1,AREA3_L1,-0.030860731762611556
+A_noRents|fdi_gdp|joint,AREA2_L1,AREA4_L1,0.15213979259509403
+A_noRents|fdi_gdp|joint,AREA2_L1,AREA5_L1,0.36125420410638004
+A_noRents|fdi_gdp|joint,AREA2_L1,ln_gdppc_L1,-1.9183727714687053
+A_noRents|fdi_gdp|joint,AREA2_L1,pop_growth,0.15036867501249654
+A_noRents|fdi_gdp|joint,AREA3_L1,AREA1_L1,-0.007792540633912575
+A_noRents|fdi_gdp|joint,AREA3_L1,AREA2_L1,-0.030860731762611254
+A_noRents|fdi_gdp|joint,AREA3_L1,AREA3_L1,0.09744041337394269
+A_noRents|fdi_gdp|joint,AREA3_L1,AREA4_L1,0.015504371956080976
+A_noRents|fdi_gdp|joint,AREA3_L1,AREA5_L1,-0.03198027451758729
+A_noRents|fdi_gdp|joint,AREA3_L1,ln_gdppc_L1,-0.40236432165894825
+A_noRents|fdi_gdp|joint,AREA3_L1,pop_growth,-0.09407375040287151
+A_noRents|fdi_gdp|joint,AREA4_L1,AREA1_L1,0.06036107059729117
+A_noRents|fdi_gdp|joint,AREA4_L1,AREA2_L1,0.15213979259509516
+A_noRents|fdi_gdp|joint,AREA4_L1,AREA3_L1,0.015504371956081089
+A_noRents|fdi_gdp|joint,AREA4_L1,AREA4_L1,0.14734531738629644
+A_noRents|fdi_gdp|joint,AREA4_L1,AREA5_L1,0.2065416816958453
+A_noRents|fdi_gdp|joint,AREA4_L1,ln_gdppc_L1,-1.1047760589990725
+A_noRents|fdi_gdp|joint,AREA4_L1,pop_growth,0.060819112433590235
+A_noRents|fdi_gdp|joint,AREA5_L1,AREA1_L1,0.1557642235912505
+A_noRents|fdi_gdp|joint,AREA5_L1,AREA2_L1,0.36125420410638137
+A_noRents|fdi_gdp|joint,AREA5_L1,AREA3_L1,-0.03198027451758673
+A_noRents|fdi_gdp|joint,AREA5_L1,AREA4_L1,0.20654168169584503
+A_noRents|fdi_gdp|joint,AREA5_L1,AREA5_L1,0.656963801191349
+A_noRents|fdi_gdp|joint,AREA5_L1,ln_gdppc_L1,-1.8802009633496628
+A_noRents|fdi_gdp|joint,AREA5_L1,pop_growth,0.2052504957396577
+A_noRents|fdi_gdp|joint,ln_gdppc_L1,AREA1_L1,-0.7480167023159116
+A_noRents|fdi_gdp|joint,ln_gdppc_L1,AREA2_L1,-1.9183727714687198
+A_noRents|fdi_gdp|joint,ln_gdppc_L1,AREA3_L1,-0.4023643216589495
+A_noRents|fdi_gdp|joint,ln_gdppc_L1,AREA4_L1,-1.104776058999071
+A_noRents|fdi_gdp|joint,ln_gdppc_L1,AREA5_L1,-1.8802009633496648
+A_noRents|fdi_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,17.210525429710533
+A_noRents|fdi_gdp|joint,ln_gdppc_L1,pop_growth,-0.2538950546639058
+A_noRents|fdi_gdp|joint,pop_growth,AREA1_L1,0.0651451598529972
+A_noRents|fdi_gdp|joint,pop_growth,AREA2_L1,0.15036867501249634
+A_noRents|fdi_gdp|joint,pop_growth,AREA3_L1,-0.09407375040287143
+A_noRents|fdi_gdp|joint,pop_growth,AREA4_L1,0.060819112433590665
+A_noRents|fdi_gdp|joint,pop_growth,AREA5_L1,0.20525049573965962
+A_noRents|fdi_gdp|joint,pop_growth,ln_gdppc_L1,-0.25389505466390905
+A_noRents|fdi_gdp|joint,pop_growth,pop_growth,0.24272720835454703
+D|fdi_gdp|joint,AREA1_idx_L1,AREA1_idx_L1,0.3235335155810265
+D|fdi_gdp|joint,AREA1_idx_L1,AREA2_idx_L1,0.3770222150668747
+D|fdi_gdp|joint,AREA1_idx_L1,AREA3_idx_L1,-0.10507284019970159
+D|fdi_gdp|joint,AREA1_idx_L1,AREA4_idx_L1,0.13457404391014383
+D|fdi_gdp|joint,AREA1_idx_L1,AREA5_idx_L1,0.18797617209221062
+D|fdi_gdp|joint,AREA1_idx_L1,ln_gdppc_L1,-1.291356053716624
+D|fdi_gdp|joint,AREA1_idx_L1,pop_growth,0.27451494371522506
+D|fdi_gdp|joint,AREA1_idx_L1,nat_res_rents,-0.015160027757441455
+D|fdi_gdp|joint,AREA2_idx_L1,AREA1_idx_L1,0.37702221506688427
+D|fdi_gdp|joint,AREA2_idx_L1,AREA2_idx_L1,0.83512877990242
+D|fdi_gdp|joint,AREA2_idx_L1,AREA3_idx_L1,-0.10095933378951609
+D|fdi_gdp|joint,AREA2_idx_L1,AREA4_idx_L1,0.25598255572744
+D|fdi_gdp|joint,AREA2_idx_L1,AREA5_idx_L1,0.19592102390956068
+D|fdi_gdp|joint,AREA2_idx_L1,ln_gdppc_L1,-2.627428587413621
+D|fdi_gdp|joint,AREA2_idx_L1,pop_growth,0.26876477798187054
+D|fdi_gdp|joint,AREA2_idx_L1,nat_res_rents,-0.030885436133747335
+D|fdi_gdp|joint,AREA3_idx_L1,AREA1_idx_L1,-0.10507284019969915
+D|fdi_gdp|joint,AREA3_idx_L1,AREA2_idx_L1,-0.1009593337895076
+D|fdi_gdp|joint,AREA3_idx_L1,AREA3_idx_L1,0.11686135893991165
+D|fdi_gdp|joint,AREA3_idx_L1,AREA4_idx_L1,-0.05037187203821728
+D|fdi_gdp|joint,AREA3_idx_L1,AREA5_idx_L1,-0.07629548601993037
+D|fdi_gdp|joint,AREA3_idx_L1,ln_gdppc_L1,-0.2426989398480726
+D|fdi_gdp|joint,AREA3_idx_L1,pop_growth,-0.1458240654599949
+D|fdi_gdp|joint,AREA3_idx_L1,nat_res_rents,-0.004880927692412741
+D|fdi_gdp|joint,AREA4_idx_L1,AREA1_idx_L1,0.13457404391014183
+D|fdi_gdp|joint,AREA4_idx_L1,AREA2_idx_L1,0.2559825557274351
+D|fdi_gdp|joint,AREA4_idx_L1,AREA3_idx_L1,-0.05037187203822011
+D|fdi_gdp|joint,AREA4_idx_L1,AREA4_idx_L1,0.2473177172820857
+D|fdi_gdp|joint,AREA4_idx_L1,AREA5_idx_L1,0.08360800713334082
+D|fdi_gdp|joint,AREA4_idx_L1,ln_gdppc_L1,-1.4092645804235915
+D|fdi_gdp|joint,AREA4_idx_L1,pop_growth,0.1263413715101154
+D|fdi_gdp|joint,AREA4_idx_L1,nat_res_rents,-0.021444944490195232
+D|fdi_gdp|joint,AREA5_idx_L1,AREA1_idx_L1,0.18797617209221293
+D|fdi_gdp|joint,AREA5_idx_L1,AREA2_idx_L1,0.1959210239095609
+D|fdi_gdp|joint,AREA5_idx_L1,AREA3_idx_L1,-0.07629548601993456
+D|fdi_gdp|joint,AREA5_idx_L1,AREA4_idx_L1,0.08360800713334499
+D|fdi_gdp|joint,AREA5_idx_L1,AREA5_idx_L1,0.556255128346171
+D|fdi_gdp|joint,AREA5_idx_L1,ln_gdppc_L1,-0.6650682418279501
+D|fdi_gdp|joint,AREA5_idx_L1,pop_growth,0.24077303200961384
+D|fdi_gdp|joint,AREA5_idx_L1,nat_res_rents,-0.031115152440300047
+D|fdi_gdp|joint,ln_gdppc_L1,AREA1_idx_L1,-1.2913560537166124
+D|fdi_gdp|joint,ln_gdppc_L1,AREA2_idx_L1,-2.627428587413586
+D|fdi_gdp|joint,ln_gdppc_L1,AREA3_idx_L1,-0.24269893984801807
+D|fdi_gdp|joint,ln_gdppc_L1,AREA4_idx_L1,-1.4092645804235855
+D|fdi_gdp|joint,ln_gdppc_L1,AREA5_idx_L1,-0.665068241827924
+D|fdi_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,20.48398412772604
+D|fdi_gdp|joint,ln_gdppc_L1,pop_growth,-0.6908273064457416
+D|fdi_gdp|joint,ln_gdppc_L1,nat_res_rents,0.2721849974057833
+D|fdi_gdp|joint,pop_growth,AREA1_idx_L1,0.2745149437152244
+D|fdi_gdp|joint,pop_growth,AREA2_idx_L1,0.2687647779818615
+D|fdi_gdp|joint,pop_growth,AREA3_idx_L1,-0.14582406545999718
+D|fdi_gdp|joint,pop_growth,AREA4_idx_L1,0.12634137151011587
+D|fdi_gdp|joint,pop_growth,AREA5_idx_L1,0.24077303200961014
+D|fdi_gdp|joint,pop_growth,ln_gdppc_L1,-0.6908273064457263
+D|fdi_gdp|joint,pop_growth,pop_growth,0.43463104111469186
+D|fdi_gdp|joint,pop_growth,nat_res_rents,-0.01231648306752357
+D|fdi_gdp|joint,nat_res_rents,AREA1_idx_L1,-0.015160027757440924
+D|fdi_gdp|joint,nat_res_rents,AREA2_idx_L1,-0.030885436133746662
+D|fdi_gdp|joint,nat_res_rents,AREA3_idx_L1,-0.004880927692411535
+D|fdi_gdp|joint,nat_res_rents,AREA4_idx_L1,-0.021444944490195083
+D|fdi_gdp|joint,nat_res_rents,AREA5_idx_L1,-0.03111515244029911
+D|fdi_gdp|joint,nat_res_rents,ln_gdppc_L1,0.27218499740578117
+D|fdi_gdp|joint,nat_res_rents,pop_growth,-0.012316483067523773
+D|fdi_gdp|joint,nat_res_rents,nat_res_rents,0.00606296279215047
+B|fdi_gdp|joint,AREA1_Lp,AREA1_Lp,0.3549738821467529
+B|fdi_gdp|joint,AREA1_Lp,AREA2_Lp,0.2173384035565387
+B|fdi_gdp|joint,AREA1_Lp,AREA3_Lp,0.002113705112381984
+B|fdi_gdp|joint,AREA1_Lp,AREA4_Lp,0.1964060674821662
+B|fdi_gdp|joint,AREA1_Lp,AREA5_Lp,-0.021209554152438095
+B|fdi_gdp|joint,AREA1_Lp,ln_gdppc_init,-1.7310892619613798
+B|fdi_gdp|joint,AREA1_Lp,pop_growth,-0.03911614420684684
+B|fdi_gdp|joint,AREA1_Lp,nat_res_rents,-0.008811970862803845
+B|fdi_gdp|joint,AREA2_Lp,AREA1_Lp,0.21733840355654643
+B|fdi_gdp|joint,AREA2_Lp,AREA2_Lp,0.5778280483761484
+B|fdi_gdp|joint,AREA2_Lp,AREA3_Lp,0.0807517748487272
+B|fdi_gdp|joint,AREA2_Lp,AREA4_Lp,0.07864969487510645
+B|fdi_gdp|joint,AREA2_Lp,AREA5_Lp,-0.07828500485394585
+B|fdi_gdp|joint,AREA2_Lp,ln_gdppc_init,-1.8680804240180156
+B|fdi_gdp|joint,AREA2_Lp,pop_growth,-0.11133518246047729
+B|fdi_gdp|joint,AREA2_Lp,nat_res_rents,-0.0019637390918525815
+B|fdi_gdp|joint,AREA3_Lp,AREA1_Lp,0.002113705112384497
+B|fdi_gdp|joint,AREA3_Lp,AREA2_Lp,0.08075177484872788
+B|fdi_gdp|joint,AREA3_Lp,AREA3_Lp,0.11706021481484769
+B|fdi_gdp|joint,AREA3_Lp,AREA4_Lp,-0.017205603948813816
+B|fdi_gdp|joint,AREA3_Lp,AREA5_Lp,-0.09257971215998538
+B|fdi_gdp|joint,AREA3_Lp,ln_gdppc_init,-0.5412350090945609
+B|fdi_gdp|joint,AREA3_Lp,pop_growth,-0.08908777056706317
+B|fdi_gdp|joint,AREA3_Lp,nat_res_rents,0.007772302278932463
+B|fdi_gdp|joint,AREA4_Lp,AREA1_Lp,0.19640606748216632
+B|fdi_gdp|joint,AREA4_Lp,AREA2_Lp,0.07864969487510366
+B|fdi_gdp|joint,AREA4_Lp,AREA3_Lp,-0.01720560394881488
+B|fdi_gdp|joint,AREA4_Lp,AREA4_Lp,0.24114255317380676
+B|fdi_gdp|joint,AREA4_Lp,AREA5_Lp,0.030396433428260462
+B|fdi_gdp|joint,AREA4_Lp,ln_gdppc_init,-1.17343900384267
+B|fdi_gdp|joint,AREA4_Lp,pop_growth,-0.028868310119585277
+B|fdi_gdp|joint,AREA4_Lp,nat_res_rents,-0.004819566470175124
+B|fdi_gdp|joint,AREA5_Lp,AREA1_Lp,-0.021209554152439195
+B|fdi_gdp|joint,AREA5_Lp,AREA2_Lp,-0.07828500485394468
+B|fdi_gdp|joint,AREA5_Lp,AREA3_Lp,-0.09257971215998555
+B|fdi_gdp|joint,AREA5_Lp,AREA4_Lp,0.030396433428259977
+B|fdi_gdp|joint,AREA5_Lp,AREA5_Lp,0.406465389735152
+B|fdi_gdp|joint,AREA5_Lp,ln_gdppc_init,0.6123551492626287
+B|fdi_gdp|joint,AREA5_Lp,pop_growth,0.15155949485230705
+B|fdi_gdp|joint,AREA5_Lp,nat_res_rents,-0.00335369189887464
+B|fdi_gdp|joint,ln_gdppc_init,AREA1_Lp,-1.7310892619613887
+B|fdi_gdp|joint,ln_gdppc_init,AREA2_Lp,-1.8680804240179962
+B|fdi_gdp|joint,ln_gdppc_init,AREA3_Lp,-0.5412350090945538
+B|fdi_gdp|joint,ln_gdppc_init,AREA4_Lp,-1.1734390038426736
+B|fdi_gdp|joint,ln_gdppc_init,AREA5_Lp,0.6123551492626278
+B|fdi_gdp|joint,ln_gdppc_init,ln_gdppc_init,16.60188460771908
+B|fdi_gdp|joint,ln_gdppc_init,pop_growth,1.3472359748885172
+B|fdi_gdp|joint,ln_gdppc_init,nat_res_rents,-0.009592474347287393
+B|fdi_gdp|joint,pop_growth,AREA1_Lp,-0.039116144206846386
+B|fdi_gdp|joint,pop_growth,AREA2_Lp,-0.111335182460476
+B|fdi_gdp|joint,pop_growth,AREA3_Lp,-0.08908777056706313
+B|fdi_gdp|joint,pop_growth,AREA4_Lp,-0.028868310119584902
+B|fdi_gdp|joint,pop_growth,AREA5_Lp,0.1515594948523067
+B|fdi_gdp|joint,pop_growth,ln_gdppc_init,1.3472359748885114
+B|fdi_gdp|joint,pop_growth,pop_growth,0.38820295713855935
+B|fdi_gdp|joint,pop_growth,nat_res_rents,-0.015358000625233247
+B|fdi_gdp|joint,nat_res_rents,AREA1_Lp,-0.008811970862803744
+B|fdi_gdp|joint,nat_res_rents,AREA2_Lp,-0.0019637390918523703
+B|fdi_gdp|joint,nat_res_rents,AREA3_Lp,0.007772302278932527
+B|fdi_gdp|joint,nat_res_rents,AREA4_Lp,-0.004819566470175062
+B|fdi_gdp|joint,nat_res_rents,AREA5_Lp,-0.0033536918988745263
+B|fdi_gdp|joint,nat_res_rents,ln_gdppc_init,-0.009592474347288231
+B|fdi_gdp|joint,nat_res_rents,pop_growth,-0.01535800062523326
+B|fdi_gdp|joint,nat_res_rents,nat_res_rents,0.005054329020307615
+A|exports_gdp|joint,AREA1_L1,AREA1_L1,0.2926339791542041
+A|exports_gdp|joint,AREA1_L1,AREA2_L1,-0.18349304983330933
+A|exports_gdp|joint,AREA1_L1,AREA3_L1,0.010569546294748914
+A|exports_gdp|joint,AREA1_L1,AREA4_L1,-0.0018889882943229823
+A|exports_gdp|joint,AREA1_L1,AREA5_L1,0.20122109061221594
+A|exports_gdp|joint,AREA1_L1,ln_gdppc_L1,0.06406216671931013
+A|exports_gdp|joint,AREA1_L1,pop_growth,0.0658619393576013
+A|exports_gdp|joint,AREA1_L1,nat_res_rents,-0.020223295467280324
+A|exports_gdp|joint,AREA2_L1,AREA1_L1,-0.18349304983334433
+A|exports_gdp|joint,AREA2_L1,AREA2_L1,3.364613135538126
+A|exports_gdp|joint,AREA2_L1,AREA3_L1,0.13006182100402605
+A|exports_gdp|joint,AREA2_L1,AREA4_L1,-0.43297003058089795
+A|exports_gdp|joint,AREA2_L1,AREA5_L1,0.3722521158994557
+A|exports_gdp|joint,AREA2_L1,ln_gdppc_L1,-0.13699119014836422
+A|exports_gdp|joint,AREA2_L1,pop_growth,0.32667263755179554
+A|exports_gdp|joint,AREA2_L1,nat_res_rents,0.004188596518106125
+A|exports_gdp|joint,AREA3_L1,AREA1_L1,0.01056954629474794
+A|exports_gdp|joint,AREA3_L1,AREA2_L1,0.1300618210040312
+A|exports_gdp|joint,AREA3_L1,AREA3_L1,0.23897817549891087
+A|exports_gdp|joint,AREA3_L1,AREA4_L1,-0.13717288903442823
+A|exports_gdp|joint,AREA3_L1,AREA5_L1,-0.018835349307470578
+A|exports_gdp|joint,AREA3_L1,ln_gdppc_L1,0.10266372190678459
+A|exports_gdp|joint,AREA3_L1,pop_growth,-0.012436476001426377
+A|exports_gdp|joint,AREA3_L1,nat_res_rents,-0.0025488115343425765
+A|exports_gdp|joint,AREA4_L1,AREA1_L1,-0.0018889882943206014
+A|exports_gdp|joint,AREA4_L1,AREA2_L1,-0.4329700305808981
+A|exports_gdp|joint,AREA4_L1,AREA3_L1,-0.13717288903442937
+A|exports_gdp|joint,AREA4_L1,AREA4_L1,2.026663967048265
+A|exports_gdp|joint,AREA4_L1,AREA5_L1,-0.16648713854545175
+A|exports_gdp|joint,AREA4_L1,ln_gdppc_L1,0.20642174593754836
+A|exports_gdp|joint,AREA4_L1,pop_growth,0.4448586258115504
+A|exports_gdp|joint,AREA4_L1,nat_res_rents,-0.013867065293088928
+A|exports_gdp|joint,AREA5_L1,AREA1_L1,0.20122109061221663
+A|exports_gdp|joint,AREA5_L1,AREA2_L1,0.3722521158994649
+A|exports_gdp|joint,AREA5_L1,AREA3_L1,-0.0188353493074699
+A|exports_gdp|joint,AREA5_L1,AREA4_L1,-0.16648713854544978
+A|exports_gdp|joint,AREA5_L1,AREA5_L1,1.213122416179914
+A|exports_gdp|joint,AREA5_L1,ln_gdppc_L1,-0.2767243490680274
+A|exports_gdp|joint,AREA5_L1,pop_growth,0.1403203299385755
+A|exports_gdp|joint,AREA5_L1,nat_res_rents,0.0005681094589400164
+A|exports_gdp|joint,ln_gdppc_L1,AREA1_L1,0.06406216671932168
+A|exports_gdp|joint,ln_gdppc_L1,AREA2_L1,-0.13699119014842773
+A|exports_gdp|joint,ln_gdppc_L1,AREA3_L1,0.10266372190678921
+A|exports_gdp|joint,ln_gdppc_L1,AREA4_L1,0.20642174593754845
+A|exports_gdp|joint,ln_gdppc_L1,AREA5_L1,-0.27672434906801174
+A|exports_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,11.615303791926435
+A|exports_gdp|joint,ln_gdppc_L1,pop_growth,0.21928026031413592
+A|exports_gdp|joint,ln_gdppc_L1,nat_res_rents,0.18374405617696585
+A|exports_gdp|joint,pop_growth,AREA1_L1,0.06586193935759789
+A|exports_gdp|joint,pop_growth,AREA2_L1,0.3266726375517823
+A|exports_gdp|joint,pop_growth,AREA3_L1,-0.012436476001427886
+A|exports_gdp|joint,pop_growth,AREA4_L1,0.4448586258115551
+A|exports_gdp|joint,pop_growth,AREA5_L1,0.1403203299385761
+A|exports_gdp|joint,pop_growth,ln_gdppc_L1,0.2192802603141455
+A|exports_gdp|joint,pop_growth,pop_growth,1.1582749876531122
+A|exports_gdp|joint,pop_growth,nat_res_rents,-0.006846383247417195
+A|exports_gdp|joint,nat_res_rents,AREA1_L1,-0.020223295467280272
+A|exports_gdp|joint,nat_res_rents,AREA2_L1,0.0041885965181011064
+A|exports_gdp|joint,nat_res_rents,AREA3_L1,-0.0025488115343422183
+A|exports_gdp|joint,nat_res_rents,AREA4_L1,-0.013867065293088522
+A|exports_gdp|joint,nat_res_rents,AREA5_L1,0.0005681094589405661
+A|exports_gdp|joint,nat_res_rents,ln_gdppc_L1,0.18374405617696984
+A|exports_gdp|joint,nat_res_rents,pop_growth,-0.006846383247417439
+A|exports_gdp|joint,nat_res_rents,nat_res_rents,0.017857195636496213
+A_sep|exports_gdp|AREA1_L1 only,AREA1_L1,AREA1_L1,0.22895468127515212
+A_sep|exports_gdp|AREA1_L1 only,AREA1_L1,ln_gdppc_L1,-0.47514069476212734
+A_sep|exports_gdp|AREA1_L1 only,AREA1_L1,pop_growth,-0.033308138242479274
+A_sep|exports_gdp|AREA1_L1 only,AREA1_L1,nat_res_rents,0.006354824766940338
+A_sep|exports_gdp|AREA1_L1 only,ln_gdppc_L1,AREA1_L1,-0.4751406947621284
+A_sep|exports_gdp|AREA1_L1 only,ln_gdppc_L1,ln_gdppc_L1,10.585043913194482
+A_sep|exports_gdp|AREA1_L1 only,ln_gdppc_L1,pop_growth,0.5362057418911554
+A_sep|exports_gdp|AREA1_L1 only,ln_gdppc_L1,nat_res_rents,0.05234822849420783
+A_sep|exports_gdp|AREA1_L1 only,pop_growth,AREA1_L1,-0.03330813824248136
+A_sep|exports_gdp|AREA1_L1 only,pop_growth,ln_gdppc_L1,0.5362057418911627
+A_sep|exports_gdp|AREA1_L1 only,pop_growth,pop_growth,0.8289369222898055
+A_sep|exports_gdp|AREA1_L1 only,pop_growth,nat_res_rents,-0.0008871794448950408
+A_sep|exports_gdp|AREA1_L1 only,nat_res_rents,AREA1_L1,0.006354824766940376
+A_sep|exports_gdp|AREA1_L1 only,nat_res_rents,ln_gdppc_L1,0.052348228494200545
+A_sep|exports_gdp|AREA1_L1 only,nat_res_rents,pop_growth,-0.0008871794448947576
+A_sep|exports_gdp|AREA1_L1 only,nat_res_rents,nat_res_rents,0.022775328540001794
+A_sep|exports_gdp|AREA2_L1 only,AREA2_L1,AREA2_L1,4.25406393564609
+A_sep|exports_gdp|AREA2_L1 only,AREA2_L1,ln_gdppc_L1,-0.3521417730059923
+A_sep|exports_gdp|AREA2_L1 only,AREA2_L1,pop_growth,0.4752245047112097
+A_sep|exports_gdp|AREA2_L1 only,AREA2_L1,nat_res_rents,0.031042158410842714
+A_sep|exports_gdp|AREA2_L1 only,ln_gdppc_L1,AREA2_L1,-0.3521417730050737
+A_sep|exports_gdp|AREA2_L1 only,ln_gdppc_L1,ln_gdppc_L1,11.564126902444686
+A_sep|exports_gdp|AREA2_L1 only,ln_gdppc_L1,pop_growth,0.5088598908250324
+A_sep|exports_gdp|AREA2_L1 only,ln_gdppc_L1,nat_res_rents,0.05293279104680679
+A_sep|exports_gdp|AREA2_L1 only,pop_growth,AREA2_L1,0.475224504711241
+A_sep|exports_gdp|AREA2_L1 only,pop_growth,ln_gdppc_L1,0.5088598908249559
+A_sep|exports_gdp|AREA2_L1 only,pop_growth,pop_growth,0.8724520723555482
+A_sep|exports_gdp|AREA2_L1 only,pop_growth,nat_res_rents,0.0050933376364416414
+A_sep|exports_gdp|AREA2_L1 only,nat_res_rents,AREA2_L1,0.03104215841084379
+A_sep|exports_gdp|AREA2_L1 only,nat_res_rents,ln_gdppc_L1,0.05293279104681705
+A_sep|exports_gdp|AREA2_L1 only,nat_res_rents,pop_growth,0.00509333763643995
+A_sep|exports_gdp|AREA2_L1 only,nat_res_rents,nat_res_rents,0.023545966702313383
+A_sep|exports_gdp|AREA3_L1 only,AREA3_L1,AREA3_L1,0.20643887836179906
+A_sep|exports_gdp|AREA3_L1 only,AREA3_L1,ln_gdppc_L1,0.30440414382378295
+A_sep|exports_gdp|AREA3_L1 only,AREA3_L1,pop_growth,0.0974558932467937
+A_sep|exports_gdp|AREA3_L1 only,AREA3_L1,nat_res_rents,-0.0074484877036613455
+A_sep|exports_gdp|AREA3_L1 only,ln_gdppc_L1,AREA3_L1,0.3044041438237988
+A_sep|exports_gdp|AREA3_L1 only,ln_gdppc_L1,ln_gdppc_L1,11.83234236564036
+A_sep|exports_gdp|AREA3_L1 only,ln_gdppc_L1,pop_growth,0.6906542835325526
+A_sep|exports_gdp|AREA3_L1 only,ln_gdppc_L1,nat_res_rents,0.09775784268577468
+A_sep|exports_gdp|AREA3_L1 only,pop_growth,AREA3_L1,0.09745589324679582
+A_sep|exports_gdp|AREA3_L1 only,pop_growth,ln_gdppc_L1,0.6906542835325357
+A_sep|exports_gdp|AREA3_L1 only,pop_growth,pop_growth,0.9141405773621953
+A_sep|exports_gdp|AREA3_L1 only,pop_growth,nat_res_rents,0.003986632851906109
+A_sep|exports_gdp|AREA3_L1 only,nat_res_rents,AREA3_L1,-0.007448487703661107
+A_sep|exports_gdp|AREA3_L1 only,nat_res_rents,ln_gdppc_L1,0.09775784268577618
+A_sep|exports_gdp|AREA3_L1 only,nat_res_rents,pop_growth,0.003986632851906575
+A_sep|exports_gdp|AREA3_L1 only,nat_res_rents,nat_res_rents,0.02272455005099034
+A_sep|exports_gdp|AREA4_L1 only,AREA4_L1,AREA4_L1,2.2617277666634465
+A_sep|exports_gdp|AREA4_L1 only,AREA4_L1,ln_gdppc_L1,-0.2759388132042321
+A_sep|exports_gdp|AREA4_L1 only,AREA4_L1,pop_growth,0.5746917358165607
+A_sep|exports_gdp|AREA4_L1 only,AREA4_L1,nat_res_rents,-0.015469774988330954
+A_sep|exports_gdp|AREA4_L1 only,ln_gdppc_L1,AREA4_L1,-0.27593881320591224
+A_sep|exports_gdp|AREA4_L1 only,ln_gdppc_L1,ln_gdppc_L1,15.64210221647519
+A_sep|exports_gdp|AREA4_L1 only,ln_gdppc_L1,pop_growth,0.4323168981105761
+A_sep|exports_gdp|AREA4_L1 only,ln_gdppc_L1,nat_res_rents,0.17214405378604133
+A_sep|exports_gdp|AREA4_L1 only,pop_growth,AREA4_L1,0.5746917358165454
+A_sep|exports_gdp|AREA4_L1 only,pop_growth,ln_gdppc_L1,0.4323168981108596
+A_sep|exports_gdp|AREA4_L1 only,pop_growth,pop_growth,1.3145743226295274
+A_sep|exports_gdp|AREA4_L1 only,pop_growth,nat_res_rents,-0.0030651481655587635
+A_sep|exports_gdp|AREA4_L1 only,nat_res_rents,AREA4_L1,-0.01546977498833422
+A_sep|exports_gdp|AREA4_L1 only,nat_res_rents,ln_gdppc_L1,0.17214405378603553
+A_sep|exports_gdp|AREA4_L1 only,nat_res_rents,pop_growth,-0.0030651481655583177
+A_sep|exports_gdp|AREA4_L1 only,nat_res_rents,nat_res_rents,0.019497161816550094
+A_sep|exports_gdp|AREA5_L1 only,AREA5_L1,AREA5_L1,0.9135881246806596
+A_sep|exports_gdp|AREA5_L1 only,AREA5_L1,ln_gdppc_L1,-1.4741731346352025
+A_sep|exports_gdp|AREA5_L1 only,AREA5_L1,pop_growth,-0.2675469916119355
+A_sep|exports_gdp|AREA5_L1 only,AREA5_L1,nat_res_rents,0.023275722850790926
+A_sep|exports_gdp|AREA5_L1 only,ln_gdppc_L1,AREA5_L1,-1.4741731346350144
+A_sep|exports_gdp|AREA5_L1 only,ln_gdppc_L1,ln_gdppc_L1,14.555190950275398
+A_sep|exports_gdp|AREA5_L1 only,ln_gdppc_L1,pop_growth,0.929504423009538
+A_sep|exports_gdp|AREA5_L1 only,ln_gdppc_L1,nat_res_rents,0.06785658706838289
+A_sep|exports_gdp|AREA5_L1 only,pop_growth,AREA5_L1,-0.2675469916119232
+A_sep|exports_gdp|AREA5_L1 only,pop_growth,ln_gdppc_L1,0.9295044230095425
+A_sep|exports_gdp|AREA5_L1 only,pop_growth,pop_growth,0.8521151808121564
+A_sep|exports_gdp|AREA5_L1 only,pop_growth,nat_res_rents,0.004528860780173571
+A_sep|exports_gdp|AREA5_L1 only,nat_res_rents,AREA5_L1,0.023275722850792206
+A_sep|exports_gdp|AREA5_L1 only,nat_res_rents,ln_gdppc_L1,0.06785658706837051
+A_sep|exports_gdp|AREA5_L1 only,nat_res_rents,pop_growth,0.004528860780173472
+A_sep|exports_gdp|AREA5_L1 only,nat_res_rents,nat_res_rents,0.022584476449825055
+A_ToT|exports_gdp|joint,AREA1_L1,AREA1_L1,0.49359293785770314
+A_ToT|exports_gdp|joint,AREA1_L1,AREA2_L1,-0.1224123177447996
+A_ToT|exports_gdp|joint,AREA1_L1,AREA3_L1,-0.04720966919344599
+A_ToT|exports_gdp|joint,AREA1_L1,AREA4_L1,0.015159749029237661
+A_ToT|exports_gdp|joint,AREA1_L1,AREA5_L1,0.5383309005140721
+A_ToT|exports_gdp|joint,AREA1_L1,ln_gdppc_L1,0.5721923864114373
+A_ToT|exports_gdp|joint,AREA1_L1,pop_growth,0.07235293617711178
+A_ToT|exports_gdp|joint,AREA1_L1,nat_res_rents,-0.03562267805133833
+A_ToT|exports_gdp|joint,AREA1_L1,tot_change,0.0009893427171863657
+A_ToT|exports_gdp|joint,AREA2_L1,AREA1_L1,-0.1224123177449775
+A_ToT|exports_gdp|joint,AREA2_L1,AREA2_L1,7.00358620902458
+A_ToT|exports_gdp|joint,AREA2_L1,AREA3_L1,0.1678943366856925
+A_ToT|exports_gdp|joint,AREA2_L1,AREA4_L1,-0.19371395662958332
+A_ToT|exports_gdp|joint,AREA2_L1,AREA5_L1,0.1229075863091571
+A_ToT|exports_gdp|joint,AREA2_L1,ln_gdppc_L1,0.7718061125997133
+A_ToT|exports_gdp|joint,AREA2_L1,pop_growth,0.07315361170688948
+A_ToT|exports_gdp|joint,AREA2_L1,nat_res_rents,-0.02105256201494076
+A_ToT|exports_gdp|joint,AREA2_L1,tot_change,0.005863759144937974
+A_ToT|exports_gdp|joint,AREA3_L1,AREA1_L1,-0.04720966919345757
+A_ToT|exports_gdp|joint,AREA3_L1,AREA2_L1,0.16789433668572412
+A_ToT|exports_gdp|joint,AREA3_L1,AREA3_L1,0.16163312780052597
+A_ToT|exports_gdp|joint,AREA3_L1,AREA4_L1,-0.4909151256030885
+A_ToT|exports_gdp|joint,AREA3_L1,AREA5_L1,-0.16732518049994358
+A_ToT|exports_gdp|joint,AREA3_L1,ln_gdppc_L1,-0.2554089943261186
+A_ToT|exports_gdp|joint,AREA3_L1,pop_growth,-0.003255362782431387
+A_ToT|exports_gdp|joint,AREA3_L1,nat_res_rents,0.0029913246305277087
+A_ToT|exports_gdp|joint,AREA3_L1,tot_change,0.00023639613268207005
+A_ToT|exports_gdp|joint,AREA4_L1,AREA1_L1,0.015159749029231385
+A_ToT|exports_gdp|joint,AREA4_L1,AREA2_L1,-0.1937139566296192
+A_ToT|exports_gdp|joint,AREA4_L1,AREA3_L1,-0.4909151256030896
+A_ToT|exports_gdp|joint,AREA4_L1,AREA4_L1,3.110832896373414
+A_ToT|exports_gdp|joint,AREA4_L1,AREA5_L1,0.224395423408076
+A_ToT|exports_gdp|joint,AREA4_L1,ln_gdppc_L1,1.5393889361344506
+A_ToT|exports_gdp|joint,AREA4_L1,pop_growth,0.046049168381058256
+A_ToT|exports_gdp|joint,AREA4_L1,nat_res_rents,-0.03407751283493825
+A_ToT|exports_gdp|joint,AREA4_L1,tot_change,-0.0003891803598707492
+A_ToT|exports_gdp|joint,AREA5_L1,AREA1_L1,0.5383309005140745
+A_ToT|exports_gdp|joint,AREA5_L1,AREA2_L1,0.12290758630910723
+A_ToT|exports_gdp|joint,AREA5_L1,AREA3_L1,-0.16732518049993966
+A_ToT|exports_gdp|joint,AREA5_L1,AREA4_L1,0.2243954234080835
+A_ToT|exports_gdp|joint,AREA5_L1,AREA5_L1,1.9899037199841132
+A_ToT|exports_gdp|joint,AREA5_L1,ln_gdppc_L1,0.3086508497633846
+A_ToT|exports_gdp|joint,AREA5_L1,pop_growth,0.3539303110476627
+A_ToT|exports_gdp|joint,AREA5_L1,nat_res_rents,-0.023892394010777477
+A_ToT|exports_gdp|joint,AREA5_L1,tot_change,0.0015276026071827614
+A_ToT|exports_gdp|joint,ln_gdppc_L1,AREA1_L1,0.5721923864114371
+A_ToT|exports_gdp|joint,ln_gdppc_L1,AREA2_L1,0.7718061126001219
+A_ToT|exports_gdp|joint,ln_gdppc_L1,AREA3_L1,-0.2554089943261152
+A_ToT|exports_gdp|joint,ln_gdppc_L1,AREA4_L1,1.5393889361344475
+A_ToT|exports_gdp|joint,ln_gdppc_L1,AREA5_L1,0.3086508497633809
+A_ToT|exports_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,19.726532352245147
+A_ToT|exports_gdp|joint,ln_gdppc_L1,pop_growth,0.07811187072478175
+A_ToT|exports_gdp|joint,ln_gdppc_L1,nat_res_rents,0.2028893739376285
+A_ToT|exports_gdp|joint,ln_gdppc_L1,tot_change,-0.0005583257117418832
+A_ToT|exports_gdp|joint,pop_growth,AREA1_L1,0.07235293617711151
+A_ToT|exports_gdp|joint,pop_growth,AREA2_L1,0.07315361170700999
+A_ToT|exports_gdp|joint,pop_growth,AREA3_L1,-0.003255362782428969
+A_ToT|exports_gdp|joint,pop_growth,AREA4_L1,0.04604916838104913
+A_ToT|exports_gdp|joint,pop_growth,AREA5_L1,0.3539303110476516
+A_ToT|exports_gdp|joint,pop_growth,ln_gdppc_L1,0.07811187072478785
+A_ToT|exports_gdp|joint,pop_growth,pop_growth,2.766649709669773
+A_ToT|exports_gdp|joint,pop_growth,nat_res_rents,-0.00617718901517344
+A_ToT|exports_gdp|joint,pop_growth,tot_change,-0.0019530641422104136
+A_ToT|exports_gdp|joint,nat_res_rents,AREA1_L1,-0.035622678051337696
+A_ToT|exports_gdp|joint,nat_res_rents,AREA2_L1,-0.021052562014922064
+A_ToT|exports_gdp|joint,nat_res_rents,AREA3_L1,0.0029913246305278062
+A_ToT|exports_gdp|joint,nat_res_rents,AREA4_L1,-0.034077512834938435
+A_ToT|exports_gdp|joint,nat_res_rents,AREA5_L1,-0.02389239401077942
+A_ToT|exports_gdp|joint,nat_res_rents,ln_gdppc_L1,0.20288937393762754
+A_ToT|exports_gdp|joint,nat_res_rents,pop_growth,-0.006177189015173869
+A_ToT|exports_gdp|joint,nat_res_rents,nat_res_rents,0.0170242511745935
+A_ToT|exports_gdp|joint,nat_res_rents,tot_change,-0.0005282556918941774
+A_ToT|exports_gdp|joint,tot_change,AREA1_L1,0.000989342717186108
+A_ToT|exports_gdp|joint,tot_change,AREA2_L1,0.005863759144935792
+A_ToT|exports_gdp|joint,tot_change,AREA3_L1,0.0002363961326820034
+A_ToT|exports_gdp|joint,tot_change,AREA4_L1,-0.0003891803598707231
+A_ToT|exports_gdp|joint,tot_change,AREA5_L1,0.0015276026071827163
+A_ToT|exports_gdp|joint,tot_change,ln_gdppc_L1,-0.0005583257117422287
+A_ToT|exports_gdp|joint,tot_change,pop_growth,-0.001953064142210356
+A_ToT|exports_gdp|joint,tot_change,nat_res_rents,-0.0005282556918941699
+A_ToT|exports_gdp|joint,tot_change,tot_change,0.00011980615380519364
+A_noRents|exports_gdp|joint,AREA1_L1,AREA1_L1,0.47901296624095446
+A_noRents|exports_gdp|joint,AREA1_L1,AREA2_L1,-0.15527484868377178
+A_noRents|exports_gdp|joint,AREA1_L1,AREA3_L1,0.06271920352352973
+A_noRents|exports_gdp|joint,AREA1_L1,AREA4_L1,-0.10302737853879088
+A_noRents|exports_gdp|joint,AREA1_L1,AREA5_L1,0.20406134197643386
+A_noRents|exports_gdp|joint,AREA1_L1,ln_gdppc_L1,-0.30757351730034815
+A_noRents|exports_gdp|joint,AREA1_L1,pop_growth,-0.06469873374785207
+A_noRents|exports_gdp|joint,AREA2_L1,AREA1_L1,-0.15527484868377467
+A_noRents|exports_gdp|joint,AREA2_L1,AREA2_L1,3.4632724833304893
+A_noRents|exports_gdp|joint,AREA2_L1,AREA3_L1,0.16663041845644017
+A_noRents|exports_gdp|joint,AREA2_L1,AREA4_L1,-0.2817886167752646
+A_noRents|exports_gdp|joint,AREA2_L1,AREA5_L1,0.3466723223305726
+A_noRents|exports_gdp|joint,AREA2_L1,ln_gdppc_L1,-0.47861712224494113
+A_noRents|exports_gdp|joint,AREA2_L1,pop_growth,0.3677274585251782
+A_noRents|exports_gdp|joint,AREA3_L1,AREA1_L1,0.06271920352352928
+A_noRents|exports_gdp|joint,AREA3_L1,AREA2_L1,0.1666304184564378
+A_noRents|exports_gdp|joint,AREA3_L1,AREA3_L1,0.4418115725404279
+A_noRents|exports_gdp|joint,AREA3_L1,AREA4_L1,-0.3870805491516121
+A_noRents|exports_gdp|joint,AREA3_L1,AREA5_L1,0.10386553248113967
+A_noRents|exports_gdp|joint,AREA3_L1,ln_gdppc_L1,-0.29045102394515404
+A_noRents|exports_gdp|joint,AREA3_L1,pop_growth,-0.14614474889907741
+A_noRents|exports_gdp|joint,AREA4_L1,AREA1_L1,-0.10302737853878538
+A_noRents|exports_gdp|joint,AREA4_L1,AREA2_L1,-0.28178861677524264
+A_noRents|exports_gdp|joint,AREA4_L1,AREA3_L1,-0.38708054915161233
+A_noRents|exports_gdp|joint,AREA4_L1,AREA4_L1,2.292426801868474
+A_noRents|exports_gdp|joint,AREA4_L1,AREA5_L1,-0.20847753083117446
+A_noRents|exports_gdp|joint,AREA4_L1,ln_gdppc_L1,0.1980784082627558
+A_noRents|exports_gdp|joint,AREA4_L1,pop_growth,0.8230401815971579
+A_noRents|exports_gdp|joint,AREA5_L1,AREA1_L1,0.2040613419764326
+A_noRents|exports_gdp|joint,AREA5_L1,AREA2_L1,0.34667232233057454
+A_noRents|exports_gdp|joint,AREA5_L1,AREA3_L1,0.10386553248114196
+A_noRents|exports_gdp|joint,AREA5_L1,AREA4_L1,-0.20847753083118956
+A_noRents|exports_gdp|joint,AREA5_L1,AREA5_L1,1.2215595644974653
+A_noRents|exports_gdp|joint,AREA5_L1,ln_gdppc_L1,-0.7291142586277506
+A_noRents|exports_gdp|joint,AREA5_L1,pop_growth,0.23404152818714544
+A_noRents|exports_gdp|joint,ln_gdppc_L1,AREA1_L1,-0.3075735173003488
+A_noRents|exports_gdp|joint,ln_gdppc_L1,AREA2_L1,-0.4786171222449024
+A_noRents|exports_gdp|joint,ln_gdppc_L1,AREA3_L1,-0.29045102394514216
+A_noRents|exports_gdp|joint,ln_gdppc_L1,AREA4_L1,0.19807840826269282
+A_noRents|exports_gdp|joint,ln_gdppc_L1,AREA5_L1,-0.7291142586277274
+A_noRents|exports_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,14.602487650237181
+A_noRents|exports_gdp|joint,ln_gdppc_L1,pop_growth,0.9065155107647654
+A_noRents|exports_gdp|joint,pop_growth,AREA1_L1,-0.06469873374785093
+A_noRents|exports_gdp|joint,pop_growth,AREA2_L1,0.3677274585251826
+A_noRents|exports_gdp|joint,pop_growth,AREA3_L1,-0.14614474889907803
+A_noRents|exports_gdp|joint,pop_growth,AREA4_L1,0.8230401815971573
+A_noRents|exports_gdp|joint,pop_growth,AREA5_L1,0.23404152818715043
+A_noRents|exports_gdp|joint,pop_growth,ln_gdppc_L1,0.9065155107647854
+A_noRents|exports_gdp|joint,pop_growth,pop_growth,1.4115358267311482
+D|exports_gdp|joint,AREA1_idx_L1,AREA1_idx_L1,0.25877680377485546
+D|exports_gdp|joint,AREA1_idx_L1,AREA2_idx_L1,-0.2055181972436002
+D|exports_gdp|joint,AREA1_idx_L1,AREA3_idx_L1,0.0264677090547603
+D|exports_gdp|joint,AREA1_idx_L1,AREA4_idx_L1,-0.04249648745996916
+D|exports_gdp|joint,AREA1_idx_L1,AREA5_idx_L1,0.17946637296826623
+D|exports_gdp|joint,AREA1_idx_L1,ln_gdppc_L1,-0.17471866469051633
+D|exports_gdp|joint,AREA1_idx_L1,pop_growth,0.06175374677226202
+D|exports_gdp|joint,AREA1_idx_L1,nat_res_rents,-0.016487329679443104
+D|exports_gdp|joint,AREA2_idx_L1,AREA1_idx_L1,-0.20551819724356604
+D|exports_gdp|joint,AREA2_idx_L1,AREA2_idx_L1,2.637970614548865
+D|exports_gdp|joint,AREA2_idx_L1,AREA3_idx_L1,0.1271787505776406
+D|exports_gdp|joint,AREA2_idx_L1,AREA4_idx_L1,-0.5994433864957803
+D|exports_gdp|joint,AREA2_idx_L1,AREA5_idx_L1,0.01472364127881347
+D|exports_gdp|joint,AREA2_idx_L1,ln_gdppc_L1,0.1147435828832815
+D|exports_gdp|joint,AREA2_idx_L1,pop_growth,0.14628047799068666
+D|exports_gdp|joint,AREA2_idx_L1,nat_res_rents,0.0026335911275917486
+D|exports_gdp|joint,AREA3_idx_L1,AREA1_idx_L1,0.026467709054758853
+D|exports_gdp|joint,AREA3_idx_L1,AREA2_idx_L1,0.1271787505776376
+D|exports_gdp|joint,AREA3_idx_L1,AREA3_idx_L1,0.23988469111360952
+D|exports_gdp|joint,AREA3_idx_L1,AREA4_idx_L1,-0.11516489639786727
+D|exports_gdp|joint,AREA3_idx_L1,AREA5_idx_L1,-0.13234237099876964
+D|exports_gdp|joint,AREA3_idx_L1,ln_gdppc_L1,0.17078093389762306
+D|exports_gdp|joint,AREA3_idx_L1,pop_growth,-0.011394807262953255
+D|exports_gdp|joint,AREA3_idx_L1,nat_res_rents,-0.0051661191380276165
+D|exports_gdp|joint,AREA4_idx_L1,AREA1_idx_L1,-0.042496487459982316
+D|exports_gdp|joint,AREA4_idx_L1,AREA2_idx_L1,-0.5994433864958747
+D|exports_gdp|joint,AREA4_idx_L1,AREA3_idx_L1,-0.11516489639787215
+D|exports_gdp|joint,AREA4_idx_L1,AREA4_idx_L1,1.7541373988546594
+D|exports_gdp|joint,AREA4_idx_L1,AREA5_idx_L1,0.40503161337109156
+D|exports_gdp|joint,AREA4_idx_L1,ln_gdppc_L1,-0.12398659446777183
+D|exports_gdp|joint,AREA4_idx_L1,pop_growth,0.47876670937325155
+D|exports_gdp|joint,AREA4_idx_L1,nat_res_rents,-0.010537897746166792
+D|exports_gdp|joint,AREA5_idx_L1,AREA1_idx_L1,0.17946637296826623
+D|exports_gdp|joint,AREA5_idx_L1,AREA2_idx_L1,0.014723641278833851
+D|exports_gdp|joint,AREA5_idx_L1,AREA3_idx_L1,-0.13234237099877805
+D|exports_gdp|joint,AREA5_idx_L1,AREA4_idx_L1,0.4050316133711284
+D|exports_gdp|joint,AREA5_idx_L1,AREA5_idx_L1,1.6525748306694807
+D|exports_gdp|joint,AREA5_idx_L1,ln_gdppc_L1,-0.6238040940119334
+D|exports_gdp|joint,AREA5_idx_L1,pop_growth,0.07822363324934195
+D|exports_gdp|joint,AREA5_idx_L1,nat_res_rents,-0.021496031871918377
+D|exports_gdp|joint,ln_gdppc_L1,AREA1_idx_L1,-0.1747186646905043
+D|exports_gdp|joint,ln_gdppc_L1,AREA2_idx_L1,0.11474358288311781
+D|exports_gdp|joint,ln_gdppc_L1,AREA3_idx_L1,0.17078093389759977
+D|exports_gdp|joint,ln_gdppc_L1,AREA4_idx_L1,-0.12398659446745307
+D|exports_gdp|joint,ln_gdppc_L1,AREA5_idx_L1,-0.6238040940120944
+D|exports_gdp|joint,ln_gdppc_L1,ln_gdppc_L1,12.082572518194954
+D|exports_gdp|joint,ln_gdppc_L1,pop_growth,0.3253323147237534
+D|exports_gdp|joint,ln_gdppc_L1,nat_res_rents,0.2020127787077069
+D|exports_gdp|joint,pop_growth,AREA1_idx_L1,0.061753746772260476
+D|exports_gdp|joint,pop_growth,AREA2_idx_L1,0.1462804779906944
+D|exports_gdp|joint,pop_growth,AREA3_idx_L1,-0.011394807262954859
+D|exports_gdp|joint,pop_growth,AREA4_idx_L1,0.47876670937323473
+D|exports_gdp|joint,pop_growth,AREA5_idx_L1,0.0782236332493439
+D|exports_gdp|joint,pop_growth,ln_gdppc_L1,0.3253323147237053
+D|exports_gdp|joint,pop_growth,pop_growth,1.1946746637283296
+D|exports_gdp|joint,pop_growth,nat_res_rents,-0.0027555126958886075
+D|exports_gdp|joint,nat_res_rents,AREA1_idx_L1,-0.016487329679441685
+D|exports_gdp|joint,nat_res_rents,AREA2_idx_L1,0.002633591127587835
+D|exports_gdp|joint,nat_res_rents,AREA3_idx_L1,-0.005166119138027788
+D|exports_gdp|joint,nat_res_rents,AREA4_idx_L1,-0.010537897746158483
+D|exports_gdp|joint,nat_res_rents,AREA5_idx_L1,-0.021496031871923754
+D|exports_gdp|joint,nat_res_rents,ln_gdppc_L1,0.20201277870770404
+D|exports_gdp|joint,nat_res_rents,pop_growth,-0.0027555126958875406
+D|exports_gdp|joint,nat_res_rents,nat_res_rents,0.01809655105176803
+B|exports_gdp|joint,AREA1_Lp,AREA1_Lp,0.63889993443181
+B|exports_gdp|joint,AREA1_Lp,AREA2_Lp,-0.2784732934839812
+B|exports_gdp|joint,AREA1_Lp,AREA3_Lp,-0.18762090474057513
+B|exports_gdp|joint,AREA1_Lp,AREA4_Lp,0.07943383718627545
+B|exports_gdp|joint,AREA1_Lp,AREA5_Lp,-0.4206668066002154
+B|exports_gdp|joint,AREA1_Lp,ln_gdppc_init,0.8839310819472781
+B|exports_gdp|joint,AREA1_Lp,pop_growth,-0.12910620299720832
+B|exports_gdp|joint,AREA1_Lp,nat_res_rents,0.02656684426251843
+B|exports_gdp|joint,AREA2_Lp,AREA1_Lp,-0.27847329348400973
+B|exports_gdp|joint,AREA2_Lp,AREA2_Lp,3.0005849349225855
+B|exports_gdp|joint,AREA2_Lp,AREA3_Lp,0.0038350787185333483
+B|exports_gdp|joint,AREA2_Lp,AREA4_Lp,-0.5170154593736932
+B|exports_gdp|joint,AREA2_Lp,AREA5_Lp,0.41697904715858525
+B|exports_gdp|joint,AREA2_Lp,ln_gdppc_init,0.2646878854843048
+B|exports_gdp|joint,AREA2_Lp,pop_growth,0.40354407448639146
+B|exports_gdp|joint,AREA2_Lp,nat_res_rents,0.08113522196786369
+B|exports_gdp|joint,AREA3_Lp,AREA1_Lp,-0.1876209047405752
+B|exports_gdp|joint,AREA3_Lp,AREA2_Lp,0.0038350787185289694
+B|exports_gdp|joint,AREA3_Lp,AREA3_Lp,1.1633987663343333
+B|exports_gdp|joint,AREA3_Lp,AREA4_Lp,-0.11428241798861262
+B|exports_gdp|joint,AREA3_Lp,AREA5_Lp,0.5649265055790459
+B|exports_gdp|joint,AREA3_Lp,ln_gdppc_init,-0.3865314771696572
+B|exports_gdp|joint,AREA3_Lp,pop_growth,0.3714483820308606
+B|exports_gdp|joint,AREA3_Lp,nat_res_rents,-0.01975019455552217
+B|exports_gdp|joint,AREA4_Lp,AREA1_Lp,0.07943383718627811
+B|exports_gdp|joint,AREA4_Lp,AREA2_Lp,-0.5170154593736874
+B|exports_gdp|joint,AREA4_Lp,AREA3_Lp,-0.11428241798861215
+B|exports_gdp|joint,AREA4_Lp,AREA4_Lp,2.979211083663532
+B|exports_gdp|joint,AREA4_Lp,AREA5_Lp,-0.3940681177174634
+B|exports_gdp|joint,AREA4_Lp,ln_gdppc_init,-0.9789028799526447
+B|exports_gdp|joint,AREA4_Lp,pop_growth,-0.1469684582962401
+B|exports_gdp|joint,AREA4_Lp,nat_res_rents,-0.051267004546136946
+B|exports_gdp|joint,AREA5_Lp,AREA1_Lp,-0.4206668066002174
+B|exports_gdp|joint,AREA5_Lp,AREA2_Lp,0.4169790471585659
+B|exports_gdp|joint,AREA5_Lp,AREA3_Lp,0.564926505579045
+B|exports_gdp|joint,AREA5_Lp,AREA4_Lp,-0.3940681177174613
+B|exports_gdp|joint,AREA5_Lp,AREA5_Lp,1.9512622463944722
+B|exports_gdp|joint,AREA5_Lp,ln_gdppc_init,-1.6134973379253852
+B|exports_gdp|joint,AREA5_Lp,pop_growth,0.9104513134044485
+B|exports_gdp|joint,AREA5_Lp,nat_res_rents,-0.01314514624488958
+B|exports_gdp|joint,ln_gdppc_init,AREA1_Lp,0.8839310819472802
+B|exports_gdp|joint,ln_gdppc_init,AREA2_Lp,0.2646878854843347
+B|exports_gdp|joint,ln_gdppc_init,AREA3_Lp,-0.38653147716964853
+B|exports_gdp|joint,ln_gdppc_init,AREA4_Lp,-0.9789028799526689
+B|exports_gdp|joint,ln_gdppc_init,AREA5_Lp,-1.6134973379253756
+B|exports_gdp|joint,ln_gdppc_init,ln_gdppc_init,13.925786793332541
+B|exports_gdp|joint,ln_gdppc_init,pop_growth,0.7882532271559727
+B|exports_gdp|joint,ln_gdppc_init,nat_res_rents,0.2352521621129067
+B|exports_gdp|joint,pop_growth,AREA1_Lp,-0.1291062029972131
+B|exports_gdp|joint,pop_growth,AREA2_Lp,0.40354407448638985
+B|exports_gdp|joint,pop_growth,AREA3_Lp,0.371448382030863
+B|exports_gdp|joint,pop_growth,AREA4_Lp,-0.14696845829623953
+B|exports_gdp|joint,pop_growth,AREA5_Lp,0.9104513134044547
+B|exports_gdp|joint,pop_growth,ln_gdppc_init,0.7882532271559696
+B|exports_gdp|joint,pop_growth,pop_growth,5.006882408384955
+B|exports_gdp|joint,pop_growth,nat_res_rents,0.061729919215015285
+B|exports_gdp|joint,nat_res_rents,AREA1_Lp,0.02656684426251802
+B|exports_gdp|joint,nat_res_rents,AREA2_Lp,0.08113522196786425
+B|exports_gdp|joint,nat_res_rents,AREA3_Lp,-0.01975019455552195
+B|exports_gdp|joint,nat_res_rents,AREA4_Lp,-0.051267004546136856
+B|exports_gdp|joint,nat_res_rents,AREA5_Lp,-0.013145146244889239
+B|exports_gdp|joint,nat_res_rents,ln_gdppc_init,0.23525216211290545
+B|exports_gdp|joint,nat_res_rents,pop_growth,0.061729919215015354
+B|exports_gdp|joint,nat_res_rents,nat_res_rents,0.02882079179444477
+A|emp_growth|joint,AREA1_L1,AREA1_L1,0.015194915793846063
+A|emp_growth|joint,AREA1_L1,AREA2_L1,0.011117671195423319
+A|emp_growth|joint,AREA1_L1,AREA3_L1,-0.0032911497363607182
+A|emp_growth|joint,AREA1_L1,AREA4_L1,0.002172662152608936
+A|emp_growth|joint,AREA1_L1,AREA5_L1,0.008882285742584449
+A|emp_growth|joint,AREA1_L1,ln_gdppc_L1,0.022408347052981732
+A|emp_growth|joint,AREA1_L1,pop_growth,0.008221505161572178
+A|emp_growth|joint,AREA1_L1,nat_res_rents,-0.00012060452188796604
+A|emp_growth|joint,AREA2_L1,AREA1_L1,0.011117671195423597
+A|emp_growth|joint,AREA2_L1,AREA2_L1,0.053457000076050296
+A|emp_growth|joint,AREA2_L1,AREA3_L1,-0.0016042928511567842
+A|emp_growth|joint,AREA2_L1,AREA4_L1,0.005518709673258778
+A|emp_growth|joint,AREA2_L1,AREA5_L1,0.008308068280545585
+A|emp_growth|joint,AREA2_L1,ln_gdppc_L1,-0.028364313848701927
+A|emp_growth|joint,AREA2_L1,pop_growth,0.003526738579845915
+A|emp_growth|joint,AREA2_L1,nat_res_rents,0.0003188605639485528
+A|emp_growth|joint,AREA3_L1,AREA1_L1,-0.003291149736360953
+A|emp_growth|joint,AREA3_L1,AREA2_L1,-0.0016042928511565537
+A|emp_growth|joint,AREA3_L1,AREA3_L1,0.0044563384764105506
+A|emp_growth|joint,AREA3_L1,AREA4_L1,-0.0018374781442528224
+A|emp_growth|joint,AREA3_L1,AREA5_L1,-0.0011676133696241528
+A|emp_growth|joint,AREA3_L1,ln_gdppc_L1,-0.010364614707294353
+A|emp_growth|joint,AREA3_L1,pop_growth,-0.0023507425986374754
+A|emp_growth|joint,AREA3_L1,nat_res_rents,0.00026655521334350267
+A|emp_growth|joint,AREA4_L1,AREA1_L1,0.002172662152608001
+A|emp_growth|joint,AREA4_L1,AREA2_L1,0.005518709673259684
+A|emp_growth|joint,AREA4_L1,AREA3_L1,-0.0018374781442524425
+A|emp_growth|joint,AREA4_L1,AREA4_L1,0.00894472282684688
+A|emp_growth|joint,AREA4_L1,AREA5_L1,0.011435270537577969
+A|emp_growth|joint,AREA4_L1,ln_gdppc_L1,-0.025546375538969646
+A|emp_growth|joint,AREA4_L1,pop_growth,0.0019233727217058923
+A|emp_growth|joint,AREA4_L1,nat_res_rents,-0.00024244291317763582
+A|emp_growth|joint,AREA5_L1,AREA1_L1,0.008882285742585469
+A|emp_growth|joint,AREA5_L1,AREA2_L1,0.00830806828054408
+A|emp_growth|joint,AREA5_L1,AREA3_L1,-0.0011676133696244264
+A|emp_growth|joint,AREA5_L1,AREA4_L1,0.011435270537578564
+A|emp_growth|joint,AREA5_L1,AREA5_L1,0.03752464290399172
+A|emp_growth|joint,AREA5_L1,ln_gdppc_L1,-0.0410897544804188
+A|emp_growth|joint,AREA5_L1,pop_growth,0.01155417963413735
+A|emp_growth|joint,AREA5_L1,nat_res_rents,-0.00027191980257562756
+A|emp_growth|joint,ln_gdppc_L1,AREA1_L1,0.022408347052982655
+A|emp_growth|joint,ln_gdppc_L1,AREA2_L1,-0.028364313848708304
+A|emp_growth|joint,ln_gdppc_L1,AREA3_L1,-0.010364614707292674
+A|emp_growth|joint,ln_gdppc_L1,AREA4_L1,-0.025546375538961226
+A|emp_growth|joint,ln_gdppc_L1,AREA5_L1,-0.0410897544804276
+A|emp_growth|joint,ln_gdppc_L1,ln_gdppc_L1,0.6043574026847532
+A|emp_growth|joint,ln_gdppc_L1,pop_growth,0.00938994902529753
+A|emp_growth|joint,ln_gdppc_L1,nat_res_rents,-0.002478891097187966
+A|emp_growth|joint,pop_growth,AREA1_L1,0.008221505161572273
+A|emp_growth|joint,pop_growth,AREA2_L1,0.003526738579845716
+A|emp_growth|joint,pop_growth,AREA3_L1,-0.0023507425986373557
+A|emp_growth|joint,pop_growth,AREA4_L1,0.0019233727217061222
+A|emp_growth|joint,pop_growth,AREA5_L1,0.011554179634137471
+A|emp_growth|joint,pop_growth,ln_gdppc_L1,0.00938994902530045
+A|emp_growth|joint,pop_growth,pop_growth,0.04125025528990067
+A|emp_growth|joint,pop_growth,nat_res_rents,0.00037880108539420295
+A|emp_growth|joint,nat_res_rents,AREA1_L1,-0.00012060452188798366
+A|emp_growth|joint,nat_res_rents,AREA2_L1,0.00031886056394862073
+A|emp_growth|joint,nat_res_rents,AREA3_L1,0.0002665552133435083
+A|emp_growth|joint,nat_res_rents,AREA4_L1,-0.0002424429131777534
+A|emp_growth|joint,nat_res_rents,AREA5_L1,-0.0002719198025754829
+A|emp_growth|joint,nat_res_rents,ln_gdppc_L1,-0.0024788910971878467
+A|emp_growth|joint,nat_res_rents,pop_growth,0.00037880108539420414
+A|emp_growth|joint,nat_res_rents,nat_res_rents,0.00017996601337456818
+A_sep|emp_growth|AREA1_L1 only,AREA1_L1,AREA1_L1,0.00539892844263287
+A_sep|emp_growth|AREA1_L1 only,AREA1_L1,ln_gdppc_L1,0.012598595617492502
+A_sep|emp_growth|AREA1_L1 only,AREA1_L1,pop_growth,0.0007609881042298137
+A_sep|emp_growth|AREA1_L1 only,AREA1_L1,nat_res_rents,0.00011439497348071713
+A_sep|emp_growth|AREA1_L1 only,ln_gdppc_L1,AREA1_L1,0.012598595617488042
+A_sep|emp_growth|AREA1_L1 only,ln_gdppc_L1,ln_gdppc_L1,0.3676272309313679
+A_sep|emp_growth|AREA1_L1 only,ln_gdppc_L1,pop_growth,0.009717279784206142
+A_sep|emp_growth|AREA1_L1 only,ln_gdppc_L1,nat_res_rents,-0.0010961874325366803
+A_sep|emp_growth|AREA1_L1 only,pop_growth,AREA1_L1,0.0007609881042297798
+A_sep|emp_growth|AREA1_L1 only,pop_growth,ln_gdppc_L1,0.009717279784206377
+A_sep|emp_growth|AREA1_L1 only,pop_growth,pop_growth,0.022386007474509074
+A_sep|emp_growth|AREA1_L1 only,pop_growth,nat_res_rents,0.0006306831800665008
+A_sep|emp_growth|AREA1_L1 only,nat_res_rents,AREA1_L1,0.00011439497348073176
+A_sep|emp_growth|AREA1_L1 only,nat_res_rents,ln_gdppc_L1,-0.001096187432536427
+A_sep|emp_growth|AREA1_L1 only,nat_res_rents,pop_growth,0.000630683180066502
+A_sep|emp_growth|AREA1_L1 only,nat_res_rents,nat_res_rents,0.00022746446494340482
+A_sep|emp_growth|AREA2_L1 only,AREA2_L1,AREA2_L1,0.04279438948757301
+A_sep|emp_growth|AREA2_L1 only,AREA2_L1,ln_gdppc_L1,-0.0078390752219584
+A_sep|emp_growth|AREA2_L1 only,AREA2_L1,pop_growth,-0.004835964328525078
+A_sep|emp_growth|AREA2_L1 only,AREA2_L1,nat_res_rents,2.8342541962774125e-05
+A_sep|emp_growth|AREA2_L1 only,ln_gdppc_L1,AREA2_L1,-0.007839075221950398
+A_sep|emp_growth|AREA2_L1 only,ln_gdppc_L1,ln_gdppc_L1,0.3105612764252264
+A_sep|emp_growth|AREA2_L1 only,ln_gdppc_L1,pop_growth,0.012356559230160479
+A_sep|emp_growth|AREA2_L1 only,ln_gdppc_L1,nat_res_rents,-0.0009860678236899903
+A_sep|emp_growth|AREA2_L1 only,pop_growth,AREA2_L1,-0.004835964328524831
+A_sep|emp_growth|AREA2_L1 only,pop_growth,ln_gdppc_L1,0.012356559230160009
+A_sep|emp_growth|AREA2_L1 only,pop_growth,pop_growth,0.022580122836080786
+A_sep|emp_growth|AREA2_L1 only,pop_growth,nat_res_rents,0.000555388501048752
+A_sep|emp_growth|AREA2_L1 only,nat_res_rents,AREA2_L1,2.834254196277576e-05
+A_sep|emp_growth|AREA2_L1 only,nat_res_rents,ln_gdppc_L1,-0.0009860678236902648
+A_sep|emp_growth|AREA2_L1 only,nat_res_rents,pop_growth,0.0005553885010487496
+A_sep|emp_growth|AREA2_L1 only,nat_res_rents,nat_res_rents,0.00022099343391953892
+A_sep|emp_growth|AREA3_L1 only,AREA3_L1,AREA3_L1,0.002366772151259742
+A_sep|emp_growth|AREA3_L1 only,AREA3_L1,ln_gdppc_L1,-0.010111549846717941
+A_sep|emp_growth|AREA3_L1 only,AREA3_L1,pop_growth,0.0010145413497001804
+A_sep|emp_growth|AREA3_L1 only,AREA3_L1,nat_res_rents,8.278030012959696e-05
+A_sep|emp_growth|AREA3_L1 only,ln_gdppc_L1,AREA3_L1,-0.010111549846718661
+A_sep|emp_growth|AREA3_L1 only,ln_gdppc_L1,ln_gdppc_L1,0.3381148324000825
+A_sep|emp_growth|AREA3_L1 only,ln_gdppc_L1,pop_growth,0.006925973675003728
+A_sep|emp_growth|AREA3_L1 only,ln_gdppc_L1,nat_res_rents,-0.001934985821176025
+A_sep|emp_growth|AREA3_L1 only,pop_growth,AREA3_L1,0.0010145413497001695
+A_sep|emp_growth|AREA3_L1 only,pop_growth,ln_gdppc_L1,0.006925973675004233
+A_sep|emp_growth|AREA3_L1 only,pop_growth,pop_growth,0.022815106856507165
+A_sep|emp_growth|AREA3_L1 only,pop_growth,nat_res_rents,0.0006683352497270768
+A_sep|emp_growth|AREA3_L1 only,nat_res_rents,AREA3_L1,8.27803001295973e-05
+A_sep|emp_growth|AREA3_L1 only,nat_res_rents,ln_gdppc_L1,-0.0019349858211758543
+A_sep|emp_growth|AREA3_L1 only,nat_res_rents,pop_growth,0.0006683352497270789
+A_sep|emp_growth|AREA3_L1 only,nat_res_rents,nat_res_rents,0.00022404371135346745
+A_sep|emp_growth|AREA4_L1 only,AREA4_L1,AREA4_L1,0.01058287611150083
+A_sep|emp_growth|AREA4_L1 only,AREA4_L1,ln_gdppc_L1,-0.017699292897849057
+A_sep|emp_growth|AREA4_L1 only,AREA4_L1,pop_growth,0.0003237981111821562
+A_sep|emp_growth|AREA4_L1 only,AREA4_L1,nat_res_rents,-0.0002174048228890608
+A_sep|emp_growth|AREA4_L1 only,ln_gdppc_L1,AREA4_L1,-0.017699292897849907
+A_sep|emp_growth|AREA4_L1 only,ln_gdppc_L1,ln_gdppc_L1,0.6099578385523219
+A_sep|emp_growth|AREA4_L1 only,ln_gdppc_L1,pop_growth,-0.009524944502501482
+A_sep|emp_growth|AREA4_L1 only,ln_gdppc_L1,nat_res_rents,-0.002136459269757366
+A_sep|emp_growth|AREA4_L1 only,pop_growth,AREA4_L1,0.0003237981111821683
+A_sep|emp_growth|AREA4_L1 only,pop_growth,ln_gdppc_L1,-0.009524944502500743
+A_sep|emp_growth|AREA4_L1 only,pop_growth,pop_growth,0.03931345426690757
+A_sep|emp_growth|AREA4_L1 only,pop_growth,nat_res_rents,0.000641289745189646
+A_sep|emp_growth|AREA4_L1 only,nat_res_rents,AREA4_L1,-0.00021740482288906438
+A_sep|emp_growth|AREA4_L1 only,nat_res_rents,ln_gdppc_L1,-0.002136459269757055
+A_sep|emp_growth|AREA4_L1 only,nat_res_rents,pop_growth,0.000641289745189643
+A_sep|emp_growth|AREA4_L1 only,nat_res_rents,nat_res_rents,0.00019101603834323333
+A_sep|emp_growth|AREA5_L1 only,AREA5_L1,AREA5_L1,0.011934099450505479
+A_sep|emp_growth|AREA5_L1 only,AREA5_L1,ln_gdppc_L1,-0.0020537534649883284
+A_sep|emp_growth|AREA5_L1 only,AREA5_L1,pop_growth,0.0033260407619665586
+A_sep|emp_growth|AREA5_L1 only,AREA5_L1,nat_res_rents,5.464681582132587e-05
+A_sep|emp_growth|AREA5_L1 only,ln_gdppc_L1,AREA5_L1,-0.0020537534650002134
+A_sep|emp_growth|AREA5_L1 only,ln_gdppc_L1,ln_gdppc_L1,0.3190696641488963
+A_sep|emp_growth|AREA5_L1 only,ln_gdppc_L1,pop_growth,0.007142474368881777
+A_sep|emp_growth|AREA5_L1 only,ln_gdppc_L1,nat_res_rents,-0.001330933150810316
+A_sep|emp_growth|AREA5_L1 only,pop_growth,AREA5_L1,0.003326040761966333
+A_sep|emp_growth|AREA5_L1 only,pop_growth,ln_gdppc_L1,0.007142474368883944
+A_sep|emp_growth|AREA5_L1 only,pop_growth,pop_growth,0.021478117057481365
+A_sep|emp_growth|AREA5_L1 only,pop_growth,nat_res_rents,0.0004952418295159848
+A_sep|emp_growth|AREA5_L1 only,nat_res_rents,AREA5_L1,5.4646815821359115e-05
+A_sep|emp_growth|AREA5_L1 only,nat_res_rents,ln_gdppc_L1,-0.0013309331508098246
+A_sep|emp_growth|AREA5_L1 only,nat_res_rents,pop_growth,0.0004952418295159903
+A_sep|emp_growth|AREA5_L1 only,nat_res_rents,nat_res_rents,0.0002089133260374406
+A_ToT|emp_growth|joint,AREA1_L1,AREA1_L1,0.025009519153193088
+A_ToT|emp_growth|joint,AREA1_L1,AREA2_L1,0.021345389806224014
+A_ToT|emp_growth|joint,AREA1_L1,AREA3_L1,-0.0017371658333078766
+A_ToT|emp_growth|joint,AREA1_L1,AREA4_L1,0.00417680416608132
+A_ToT|emp_growth|joint,AREA1_L1,AREA5_L1,0.0059927387352973
+A_ToT|emp_growth|joint,AREA1_L1,ln_gdppc_L1,0.04294292431627586
+A_ToT|emp_growth|joint,AREA1_L1,pop_growth,0.014797914450973167
+A_ToT|emp_growth|joint,AREA1_L1,nat_res_rents,0.0003688457123329674
+A_ToT|emp_growth|joint,AREA1_L1,tot_change,-0.00017569979513895907
+A_ToT|emp_growth|joint,AREA2_L1,AREA1_L1,0.021345389806161814
+A_ToT|emp_growth|joint,AREA2_L1,AREA2_L1,0.17900042186156798
+A_ToT|emp_growth|joint,AREA2_L1,AREA3_L1,-0.007161371651610878
+A_ToT|emp_growth|joint,AREA2_L1,AREA4_L1,0.01155035317189007
+A_ToT|emp_growth|joint,AREA2_L1,AREA5_L1,-0.0038008870985574363
+A_ToT|emp_growth|joint,AREA2_L1,ln_gdppc_L1,-0.004620207883217797
+A_ToT|emp_growth|joint,AREA2_L1,pop_growth,-0.017811387886252535
+A_ToT|emp_growth|joint,AREA2_L1,nat_res_rents,0.000662733301730858
+A_ToT|emp_growth|joint,AREA2_L1,tot_change,-0.00023785934901220958
+A_ToT|emp_growth|joint,AREA3_L1,AREA1_L1,-0.0017371658333080844
+A_ToT|emp_growth|joint,AREA3_L1,AREA2_L1,-0.007161371651612719
+A_ToT|emp_growth|joint,AREA3_L1,AREA3_L1,0.004946294909569293
+A_ToT|emp_growth|joint,AREA3_L1,AREA4_L1,-0.0027344659062688717
+A_ToT|emp_growth|joint,AREA3_L1,AREA5_L1,0.0007290106479101501
+A_ToT|emp_growth|joint,AREA3_L1,ln_gdppc_L1,0.00010099829149397698
+A_ToT|emp_growth|joint,AREA3_L1,pop_growth,0.003154835081427165
+A_ToT|emp_growth|joint,AREA3_L1,nat_res_rents,0.00023901842393659264
+A_ToT|emp_growth|joint,AREA3_L1,tot_change,-4.0511983267328614e-05
+A_ToT|emp_growth|joint,AREA4_L1,AREA1_L1,0.00417680416607922
+A_ToT|emp_growth|joint,AREA4_L1,AREA2_L1,0.01155035317189427
+A_ToT|emp_growth|joint,AREA4_L1,AREA3_L1,-0.002734465906268619
+A_ToT|emp_growth|joint,AREA4_L1,AREA4_L1,0.021794873802692166
+A_ToT|emp_growth|joint,AREA4_L1,AREA5_L1,0.004304404012405071
+A_ToT|emp_growth|joint,AREA4_L1,ln_gdppc_L1,-0.03314233904111767
+A_ToT|emp_growth|joint,AREA4_L1,pop_growth,-0.013709301842888568
+A_ToT|emp_growth|joint,AREA4_L1,nat_res_rents,-0.0006990914124699308
+A_ToT|emp_growth|joint,AREA4_L1,tot_change,6.6441824125450886e-06
+A_ToT|emp_growth|joint,AREA5_L1,AREA1_L1,0.005992738735304395
+A_ToT|emp_growth|joint,AREA5_L1,AREA2_L1,-0.003800887098553817
+A_ToT|emp_growth|joint,AREA5_L1,AREA3_L1,0.0007290106479103186
+A_ToT|emp_growth|joint,AREA5_L1,AREA4_L1,0.004304404012405663
+A_ToT|emp_growth|joint,AREA5_L1,AREA5_L1,0.05964336489074267
+A_ToT|emp_growth|joint,AREA5_L1,ln_gdppc_L1,-0.03424915403461162
+A_ToT|emp_growth|joint,AREA5_L1,pop_growth,0.02547007193716368
+A_ToT|emp_growth|joint,AREA5_L1,nat_res_rents,-0.00017978927928612173
+A_ToT|emp_growth|joint,AREA5_L1,tot_change,0.00015213618264197957
+A_ToT|emp_growth|joint,ln_gdppc_L1,AREA1_L1,0.0429429243162888
+A_ToT|emp_growth|joint,ln_gdppc_L1,AREA2_L1,-0.0046202078831697555
+A_ToT|emp_growth|joint,ln_gdppc_L1,AREA3_L1,0.00010099829149502256
+A_ToT|emp_growth|joint,ln_gdppc_L1,AREA4_L1,-0.03314233904111557
+A_ToT|emp_growth|joint,ln_gdppc_L1,AREA5_L1,-0.03424915403461902
+A_ToT|emp_growth|joint,ln_gdppc_L1,ln_gdppc_L1,0.7679357772034313
+A_ToT|emp_growth|joint,ln_gdppc_L1,pop_growth,0.062005295013477256
+A_ToT|emp_growth|joint,ln_gdppc_L1,nat_res_rents,0.0009044082840631668
+A_ToT|emp_growth|joint,ln_gdppc_L1,tot_change,-0.0006723823430025177
+A_ToT|emp_growth|joint,pop_growth,AREA1_L1,0.014797914450979114
+A_ToT|emp_growth|joint,pop_growth,AREA2_L1,-0.017811387886228238
+A_ToT|emp_growth|joint,pop_growth,AREA3_L1,0.003154835081427599
+A_ToT|emp_growth|joint,pop_growth,AREA4_L1,-0.013709301842888029
+A_ToT|emp_growth|joint,pop_growth,AREA5_L1,0.025470071937158906
+A_ToT|emp_growth|joint,pop_growth,ln_gdppc_L1,0.0620052950134741
+A_ToT|emp_growth|joint,pop_growth,pop_growth,0.08902156427199351
+A_ToT|emp_growth|joint,pop_growth,nat_res_rents,0.001377506798178072
+A_ToT|emp_growth|joint,pop_growth,tot_change,-7.023589122848699e-06
+A_ToT|emp_growth|joint,nat_res_rents,AREA1_L1,0.00036884571233277325
+A_ToT|emp_growth|joint,nat_res_rents,AREA2_L1,0.0006627333017318292
+A_ToT|emp_growth|joint,nat_res_rents,AREA3_L1,0.00023901842393660345
+A_ToT|emp_growth|joint,nat_res_rents,AREA4_L1,-0.0006990914124699095
+A_ToT|emp_growth|joint,nat_res_rents,AREA5_L1,-0.00017978927928626281
+A_ToT|emp_growth|joint,nat_res_rents,ln_gdppc_L1,0.0009044082840627636
+A_ToT|emp_growth|joint,nat_res_rents,pop_growth,0.0013775067981778584
+A_ToT|emp_growth|joint,nat_res_rents,nat_res_rents,0.00020531565264742576
+A_ToT|emp_growth|joint,nat_res_rents,tot_change,-1.3816845727394118e-05
+A_ToT|emp_growth|joint,tot_change,AREA1_L1,-0.00017569979513893083
+A_ToT|emp_growth|joint,tot_change,AREA2_L1,-0.00023785934901252178
+A_ToT|emp_growth|joint,tot_change,AREA3_L1,-4.0511983267333655e-05
+A_ToT|emp_growth|joint,tot_change,AREA4_L1,6.644182412537505e-06
+A_ToT|emp_growth|joint,tot_change,AREA5_L1,0.0001521361826420252
+A_ToT|emp_growth|joint,tot_change,ln_gdppc_L1,-0.0006723823430024506
+A_ToT|emp_growth|joint,tot_change,pop_growth,-7.023589122817693e-06
+A_ToT|emp_growth|joint,tot_change,nat_res_rents,-1.3816845727394732e-05
+A_ToT|emp_growth|joint,tot_change,tot_change,1.4964438322971121e-05
+A_noRents|emp_growth|joint,AREA1_L1,AREA1_L1,0.013557097963998383
+A_noRents|emp_growth|joint,AREA1_L1,AREA2_L1,0.006336151635766438
+A_noRents|emp_growth|joint,AREA1_L1,AREA3_L1,-0.003299591906375037
+A_noRents|emp_growth|joint,AREA1_L1,AREA4_L1,0.000732092339677428
+A_noRents|emp_growth|joint,AREA1_L1,AREA5_L1,0.002996190557627493
+A_noRents|emp_growth|joint,AREA1_L1,ln_gdppc_L1,0.031091815046197114
+A_noRents|emp_growth|joint,AREA1_L1,pop_growth,0.005848404358430894
+A_noRents|emp_growth|joint,AREA2_L1,AREA1_L1,0.006336151635766478
+A_noRents|emp_growth|joint,AREA2_L1,AREA2_L1,0.039524090525488456
+A_noRents|emp_growth|joint,AREA2_L1,AREA3_L1,-0.0003498060615209152
+A_noRents|emp_growth|joint,AREA2_L1,AREA4_L1,-0.00269943851370037
+A_noRents|emp_growth|joint,AREA2_L1,AREA5_L1,-0.0001915312479875937
+A_noRents|emp_growth|joint,AREA2_L1,ln_gdppc_L1,-0.022442139820184847
+A_noRents|emp_growth|joint,AREA2_L1,pop_growth,0.0058950002003404466
+A_noRents|emp_growth|joint,AREA3_L1,AREA1_L1,-0.003299591906375037
+A_noRents|emp_growth|joint,AREA3_L1,AREA2_L1,-0.00034980606152091003
+A_noRents|emp_growth|joint,AREA3_L1,AREA3_L1,0.005423704158072116
+A_noRents|emp_growth|joint,AREA3_L1,AREA4_L1,-0.0003172987842674135
+A_noRents|emp_growth|joint,AREA3_L1,AREA5_L1,-0.00021583926914192983
+A_noRents|emp_growth|joint,AREA3_L1,ln_gdppc_L1,-0.017009040262405704
+A_noRents|emp_growth|joint,AREA3_L1,pop_growth,-0.0004595249549946644
+A_noRents|emp_growth|joint,AREA4_L1,AREA1_L1,0.0007320923396774146
+A_noRents|emp_growth|joint,AREA4_L1,AREA2_L1,-0.002699438513700437
+A_noRents|emp_growth|joint,AREA4_L1,AREA3_L1,-0.000317298784267407
+A_noRents|emp_growth|joint,AREA4_L1,AREA4_L1,0.015586001798186156
+A_noRents|emp_growth|joint,AREA4_L1,AREA5_L1,0.0060696469021753845
+A_noRents|emp_growth|joint,AREA4_L1,ln_gdppc_L1,-0.016088778808883947
+A_noRents|emp_growth|joint,AREA4_L1,pop_growth,0.0013181687488117218
+A_noRents|emp_growth|joint,AREA5_L1,AREA1_L1,0.002996190557627513
+A_noRents|emp_growth|joint,AREA5_L1,AREA2_L1,-0.00019153124798766994
+A_noRents|emp_growth|joint,AREA5_L1,AREA3_L1,-0.00021583926914193398
+A_noRents|emp_growth|joint,AREA5_L1,AREA4_L1,0.006069646902175363
+A_noRents|emp_growth|joint,AREA5_L1,AREA5_L1,0.032627209594976087
+A_noRents|emp_growth|joint,AREA5_L1,ln_gdppc_L1,-0.03599162497581634
+A_noRents|emp_growth|joint,AREA5_L1,pop_growth,0.012096647121549543
+A_noRents|emp_growth|joint,ln_gdppc_L1,AREA1_L1,0.031091815046197048
+A_noRents|emp_growth|joint,ln_gdppc_L1,AREA2_L1,-0.022442139820184993
+A_noRents|emp_growth|joint,ln_gdppc_L1,AREA3_L1,-0.017009040262405718
+A_noRents|emp_growth|joint,ln_gdppc_L1,AREA4_L1,-0.016088778808884013
+A_noRents|emp_growth|joint,ln_gdppc_L1,AREA5_L1,-0.03599162497581684
+A_noRents|emp_growth|joint,ln_gdppc_L1,ln_gdppc_L1,0.4887342738832517
+A_noRents|emp_growth|joint,ln_gdppc_L1,pop_growth,-0.018239793132573994
+A_noRents|emp_growth|joint,pop_growth,AREA1_L1,0.0058484043584308655
+A_noRents|emp_growth|joint,pop_growth,AREA2_L1,0.0058950002003403884
+A_noRents|emp_growth|joint,pop_growth,AREA3_L1,-0.00045952495499463453
+A_noRents|emp_growth|joint,pop_growth,AREA4_L1,0.001318168748811713
+A_noRents|emp_growth|joint,pop_growth,AREA5_L1,0.012096647121549522
+A_noRents|emp_growth|joint,pop_growth,ln_gdppc_L1,-0.01823979313257406
+A_noRents|emp_growth|joint,pop_growth,pop_growth,0.03795657343721816
+D|emp_growth|joint,AREA1_idx_L1,AREA1_idx_L1,0.009811448045449136
+D|emp_growth|joint,AREA1_idx_L1,AREA2_idx_L1,0.007553504861915564
+D|emp_growth|joint,AREA1_idx_L1,AREA3_idx_L1,-0.0029316257788477465
+D|emp_growth|joint,AREA1_idx_L1,AREA4_idx_L1,0.0032146140950936393
+D|emp_growth|joint,AREA1_idx_L1,AREA5_idx_L1,0.00829347945152498
+D|emp_growth|joint,AREA1_idx_L1,ln_gdppc_L1,0.012948574950095236
+D|emp_growth|joint,AREA1_idx_L1,pop_growth,0.00483459649734225
+D|emp_growth|joint,AREA1_idx_L1,nat_res_rents,-0.00020240327743855312
+D|emp_growth|joint,AREA2_idx_L1,AREA1_idx_L1,0.0075535048619173465
+D|emp_growth|joint,AREA2_idx_L1,AREA2_idx_L1,0.055421717161804565
+D|emp_growth|joint,AREA2_idx_L1,AREA3_idx_L1,-0.0010768827457102435
+D|emp_growth|joint,AREA2_idx_L1,AREA4_idx_L1,0.004489838327923379
+D|emp_growth|joint,AREA2_idx_L1,AREA5_idx_L1,0.004887719133951543
+D|emp_growth|joint,AREA2_idx_L1,ln_gdppc_L1,-0.036271586036528844
+D|emp_growth|joint,AREA2_idx_L1,pop_growth,0.0029415328962682295
+D|emp_growth|joint,AREA2_idx_L1,nat_res_rents,0.00028917443276682856
+D|emp_growth|joint,AREA3_idx_L1,AREA1_idx_L1,-0.002931625778847657
+D|emp_growth|joint,AREA3_idx_L1,AREA2_idx_L1,-0.0010768827457101093
+D|emp_growth|joint,AREA3_idx_L1,AREA3_idx_L1,0.004402869605464796
+D|emp_growth|joint,AREA3_idx_L1,AREA4_idx_L1,-0.0021661489288542454
+D|emp_growth|joint,AREA3_idx_L1,AREA5_idx_L1,-0.002058792018798504
+D|emp_growth|joint,AREA3_idx_L1,ln_gdppc_L1,-0.00738800871162212
+D|emp_growth|joint,AREA3_idx_L1,pop_growth,-0.0018948707776781806
+D|emp_growth|joint,AREA3_idx_L1,nat_res_rents,0.00030221759337485725
+D|emp_growth|joint,AREA4_idx_L1,AREA1_idx_L1,0.0032146140950936038
+D|emp_growth|joint,AREA4_idx_L1,AREA2_idx_L1,0.004489838327923014
+D|emp_growth|joint,AREA4_idx_L1,AREA3_idx_L1,-0.0021661489288542493
+D|emp_growth|joint,AREA4_idx_L1,AREA4_idx_L1,0.008512575270840898
+D|emp_growth|joint,AREA4_idx_L1,AREA5_idx_L1,0.008059616908202144
+D|emp_growth|joint,AREA4_idx_L1,ln_gdppc_L1,-0.031114442162832934
+D|emp_growth|joint,AREA4_idx_L1,pop_growth,0.0018723776106702628
+D|emp_growth|joint,AREA4_idx_L1,nat_res_rents,-0.00017270005459771247
+D|emp_growth|joint,AREA5_idx_L1,AREA1_idx_L1,0.008293479451524952
+D|emp_growth|joint,AREA5_idx_L1,AREA2_idx_L1,0.004887719133950715
+D|emp_growth|joint,AREA5_idx_L1,AREA3_idx_L1,-0.0020587920187984865
+D|emp_growth|joint,AREA5_idx_L1,AREA4_idx_L1,0.008059616908202153
+D|emp_growth|joint,AREA5_idx_L1,AREA5_idx_L1,0.02761797284316307
+D|emp_growth|joint,AREA5_idx_L1,ln_gdppc_L1,-0.037929309433969674
+D|emp_growth|joint,AREA5_idx_L1,pop_growth,0.005501572091894651
+D|emp_growth|joint,AREA5_idx_L1,nat_res_rents,-0.0002036327832324768
+D|emp_growth|joint,ln_gdppc_L1,AREA1_idx_L1,0.012948574950093945
+D|emp_growth|joint,ln_gdppc_L1,AREA2_idx_L1,-0.036271586036531044
+D|emp_growth|joint,ln_gdppc_L1,AREA3_idx_L1,-0.007388008711622467
+D|emp_growth|joint,ln_gdppc_L1,AREA4_idx_L1,-0.031114442162832823
+D|emp_growth|joint,ln_gdppc_L1,AREA5_idx_L1,-0.037929309433970854
+D|emp_growth|joint,ln_gdppc_L1,ln_gdppc_L1,0.6043970793446162
+D|emp_growth|joint,ln_gdppc_L1,pop_growth,0.006101837978874916
+D|emp_growth|joint,ln_gdppc_L1,nat_res_rents,-0.0026990167067087313
+D|emp_growth|joint,pop_growth,AREA1_idx_L1,0.004834596497342329
+D|emp_growth|joint,pop_growth,AREA2_idx_L1,0.0029415328962678795
+D|emp_growth|joint,pop_growth,AREA3_idx_L1,-0.0018948707776781735
+D|emp_growth|joint,pop_growth,AREA4_idx_L1,0.0018723776106703283
+D|emp_growth|joint,pop_growth,AREA5_idx_L1,0.005501572091894689
+D|emp_growth|joint,pop_growth,ln_gdppc_L1,0.006101837978875301
+D|emp_growth|joint,pop_growth,pop_growth,0.036074424323812346
+D|emp_growth|joint,pop_growth,nat_res_rents,0.0003951318208541589
+D|emp_growth|joint,nat_res_rents,AREA1_idx_L1,-0.00020240327743852735
+D|emp_growth|joint,nat_res_rents,AREA2_idx_L1,0.0002891744327668123
+D|emp_growth|joint,nat_res_rents,AREA3_idx_L1,0.00030221759337488636
+D|emp_growth|joint,nat_res_rents,AREA4_idx_L1,-0.00017270005459771494
+D|emp_growth|joint,nat_res_rents,AREA5_idx_L1,-0.00020363278323246438
+D|emp_growth|joint,nat_res_rents,ln_gdppc_L1,-0.002699016706708597
+D|emp_growth|joint,nat_res_rents,pop_growth,0.0003951318208541742
+D|emp_growth|joint,nat_res_rents,nat_res_rents,0.00018508728408394922
+B|emp_growth|joint,AREA1_Lp,AREA1_Lp,0.01333958831821814
+B|emp_growth|joint,AREA1_Lp,AREA2_Lp,-0.0006182067194648553
+B|emp_growth|joint,AREA1_Lp,AREA3_Lp,-0.004875486371119372
+B|emp_growth|joint,AREA1_Lp,AREA4_Lp,-0.005264489076851792
+B|emp_growth|joint,AREA1_Lp,AREA5_Lp,-0.004567071416726877
+B|emp_growth|joint,AREA1_Lp,ln_gdppc_init,0.03610942232117585
+B|emp_growth|joint,AREA1_Lp,pop_growth,-0.0014856784189039042
+B|emp_growth|joint,AREA1_Lp,nat_res_rents,0.00013578116212124367
+B|emp_growth|joint,AREA2_Lp,AREA1_Lp,-0.0006182067194635065
+B|emp_growth|joint,AREA2_Lp,AREA2_Lp,0.2553524618941045
+B|emp_growth|joint,AREA2_Lp,AREA3_Lp,0.019230559015044817
+B|emp_growth|joint,AREA2_Lp,AREA4_Lp,-0.04095171507027517
+B|emp_growth|joint,AREA2_Lp,AREA5_Lp,-0.052209909519205094
+B|emp_growth|joint,AREA2_Lp,ln_gdppc_init,-0.19638541384440628
+B|emp_growth|joint,AREA2_Lp,pop_growth,0.012361528186607521
+B|emp_growth|joint,AREA2_Lp,nat_res_rents,0.0013815777909663978
+B|emp_growth|joint,AREA3_Lp,AREA1_Lp,-0.00487548637111918
+B|emp_growth|joint,AREA3_Lp,AREA2_Lp,0.019230559015044883
+B|emp_growth|joint,AREA3_Lp,AREA3_Lp,0.012998503236441274
+B|emp_growth|joint,AREA3_Lp,AREA4_Lp,-0.0016456128130763457
+B|emp_growth|joint,AREA3_Lp,AREA5_Lp,-0.012536813571202543
+B|emp_growth|joint,AREA3_Lp,ln_gdppc_init,-0.045764568147960163
+B|emp_growth|joint,AREA3_Lp,pop_growth,-0.0008664486163590808
+B|emp_growth|joint,AREA3_Lp,nat_res_rents,0.0005978203958211031
+B|emp_growth|joint,AREA4_Lp,AREA1_Lp,-0.005264489076851941
+B|emp_growth|joint,AREA4_Lp,AREA2_Lp,-0.04095171507027507
+B|emp_growth|joint,AREA4_Lp,AREA3_Lp,-0.0016456128130763316
+B|emp_growth|joint,AREA4_Lp,AREA4_Lp,0.03384476415314367
+B|emp_growth|joint,AREA4_Lp,AREA5_Lp,0.009059815607115055
+B|emp_growth|joint,AREA4_Lp,ln_gdppc_init,0.0005474772204099207
+B|emp_growth|joint,AREA4_Lp,pop_growth,-0.007367580199268021
+B|emp_growth|joint,AREA4_Lp,nat_res_rents,1.751030893911231e-05
+B|emp_growth|joint,AREA5_Lp,AREA1_Lp,-0.0045670714167272055
+B|emp_growth|joint,AREA5_Lp,AREA2_Lp,-0.05220990951920478
+B|emp_growth|joint,AREA5_Lp,AREA3_Lp,-0.012536813571202583
+B|emp_growth|joint,AREA5_Lp,AREA4_Lp,0.00905981560711498
+B|emp_growth|joint,AREA5_Lp,AREA5_Lp,0.1145365856407454
+B|emp_growth|joint,AREA5_Lp,ln_gdppc_init,-0.027258618149815582
+B|emp_growth|joint,AREA5_Lp,pop_growth,-0.01038432533154876
+B|emp_growth|joint,AREA5_Lp,nat_res_rents,-0.002811129814498506
+B|emp_growth|joint,ln_gdppc_init,AREA1_Lp,0.036109422321174776
+B|emp_growth|joint,ln_gdppc_init,AREA2_Lp,-0.19638541384440955
+B|emp_growth|joint,ln_gdppc_init,AREA3_Lp,-0.04576456814796025
+B|emp_growth|joint,ln_gdppc_init,AREA4_Lp,0.0005474772204101855
+B|emp_growth|joint,ln_gdppc_init,AREA5_Lp,-0.02725861814981544
+B|emp_growth|joint,ln_gdppc_init,ln_gdppc_init,0.9050916559542784
+B|emp_growth|joint,ln_gdppc_init,pop_growth,-0.010995770569222484
+B|emp_growth|joint,ln_gdppc_init,nat_res_rents,-0.005970737176230262
+B|emp_growth|joint,pop_growth,AREA1_Lp,-0.0014856784189039348
+B|emp_growth|joint,pop_growth,AREA2_Lp,0.012361528186607658
+B|emp_growth|joint,pop_growth,AREA3_Lp,-0.0008664486163590526
+B|emp_growth|joint,pop_growth,AREA4_Lp,-0.007367580199267986
+B|emp_growth|joint,pop_growth,AREA5_Lp,-0.010384325331548781
+B|emp_growth|joint,pop_growth,ln_gdppc_init,-0.010995770569222765
+B|emp_growth|joint,pop_growth,pop_growth,0.09390312203538095
+B|emp_growth|joint,pop_growth,nat_res_rents,-0.00020230844575130666
+B|emp_growth|joint,nat_res_rents,AREA1_Lp,0.0001357811621212543
+B|emp_growth|joint,nat_res_rents,AREA2_Lp,0.0013815777909664045
+B|emp_growth|joint,nat_res_rents,AREA3_Lp,0.000597820395821104
+B|emp_growth|joint,nat_res_rents,AREA4_Lp,1.7510308939114854e-05
+B|emp_growth|joint,nat_res_rents,AREA5_Lp,-0.0028111298144984777
+B|emp_growth|joint,nat_res_rents,ln_gdppc_init,-0.005970737176230283
+B|emp_growth|joint,nat_res_rents,pop_growth,-0.0002023084457513034
+B|emp_growth|joint,nat_res_rents,nat_res_rents,0.00045431796046461353

@@ -1,0 +1,30 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Rosemary Mnongya, Jasco John, Samwel Sanga Alananga, Mboni Kibelloh
+
+The authors' own derived data and documentation in this repository are licensed under the
+Creative Commons Attribution 4.0 International License. The full legal code is at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share (copy and redistribute in any medium or format) and adapt (remix, transform
+and build upon) the material for any purpose, even commercially, under these terms:
+  Attribution: you must give appropriate credit, provide a link to the licence and indicate if
+  changes were made. You may do so in any reasonable manner, but not in any way that suggests the
+  licensor endorses you or your use.
+  No additional restrictions: you may not apply legal terms or technological measures that legally
+  restrict others from doing anything the licence permits.
+
+What each licence covers in this repository. The CC BY 4.0 terms above apply to the authors' own derived
+data (for example outputs/efw2026/tables and data/processed/1C, apart from the ratings and third-party
+series they quote) and to the documentation in docs/.
+
+- Reports, and figures and tables copied from them (here: reports/, outputs/efw2026/figures/ and app/data/report_extracts/): © 2026 Liberty Sparks, CC BY-NC-ND 4.0. Permission for other uses should be sought from Liberty Sparks.
+- Code, including app/, tools/ and config/: © 2026 Rosemary Mnongya, Jasco John, Samwel Sanga Alananga and Mboni Kibelloh, MIT licence.
+- The authors' own derived data: © 2026 Rosemary Mnongya, Jasco John, Samwel Sanga Alananga and Mboni Kibelloh, CC BY 4.0.
+- Fraser Institute ratings: credited to the Fraser Institute and not covered by these licences. Obtain them from https://www.fraserinstitute.org/economic-freedom/dataset.
+- Other third-party data: under the terms of its source.
+
+Raw third-party data is not redistributed: see data/fetch_raw_data.py and docs/data_sources/DATA_SOURCES.md.
+
+Suggested attribution: Mnongya, R., John, J., Alananga, S. S., & Kibelloh, M. (2026). Tanzania Economic
+Freedom Audit 2026: Aggregate Data and Results [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24442148

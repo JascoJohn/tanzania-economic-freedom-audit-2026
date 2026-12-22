@@ -1,0 +1,159 @@
+# Source: Final report, Table 2.3 (summary and area ratings). Data: Gwartney, J., Lawson, R., Murphy, R., & Mitchell, M. (2026). Economic Freedom Dataset, published in Economic Freedom of the World: 2026 Annual Report. Fraser Institute.
+# Built from: outputs/efw2026/tables/report_tables_efw2026.xlsx, sheet T2.3
+country,indicator,rating,global_rank
+Mauritius,Summary,7.97,9.0
+Mauritius,Area 1,7.68,27.0
+Mauritius,Area 2,6.86,33.0
+Mauritius,Area 3,9.06,51.0
+Mauritius,Area 4,8.76,25.0
+Mauritius,Area 5,7.51,20.0
+Seychelles,Summary,7.57,35.0
+Seychelles,Area 1,6.74,77.0
+Seychelles,Area 2,6.43,43.0
+Seychelles,Area 3,9.56,5.0
+Seychelles,Area 4,8.03,60.0
+Seychelles,Area 5,7.07,38.0
+Botswana,Summary,6.97,70.0
+Botswana,Area 1,6.49,96.0
+Botswana,Area 2,6.23,45.0
+Botswana,Area 3,8.97,55.0
+Botswana,Area 4,6.99,96.0
+Botswana,Area 5,6.17,108.0
+Rwanda,Summary,6.84,76.0
+Rwanda,Area 1,4.98,148.0
+Rwanda,Area 2,6.06,52.0
+Rwanda,Area 3,8.56,73.0
+Rwanda,Area 4,7.51,72.0
+Rwanda,Area 5,7.11,37.0
+Uganda,Summary,6.81,78.0
+Uganda,Area 1,6.57,91.0
+Uganda,Area 2,4.65,106.0
+Uganda,Area 3,9.29,32.0
+Uganda,Area 4,6.87,100.0
+Uganda,Area 5,6.64,69.0
+Kenya,Summary,6.64,85.0
+Kenya,Area 1,6.56,92.0
+Kenya,Area 2,4.72,100.0
+Kenya,Area 3,9.19,42.0
+Kenya,Area 4,6.45,115.0
+Kenya,Area 5,6.3,97.0
+South Africa,Summary,6.63,87.0
+South Africa,Area 1,6.2,105.0
+South Africa,Area 2,5.71,61.0
+South Africa,Area 3,7.84,93.0
+South Africa,Area 4,7.01,95.0
+South Africa,Area 5,6.37,91.0
+Namibia,Summary,6.34,101.0
+Namibia,Area 1,7.13,58.0
+Namibia,Area 2,5.92,55.0
+Namibia,Area 3,6.57,124.0
+Namibia,Area 4,6.36,120.0
+Namibia,Area 5,5.73,127.0
+Somalia,Summary,6.33,102.0
+Somalia,Area 1,9.45,1.0
+Somalia,Area 2,2.18,163.0
+Somalia,Area 3,9.33,25.0
+Somalia,Area 4,6.38,119.0
+Somalia,Area 5,4.33,160.0
+Tanzania,Summary,6.26,104.0
+Tanzania,Area 1,5.79,125.0
+Tanzania,Area 2,5.1,85.0
+Tanzania,Area 3,8.01,87.0
+Tanzania,Area 4,5.77,141.0
+Tanzania,Area 5,6.6,72.0
+Mozambique,Summary,6.24,105.0
+Mozambique,Area 1,7.01,63.0
+Mozambique,Area 2,4.69,105.0
+Mozambique,Area 3,7.75,97.0
+Mozambique,Area 4,6.52,113.0
+Mozambique,Area 5,5.21,145.0
+Madagascar,Summary,6.16,109.0
+Madagascar,Area 1,8.09,16.0
+Madagascar,Area 2,3.07,151.0
+Madagascar,Area 3,7.4,104.0
+Madagascar,Area 4,6.94,98.0
+Madagascar,Area 5,5.27,140.0
+Zambia,Summary,6.13,112.0
+Zambia,Area 1,6.46,97.0
+Zambia,Area 2,4.95,90.0
+Zambia,Area 3,6.69,119.0
+Zambia,Area 4,6.66,109.0
+Zambia,Area 5,5.87,119.0
+Lesotho,Summary,5.92,121.0
+Lesotho,Area 1,5.42,138.0
+Lesotho,Area 2,4.75,98.0
+Lesotho,Area 3,7.54,102.0
+Lesotho,Area 4,6.44,116.0
+Lesotho,Area 5,5.45,135.0
+Comoros,Summary,5.77,131.0
+Comoros,Area 1,7.24,52.0
+Comoros,Area 2,3.16,148.0
+Comoros,Area 3,6.38,132.0
+Comoros,Area 4,6.25,125.0
+Comoros,Area 5,5.83,123.0
+Eswatini,Summary,5.41,145.0
+Eswatini,Area 1,4.97,149.0
+Eswatini,Area 2,3.1,149.0
+Eswatini,Area 3,7.85,92.0
+Eswatini,Area 4,5.65,143.0
+Eswatini,Area 5,5.48,134.0
+Burundi,Summary,5.2,147.0
+Burundi,Area 1,6.74,76.0
+Burundi,Area 2,3.34,145.0
+Burundi,Area 3,6.34,134.0
+Burundi,Area 4,3.16,161.0
+Burundi,Area 5,6.41,87.0
+Angola,Summary,4.87,150.0
+Angola,Area 1,6.64,85.0
+Angola,Area 2,3.32,146.0
+Angola,Area 3,3.52,159.0
+Angola,Area 4,5.96,137.0
+Angola,Area 5,4.93,151.0
+"Congo, Dem. Rep.",Summary,4.8,156.0
+"Congo, Dem. Rep.",Area 1,4.79,156.0
+"Congo, Dem. Rep.",Area 2,2.67,155.0
+"Congo, Dem. Rep.",Area 3,5.94,139.0
+"Congo, Dem. Rep.",Area 4,5.32,150.0
+"Congo, Dem. Rep.",Area 5,5.26,142.0
+Malawi,Summary,4.75,158.0
+Malawi,Area 1,5.74,129.0
+Malawi,Area 2,4.71,104.0
+Malawi,Area 3,3.77,158.0
+Malawi,Area 4,3.74,160.0
+Malawi,Area 5,5.77,125.0
+Zimbabwe,Summary,3.62,164.0
+Zimbabwe,Area 1,5.44,136.0
+Zimbabwe,Area 2,3.62,134.0
+Zimbabwe,Area 3,1.93,162.0
+Zimbabwe,Area 4,2.95,162.0
+Zimbabwe,Area 5,4.18,161.0
+SADC average (excl. Tanzania),Summary,5.94,
+SADC average (excl. Tanzania),Area 1,6.4,
+SADC average (excl. Tanzania),Area 2,4.61,
+SADC average (excl. Tanzania),Area 3,6.72,
+SADC average (excl. Tanzania),Area 4,6.24,
+SADC average (excl. Tanzania),Area 5,5.74,
+EAC average (excl. Tanzania),Summary,6.1,
+EAC average (excl. Tanzania),Area 1,6.52,
+EAC average (excl. Tanzania),Area 2,3.94,
+EAC average (excl. Tanzania),Area 3,8.11,
+EAC average (excl. Tanzania),Area 4,5.95,
+EAC average (excl. Tanzania),Area 5,6.01,
+SADC ∪ EAC average (excl. Tanzania),Summary,6.05,
+SADC ∪ EAC average (excl. Tanzania),Area 1,6.52,
+SADC ∪ EAC average (excl. Tanzania),Area 2,4.51,
+SADC ∪ EAC average (excl. Tanzania),Area 3,7.17,
+SADC ∪ EAC average (excl. Tanzania),Area 4,6.2,
+SADC ∪ EAC average (excl. Tanzania),Area 5,5.84,
+Sub-Saharan Africa average,Summary,5.95,
+Sub-Saharan Africa average,Area 1,6.88,
+Sub-Saharan Africa average,Area 2,4.17,
+Sub-Saharan Africa average,Area 3,6.68,
+Sub-Saharan Africa average,Area 4,6.12,
+Sub-Saharan Africa average,Area 5,5.9,
+World average,Summary,6.62,
+World average,Area 1,6.62,
+World average,Area 2,5.32,
+World average,Area 3,7.6,
+World average,Area 4,7.18,
+World average,Area 5,6.36,
